@@ -1522,10 +1522,51 @@
       "url": "https://zhuanlan.zhihu.com/p/2096482642027983491"
     }
   },
-  "last_attempt_at": "2026-11-27T16:59:45+00:00",
+  "last_attempt_at": "2026-11-28T15:50:40+00:00",
   "last_errors": [],
-  "last_success_at": "2026-11-27T16:59:45+00:00",
-  "pending": {},
+  "last_success_at": "2026-11-28T15:50:40+00:00",
+  "pending": {
+    "https://huggingface.co/docs/trl/zh/dataset_formats": {
+      "first_seen_at": "2026-11-28T15:50:40+00:00",
+      "google_date": "vor 16 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... language model trained by Hugging Face. Knowledge cutoff: 2024-06 Current ... pythia-12b\", \"starchat\", \"vicuna-33b\" ]. [ { \"annotations\": { \"helpfulness ...",
+      "title": "数据集格式和类型",
+      "url": "https://huggingface.co/docs/trl/zh/dataset_formats"
+    },
+    "https://news.ycombinator.com/item?id=48802066": {
+      "first_seen_at": "2026-11-28T15:50:40+00:00",
+      "google_date": "vor 5 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Ai2's OLMo, EleutherAI's Pythia, and LLM360's Amber are actually open source, top to bottom, training data to checkpoints to code, to name three of them.",
+      "title": "There aren't any open source LLMs by the way",
+      "url": "https://news.ycombinator.com/item?id=48802066"
+    },
+    "https://repocloud.io/details/OpenStock/": {
+      "first_seen_at": "2026-11-28T15:50:40+00:00",
+      "google_date": "vor 3 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
+      "title": "OpenStock",
+      "url": "https://repocloud.io/details/OpenStock/"
+    },
+    "https://www.facebook.com/techtoheart/posts/sensitive-workflows-may-finally-fit-frontier-models-openai-is-testing-private-in/122136457287372483/": {
+      "first_seen_at": "2026-11-28T15:50:40+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia-12B – Fully transparent training process ✔️ GPT-NeoX-20B – Open-weight GPT-style model with full access AI Models with Privacy Concerns ...",
+      "title": "Openai private inference for sensitive workflows and ...",
+      "url": "https://www.facebook.com/techtoheart/posts/sensitive-workflows-may-finally-fit-frontier-models-openai-is-testing-private-in/122136457287372483/"
+    },
+    "https://www.researchgate.net/figure/Random-native-and-optimal-alignment-From-left-to-right-model-to-model-alignment-with_fig1_418217342": {
+      "first_seen_at": "2026-11-28T15:50:40+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Random, native and optimal alignment. From left to right: model-to-model alignment (with Pythia-160M as the reference); model-to-brain alignment (Pereira ...",
+      "title": "Random, native and optimal alignment. From left to right:...",
+      "url": "https://www.researchgate.net/figure/Random-native-and-optimal-alignment-From-left-to-right-model-to-model-alignment-with_fig1_418217342"
+    }
+  },
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
