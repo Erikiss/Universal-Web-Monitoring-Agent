@@ -1,0 +1,21 @@
+[
+  {
+    "author": "mischief",
+    "baseScore": 17,
+    "id": "NMYkkR4zKSK2DfG8o",
+    "postedAt": "2026-11-28T17:20:05.877Z",
+    "section": "Frontpage",
+    "title": "the logit lens zoo",
+    "topicScore": 18,
+    "url": "https://www.lesswrong.com/posts/NMYkkR4zKSK2DfG8o/the-logit-lens-zoo",
+    "visualEvidence": [
+      "img Logit Lens family tree   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1795884916/lexical_client_uploads/eei7ciux7vxjizyiuvvn.png  WorkspaceBench is a benchmark for gl",
+      "img Transformer architecture diagram   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1795885172/lexical_client_uploads/upzjkdb65xhskvipxbun.png  further reading: A Mathema",
+      "img Full transformer   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1795885192/lexical_client_uploads/wprih9bdti15xrihxdil.png  The logit lens is simple to implement; we ",
+      "img Logit lens   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1795885244/lexical_client_uploads/x5xzi3vonkuwcycg4e1h.png   The logit lens is simple to implement; we apply",
+      "img Tuned lens   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1795885270/lexical_client_uploads/cadobhw6tyyp6lwm4pqu.png  We saw earlier that the logit lens fails to acco"
+    ],
+    "visualizationScore": 25,
+    "wordCount": 4375
+  }
+]
