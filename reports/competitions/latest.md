@@ -1,6 +1,6 @@
-# Competition Tracer — 2026-11-28
+# Competition Tracer — 2026-11-29
 
-Letzter Check: 2026-11-28T16:17:18+00:00 · Heute erfasst: 6 · Aus früheren Tagen zur Zustellung übernommen: 0 · Fehler: 1
+Letzter Check: 2026-11-29T16:24:33+00:00 · Heute erfasst: 2 · Aus früheren Tagen zur Zustellung übernommen: 0 · Fehler: 1
 
 Tägliche Momentaufnahme; keine vollständige Blockhistorie und keine Ausführung eingereichten Codes.
 
@@ -11,15 +11,15 @@ Tägliche Momentaufnahme; keine vollständige Blockhistorie und keine Ausführun
 Live algorithm submissions, public source branches and protocol status. Daily snapshots are not a replay of every blockchain block.
 
 - **[tig-live](<https://github.com/tig-foundation/tig-monorepo>)** (deep): unvollständig.
-  {"baseline": false, "baseline_content_uninspected": 402, "block_height": 1446836, "block_id": "a4377f2cbb96813f756439d9799c235a", "coverage": "daily block snapshot; not an exhaustive block history", "depth": "deep", "pending_sources": 338, "public_branches": 742, "records": 807, "round": 144, "source_checks": 30, "source_coverage": "partial: pending branches are retained for later runs", "source_errors": 0}
-  Fehler: TIG source coverage incomplete: 338 branches pending after 30 checks (max_source_checks=30); no pending source snapshot was advanced
+  {"baseline": false, "baseline_content_uninspected": 372, "block_height": 1448284, "block_id": "9d2c22fc41d7f2722a4a9c75a89537ea", "coverage": "daily block snapshot; not an exhaustive block history", "depth": "deep", "pending_sources": 308, "public_branches": 742, "records": 809, "round": 144, "source_checks": 30, "source_coverage": "partial: pending branches are retained for later runs", "source_errors": 0}
+  Fehler: TIG source coverage incomplete: 308 branches pending after 30 checks (max_source_checks=30); no pending source snapshot was advanced
 - **[tig-papers](<https://arxiv.org>)** (deep): ok.
-  {"baseline": false, "cutoff": "2026-11-25T17:34:18.549522Z", "pages": 1, "papers_observed": 0, "seed_papers": 0}
+  {"baseline": false, "cutoff": "2026-11-26T16:18:28.612473Z", "pages": 1, "papers_observed": 0, "seed_papers": 0}
 
-### TIG sigma_freud_v15: submitted
+### TIG swift_krakatoa: submitted
 
 Typ: submission · Quelle: tig-live
-Erfasst: 2026-11-28T16:17:18+00:00
+Erfasst: 2026-11-29T16:24:33+00:00
 
 [Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
 
@@ -28,10 +28,10 @@ Newly observed submission
 ```json
 {
   "record_kind": "code",
-  "algorithm_id": "c005_a051",
+  "algorithm_id": "c007_a068",
   "stage": "submitted",
   "state": {
-    "block_confirmed": 1445904,
+    "block_confirmed": 1447103,
     "round_submitted": 144,
     "round_pushed": 146,
     "round_active": 148,
@@ -39,135 +39,24 @@ Newly observed submission
     "banned": false
   },
   "details": {
-    "name": "sigma_freud_v15",
-    "player_id": "0x1884f0fe1208f38a1433b706790e22be9fed1f7c",
-    "challenge_id": "c005",
+    "name": "swift_krakatoa",
+    "player_id": "0xa75ef646c604bd66179b901e66c4e72610f3e9e5",
+    "challenge_id": "c007",
     "algorithm_id": null,
     "fee_paid": "10000000000000000000"
   },
   "adoption": null,
   "compile_success": true,
-  "block_id": "a4377f2cbb96813f756439d9799c235a",
-  "height": 1446836,
+  "block_id": "9d2c22fc41d7f2722a4a9c75a89537ea",
+  "height": 1448284,
   "public": false
 }
 ```
 
-### TIG tekinon_v2: active
+### TIG lean_panther: submitted
 
 Typ: submission · Quelle: tig-live
-Erfasst: 2026-11-28T16:17:18+00:00
-
-[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/satisfiability/tekinon_v2/tig-algorithms/>)
-
-Adoption: 4.64% → 12.24%
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c001_a140",
-  "stage": "active",
-  "state": {
-    "block_confirmed": 1410922,
-    "round_submitted": 140,
-    "round_pushed": 142,
-    "round_active": 144,
-    "round_merged": null,
-    "banned": false
-  },
-  "details": {
-    "name": "tekinon_v2",
-    "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
-    "challenge_id": "c001",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": 0.12239059007898015,
-  "compile_success": true,
-  "block_id": "a4377f2cbb96813f756439d9799c235a",
-  "height": 1446836,
-  "public": true
-}
-```
-
-### TIG etna_highcap: merged
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-11-28T16:17:18+00:00
-
-[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/job_scheduling/etna_highcap/tig-algorithms/>)
-
-Adoption: 2.00% → 7.69%
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c007_a046",
-  "stage": "merged",
-  "state": {
-    "block_confirmed": 1367872,
-    "round_submitted": 136,
-    "round_pushed": 138,
-    "round_active": 140,
-    "round_merged": 141,
-    "banned": false
-  },
-  "details": {
-    "name": "etna_highcap",
-    "player_id": "0x003551a316597a1ea553f3498d246499ef76905c",
-    "challenge_id": "c007",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": 0.07685878583128333,
-  "compile_success": true,
-  "block_id": "a4377f2cbb96813f756439d9799c235a",
-  "height": 1446836,
-  "public": true
-}
-```
-
-### TIG hgs_kairos: merged
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-11-28T16:17:18+00:00
-
-[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/vehicle_routing/hgs_kairos/tig-algorithms/>)
-
-Adoption: 0.00% → 5.44%
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c002_a117",
-  "stage": "merged",
-  "state": {
-    "block_confirmed": 1330001,
-    "round_submitted": 132,
-    "round_pushed": 134,
-    "round_active": 136,
-    "round_merged": 137,
-    "banned": false
-  },
-  "details": {
-    "name": "hgs_kairos",
-    "player_id": "0x26c3c880f00daee5f6857837b19499d833338474",
-    "challenge_id": "c002",
-    "algorithm_id": "c002_a110",
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": 0.054429780649630624,
-  "compile_success": true,
-  "block_id": "a4377f2cbb96813f756439d9799c235a",
-  "height": 1446836,
-  "public": true
-}
-```
-
-### TIG krakatoa_talos: submitted
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-11-28T16:17:18+00:00
+Erfasst: 2026-11-29T16:24:33+00:00
 
 [Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
 
@@ -176,10 +65,10 @@ Newly observed submission
 ```json
 {
   "record_kind": "code",
-  "algorithm_id": "c007_a067",
+  "algorithm_id": "c007_a069",
   "stage": "submitted",
   "state": {
-    "block_confirmed": 1445797,
+    "block_confirmed": 1448104,
     "round_submitted": 144,
     "round_pushed": 146,
     "round_active": 148,
@@ -187,54 +76,17 @@ Newly observed submission
     "banned": false
   },
   "details": {
-    "name": "krakatoa_talos",
-    "player_id": "0xfe2a215c01a1d98f9364619a68798cce8442ef9c",
+    "name": "lean_panther",
+    "player_id": "0xa75ef646c604bd66179b901e66c4e72610f3e9e5",
     "challenge_id": "c007",
     "algorithm_id": null,
     "fee_paid": "10000000000000000000"
   },
   "adoption": null,
   "compile_success": true,
-  "block_id": "a4377f2cbb96813f756439d9799c235a",
-  "height": 1446836,
+  "block_id": "9d2c22fc41d7f2722a4a9c75a89537ea",
+  "height": 1448284,
   "public": false
-}
-```
-
-### TIG helix_search: merged
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-11-28T16:17:18+00:00
-
-[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/vector_search/helix_search/tig-algorithms/>)
-
-Adoption: 19.01% → 13.60%
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c004_a106",
-  "stage": "merged",
-  "state": {
-    "block_confirmed": 1328548,
-    "round_submitted": 132,
-    "round_pushed": 134,
-    "round_active": 136,
-    "round_merged": 137,
-    "banned": false
-  },
-  "details": {
-    "name": "helix_search",
-    "player_id": "0x3ce59606c2c3929d3f3b0f147b900942ae21fffe",
-    "challenge_id": "c004",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": 0.1360104957008794,
-  "compile_success": true,
-  "block_id": "a4377f2cbb96813f756439d9799c235a",
-  "height": 1446836,
-  "public": true
 }
 ```
 
@@ -247,7 +99,7 @@ Competitive assembly-program research framework. No continuously operated public
 - **[drq-project](<https://pub.sakana.ai/drq/>)** (standard): ok.
   {"baseline": false, "characters": 44337, "embedded_json_blocks": 0, "javascript_evaluated": false, "linked_resources": 18}
 - **[core-war-papers](<https://arxiv.org>)** (standard): ok.
-  {"baseline": false, "cutoff": "2026-11-25T17:34:21.037103Z", "pages": 1, "papers_observed": 1, "seed_papers": 1}
+  {"baseline": false, "cutoff": "2026-11-26T16:18:31.710982Z", "pages": 1, "papers_observed": 1, "seed_papers": 1}
 
 Keine neuen Ereignisse erfasst. Quellenstatus oben beachten.
 
@@ -260,7 +112,7 @@ The official repository currently marks Sudoku-Bench discontinued; watch for sta
 - **[sudoku-project](<https://pub.sakana.ai/sudoku/>)** (light): ok.
   {"baseline": false, "characters": 8635, "embedded_json_blocks": 0, "javascript_evaluated": false, "linked_resources": 26}
 - **[sudoku-papers](<https://arxiv.org>)** (light): ok.
-  {"baseline": false, "cutoff": "2026-11-25T17:34:26.467683Z", "pages": 1, "papers_observed": 1, "seed_papers": 1}
+  {"baseline": false, "cutoff": "2026-11-26T16:18:37.086677Z", "pages": 1, "papers_observed": 1, "seed_papers": 1}
 
 Keine neuen Ereignisse erfasst. Quellenstatus oben beachten.
 
@@ -273,7 +125,7 @@ Related research, including Google's Paradigms of Intelligence team; these publi
 - **[google-computational-life-code](<https://github.com/paradigms-of-intelligence/cubff>)** (light): ok.
   {"baseline": false, "changes": 0, "commit": "f212e849027c98fcf4b242eccfb5fed435223e23", "depth": "light", "diffs_attempted": 0, "diffs_omitted_by_limit": 0, "files": 60}
 - **[assembly-alife-papers](<https://arxiv.org>)** (light): ok.
-  {"baseline": false, "cutoff": "2026-11-25T17:34:35.161523Z", "pages": 1, "papers_observed": 4, "seed_papers": 4}
+  {"baseline": false, "cutoff": "2026-11-26T16:18:45.805139Z", "pages": 1, "papers_observed": 4, "seed_papers": 4}
 
 Keine neuen Ereignisse erfasst. Quellenstatus oben beachten.
 
