@@ -1567,10 +1567,51 @@
       "url": "https://zhuanlan.zhihu.com/p/2096482642027983491"
     }
   },
-  "last_attempt_at": "2026-11-28T15:50:40+00:00",
+  "last_attempt_at": "2026-11-29T15:53:19+00:00",
   "last_errors": [],
-  "last_success_at": "2026-11-28T15:50:40+00:00",
-  "pending": {},
+  "last_success_at": "2026-11-29T15:53:19+00:00",
+  "pending": {
+    "https://alphasignal.ai/paper/colorfulclouds-loomformer-matches-a-3x-bigger-transformer-with-2-8-more-compute": {
+      "first_seen_at": "2026-11-29T15:53:19+00:00",
+      "google_date": "vor 16 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "LoomPythia-2.8B matches Pythia-12B 0-shot and beats it 5-shot after 300B Pile tokens. Matches Transformer++ trained with 3.19 to 3.25 times the compute at ...",
+      "title": "ColorfulClouds' LoomFormer Matches a 3x Bigger ...",
+      "url": "https://alphasignal.ai/paper/colorfulclouds-loomformer-matches-a-3x-bigger-transformer-with-2-8-more-compute"
+    },
+    "https://corehu.com/run/eleutherai--pythia-160m-seed9/vs/eleutherai--pythia-160m-weight-seed1-corrected?lang=zh": {
+      "first_seen_at": "2026-11-29T15:53:19+00:00",
+      "google_date": "vor 16 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "pythia-160m-seed9 与pythia-160m-weight-seed1-corrected 所需显存大致相同（2 GB）。 目前最便宜的运行方式：pythia-160m-seed9 在Quadro P2000 上每小时$0.09…",
+      "title": "pythia-160m-seed9 对比pythia-160m-weight-seed1-corrected",
+      "url": "https://corehu.com/run/eleutherai--pythia-160m-seed9/vs/eleutherai--pythia-160m-weight-seed1-corrected?lang=zh"
+    },
+    "https://www.facebook.com/groups/1738168866424224/posts/4584753211765761/": {
+      "first_seen_at": "2026-11-29T15:53:19+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Creating and Using an Open Assistant API locally (Pythia 12B GPT model) ... language model, GPT. It is an open-source project that is being developed by ...",
+      "title": "Open-weight AI models for building custom AI assistants",
+      "url": "https://www.facebook.com/groups/1738168866424224/posts/4584753211765761/"
+    },
+    "https://www.reddit.com/r/antiai/comments/1y86j37/why_do_people_blame_the_underlying_tech_when/": {
+      "first_seen_at": "2026-11-29T15:53:19+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Non-profit research groups like the Allen Institute for AI (OLMo) and EleutherAI (Pythia). Projects like Prime Intellect and Psyche are even running ...",
+      "title": "Why do people blame the underlying tech when their real ...",
+      "url": "https://www.reddit.com/r/antiai/comments/1y86j37/why_do_people_blame_the_underlying_tech_when/"
+    },
+    "https://www.youtube.com/watch?v=3yMQmz1bVAE": {
+      "first_seen_at": "2026-11-29T15:53:19+00:00",
+      "google_date": "vor 1 Tag",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "We built a small language model the way a metal plate spreads heat. Every cell is a little computer: it keeps its own warmth, hears only its neighbours, ...",
+      "title": "1920 Little Computers vs a Transformer, Pythia and a Table",
+      "url": "https://www.youtube.com/watch?v=3yMQmz1bVAE"
+    }
+  },
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
