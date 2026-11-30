@@ -1612,10 +1612,43 @@
       "url": "https://zhuanlan.zhihu.com/p/2096482642027983491"
     }
   },
-  "last_attempt_at": "2026-11-29T15:53:19+00:00",
+  "last_attempt_at": "2026-11-30T19:44:56+00:00",
   "last_errors": [],
-  "last_success_at": "2026-11-29T15:53:19+00:00",
-  "pending": {},
+  "last_success_at": "2026-11-30T19:44:56+00:00",
+  "pending": {
+    "https://datasqueeze.fr/services/large-language-model-development": {
+      "first_seen_at": "2026-11-30T19:44:56+00:00",
+      "google_date": "vor 10 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Notre pile de modèles de langage (LLM) · openAI · llama 2 · incite-redpijama · stablelm · eleuther ai · hugging face · palm2 · pythia.",
+      "title": "Services de développement de modèles de langage à grande ...",
+      "url": "https://datasqueeze.fr/services/large-language-model-development"
+    },
+    "https://www.facebook.com/futureproof.bytes/videos/open-source-is-a-red-herring-dario-says-he-doesnt-care-whether-an-ai-model-is-op/29050523234648566/": {
+      "first_seen_at": "2026-11-30T19:44:56+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia) against four criteria — Weights, Code, All Data, Lineage — noting that only AI2 OLMo 3 and EleutherAI Pythia score 4/4, while all others, including ...",
+      "title": "“Open source is a red herring.” Dario says he doesn't care ...",
+      "url": "https://www.facebook.com/futureproof.bytes/videos/open-source-is-a-red-herring-dario-says-he-doesnt-care-whether-an-ai-model-is-op/29050523234648566/"
+    },
+    "https://www.mdpi.com/2079-9292/15/23/5609/pdf": {
+      "first_seen_at": "2026-11-30T19:44:56+00:00",
+      "google_date": "vor 11 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling. In Proceedings of the International. Conference on Machine Learning; PMLR ...",
+      "title": "Joint Resource Allocation for Language Model Training ...",
+      "url": "https://www.mdpi.com/2079-9292/15/23/5609/pdf"
+    },
+    "https://www.researchgate.net/figure/Joint-emergence-of-massive-activations-region-migration-and-adversarial-robustness_fig1_418353524": {
+      "first_seen_at": "2026-11-30T19:44:56+00:00",
+      "google_date": "vor 6 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "For instance in GPT (Figure 2, middle), Pythia 160M (Figure 2, right) and ViTs ( Figure 9, middle and right) massive activations emerge in early layers. On the ...",
+      "title": "Joint emergence of massive activations, region migration ...",
+      "url": "https://www.researchgate.net/figure/Joint-emergence-of-massive-activations-region-migration-and-adversarial-robustness_fig1_418353524"
+    }
+  },
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
