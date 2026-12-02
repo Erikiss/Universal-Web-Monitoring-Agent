@@ -1,0 +1,207 @@
+{
+  "checked_at": "2026-12-02T03:38:43+00:00",
+  "errors": [],
+  "last_success_at": "2026-12-02T03:38:43+00:00",
+  "new_count": 0,
+  "pending_count": 0,
+  "pending_results": [],
+  "queries": [
+    {
+      "label": "24 Stunden",
+      "q": "pythia",
+      "tbs": "qdr:d"
+    },
+    {
+      "label": "Überlappung/Nachholen: 4 Tage",
+      "q": "pythia",
+      "tbs": "qdr:d4"
+    },
+    {
+      "label": "Ergänzende Modellsuche: 4 Tage",
+      "q": "pythia (EleutherAI OR \"GPT-NeoX\" OR \"language model\" OR Sprachmodell OR \"mechanistic interpretability\")",
+      "tbs": "qdr:d4"
+    }
+  ],
+  "results": [
+    {
+      "classification": "unclear",
+      "google_date": "vor 18 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Pythia Sports, which provides horse and greyhound racing pricing, data and risk management services to bookmakers, was appointed ARC's exclusive PGR data ...",
+      "title": "Pythia Sports goes live as ARC greyhound data provider",
+      "url": "https://igamingbusiness.com/company-news/pythia-sports-goes-live-as-arc-greyhound-data-provider/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Provided to YouTube by DistroKid Pythia (Heisenberg) (Greek Edit) · Sin Theory ・ ℗ 1172254 Records ・ 2026-12-01 Composer: GenerativeAI",
+      "title": "Pythia (Heisenberg) (Greek Edit)",
+      "url": "https://www.youtube.com/watch?v=2KY3h4QS_Uc"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 10 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "By the time $TSM says demand is softening, the stock will already be down 40%. Gotta look at leading indicators of demand, not the end of the bullwhip.",
+      "title": "Pythia Cap: Partially Conductive on ...",
+      "url": "https://x.com/PythiaR/status/2127812381103595643"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 10 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Finished up this beautiful Pythia named Kalliope recently!! Swipe to see her trying out some beverages ✨She really likes mead!",
+      "title": "Finished up this beautiful Pythia named Kalliope recently! ...",
+      "url": "https://www.instagram.com/p/DgagEI2FUKP/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 21 Stunden",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "24 Stunden",
+      "snippet": "Beim Stephansdom in Wien habe ich das winterliche Mädchen von Julia Richter und einen Hasen von 2675J (keine Gruppe angeführt) entdeckt. Ich habe den \"let it ...",
+      "title": "**Pythia – die Orakelpriesterin von Delphi** #4060GK",
+      "url": "https://www.facebook.com/groups/798312503952101/posts/2774673022982696/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 20 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Pythia (Heisenberg) (Greek Edit) - YouTube. Home Tracks 6:43 Pythia - Topic No views 23 minutes ago",
+      "title": "Pythia (Heisenberg) (Greek Edit)",
+      "url": "https://www.youtube.com/channel/UC65L0SBVND152TK_Agx7g0A"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 16 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "隨著市場波動，探索交易員們的快速思考、反應和想法。簡短易懂、對話式的貼文，幫助您了解市場情緒，掌握交易員當下的看法。 您對PYTHIA_TOTALVOLUME有什麼看法？",
+      "title": "PYTHIA: The total amount of coins transferred on-chain",
+      "url": "https://tw.tradingview.com/symbols/PYTHIA_TOTALVOLUME/minds/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 11 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Pythia Cap: Partially Conductive on X: Chat's is pretty, aesthetically pleasing, well done, but not necessarily creative (still a person). Claude's utterly ...",
+      "title": "Pythia Cap: Partially Conductive on X",
+      "url": "https://x.com/PythiaR/status/2127800875326574969"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 12 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Pythia, inspired by the ancient Greek symbol of foresight, reflects our commitment to detecting cancer at its earliest stages.",
+      "title": "About - Pythia Health",
+      "url": "https://pythiahealth.com/about/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 1 Tag",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "An intriguing name with connections to Greek mythology, Pythia was the title of the high priestess at the Temple of Apollo in Delphi.",
+      "title": "Pythia Name Meaning, Origin & Popularity",
+      "url": "https://nameberry.com/name/pythia"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Für diese Seite sind keine Informationen verfügbar.",
+      "title": "Pythia",
+      "url": "http://pythiacrafting.com/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia was the High Priestess of the Oracle of Delphi in Ancient Greece. Her ambiguous prophecies were only given every 7th of the month, except for the Winter ...",
+      "title": "Meet Pythia in ORACLE, a New Fantasy Book Coming ...",
+      "url": "https://www.facebook.com/groups/817644758281128/posts/29719821574303395/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Suites of small LMs like Pythia have enabled a wealth of open research. But since Pythia's 2023 release, model training has come a long way.",
+      "title": "Post",
+      "url": "https://x.com/allen_ai/status/2127440276151062577"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 4 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
+      "title": "Pythia",
+      "url": "https://repocloud.io/details/Pythia/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "11/30 at 11:59pm PST) Enter for a chance to win the first-ever pair of Pythia Tieks. Discover Ourania's Muse, the celestial Muse Board creation ...",
+      "title": "Step Inside the Tieksmas Vault: Five Archive Treasures & ...",
+      "url": "https://www.facebook.com/Tieks/videos/shop-the-tieksmas-vault/3156981374497446/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia Voice uses Android's Accessibility service for one purpose: to show the dictation button above the keyboard and insert the text you dictated into the ...",
+      "title": "Pythia Voice: Voice to Text - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=app.pythiavoice"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 18 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia Sports, which provides horse and greyhound racing pricing, data and risk management services to bookmakers, was appointed ARC's exclusive PGR data ...",
+      "title": "Pythia Sports goes live as ARC greyhound data provider",
+      "url": "https://igamingbusiness.com/company-news/pythia-sports-goes-live-as-arc-greyhound-data-provider/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "The material in this Project Pythia Cookbook is licensed for free and open consumption and reuse. All code is served under Apache 2.0 , while all non-code ...",
+      "title": "How to Cite This Cookbook - Spectral Analysis ...",
+      "url": "https://projectpythia.org/spectral-analysis-cookbook/notebooks/how-to-cite"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "... Pythia (Heisenberg) (Greek Edit) ℗ 1172254 Records DK Released on: 2026-12-01 Composer: GenerativeAI Auto-generated by YouTube. Pythia (Heisenberg) (Greek Edit).",
+      "title": "Pythia (Heisenberg) (Greek Edit)",
+      "url": "https://www.youtube.com/watch?v=2KY3h4QS_Uc"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "You need to enable JavaScript to run this app. logo.",
+      "title": "Bohrium | AI for Science with Global Scientists",
+      "url": "https://www.bohrium.com/paper/arxiv/bba67e0d6ab96292d42816940b94f9915d2804b36bfb05d528a8c136781c0cd1"
+    }
+  ]
+}
