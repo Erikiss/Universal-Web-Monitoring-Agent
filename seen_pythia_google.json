@@ -234,6 +234,15 @@
       "title": "steerable by design: conditional pretraining",
       "url": "https://arxiv.org/abs/2611.32199"
     },
+    "https://arxiv.org/abs/2611.41539v1": {
+      "delivered_at": "2026-12-03T08:19:33+00:00",
+      "first_seen_at": "2026-12-03T08:19:11+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "of Language Model Training Dynamics. Tatsuki Okada Yusuke Sakai Taro ... GPT-NeoX (Pythia, PyTorch diff 0.0), GPT-2-style LayerNorm (GPT-2 (Radford ...",
+      "title": "LensLapse: In-Browser Logit Lens for Interactive ...",
+      "url": "https://arxiv.org/abs/2611.41539v1"
+    },
     "https://awesomepython.org/arxiv/?q=ann": {
       "delivered_at": "2026-10-18T11:44:37+00:00",
       "first_seen_at": "2026-10-18T11:44:31+00:00",
@@ -675,6 +684,15 @@
       "title": "The Inevitability of Convergence: A Ramsey-Theoretic ...",
       "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=6474658&mirid=1"
     },
+    "https://parameterfree.com/2026/12/01/how-much-of-a-batch-does-it-take-to-change-the-gradient/": {
+      "delivered_at": "2026-12-03T08:19:33+00:00",
+      "first_seen_at": "2026-12-03T08:19:11+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "At update 2,507 of a language model training run, the gradient suddenly got larger. ... I took a checkpoint and original training batches for each of three Pythia ...",
+      "title": "How Much of a Batch Does It Take to Change the Gradient?",
+      "url": "https://parameterfree.com/2026/12/01/how-much-of-a-batch-does-it-take-to-change-the-gradient/"
+    },
     "https://pirateface.co/mradermacher/pythia-160m-deduped-GGUF": {
       "delivered_at": "2026-10-26T13:38:11+00:00",
       "first_seen_at": "2026-10-26T13:36:31+00:00",
@@ -764,6 +782,15 @@
       "snippet": "In short Pythia-410M counts how full a line is by how thin one head's attention to the line start gets, and reads the last line's length back from the newline.",
       "title": "How a small model breaks lines: a partial account",
       "url": "https://richardjeevash.com/research-line-breaking.html"
+    },
+    "https://scholarlypublications.universiteitleiden.nl/download/1887/4308065/1?col=81522199720002711": {
+      "delivered_at": "2026-12-03T08:19:33+00:00",
+      "first_seen_at": "2026-12-03T08:19:11+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Combining sparse autoencoders with activation patching, we extract monosemantic features from. Pythia-70M and Pythia-2.8B while they tackle GSM8K math problems ...",
+      "title": "of-thought reasoning with sparse autoencoding",
+      "url": "https://scholarlypublications.universiteitleiden.nl/download/1887/4308065/1?col=81522199720002711"
     },
     "https://seekingalpha.com/article/4956369-sitime-an-underappreciated-ai-winner": {
       "delivered_at": "2026-10-25T12:03:05+00:00",
@@ -1025,6 +1052,15 @@
       "snippet": "He then shows a chart evaluating eight major models (Meta Llama 4, IBM Granite, DeepSeek, Alibaba Qwen, Zhipu GLM, Moonshot Kimi, AI2 OLMo 3, EleutherAI Pythia) ...",
       "title": "The AI Revolution explains open weights versus ...",
       "url": "https://www.facebook.com/historyofAIwithAlyas/videos/the-ai-revolution-explains-open-weights-versus-open-source-and-how-models-from-m/29946422488283406/"
+    },
+    "https://www.facebook.com/kdnuggets/posts/open-weight-or-proprietary-llm-in-2026-the-answer-comes-down-to-four-questions-h/1616843350472095/": {
+      "delivered_at": "2026-12-03T08:19:33+00:00",
+      "first_seen_at": "2026-12-03T08:19:11+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia from EleutherAI, which emphasize reproducibility and transparency. Their specific releases and licenses should still be examined individually. 4. The ...",
+      "title": "Open-weight vs proprietary llm comparison 2026",
+      "url": "https://www.facebook.com/kdnuggets/posts/open-weight-or-proprietary-llm-in-2026-the-answer-comes-down-to-four-questions-h/1616843350472095/"
     },
     "https://www.facebook.com/techtoheart/posts/sensitive-workflows-may-finally-fit-frontier-models-openai-is-testing-private-in/122136457287372483/": {
       "delivered_at": "2026-11-28T15:51:17+00:00",
@@ -1584,6 +1620,15 @@
       "title": "Pythia: 16 AI Models Built to Be Studied, Not Used",
       "url": "https://www.youtube.com/watch?v=WCWhddS_zlY"
     },
+    "https://www.youtube.com/watch?v=XGdv2BX_Fps": {
+      "delivered_at": "2026-12-03T08:19:33+00:00",
+      "first_seen_at": "2026-12-03T08:19:11+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... (Pythia-70M, \"The capital of Japan is the city of\"), walk through the ... Language Model Training Dynamics (Okada, Sakai, Watanabe) https://arxiv.org ...",
+      "title": "Watching a Language Model Learn with the Logit Lens",
+      "url": "https://www.youtube.com/watch?v=XGdv2BX_Fps"
+    },
     "https://www.youtube.com/watch?v=XbdO6mBfR9A": {
       "delivered_at": "2026-11-27T17:00:23+00:00",
       "first_seen_at": "2026-11-27T16:59:45+00:00",
@@ -1638,6 +1683,15 @@
       "title": "Pratyush Maini on X: \"So... I reproduced this paper, and I ...",
       "url": "https://x.com/pratyushmaini/status/2122496448319357245"
     },
+    "https://x.com/rasbt/status/2127808898597900493": {
+      "delivered_at": "2026-12-03T08:19:33+00:00",
+      "first_seen_at": "2026-12-03T08:19:11+00:00",
+      "google_date": "",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "Basically a Pythia for 2026. Architecture-wise, it's a nice data point for ... Author of \"Build a Large Language Model From Scratch\" (amzn.to/4fqvn0D) ...",
+      "title": "Nice! A new suite of fully open models (275M to 2.7B). ...",
+      "url": "https://x.com/rasbt/status/2127808898597900493"
+    },
     "https://zhuanlan.zhihu.com/p/2096482642027983491": {
       "delivered_at": "2026-10-25T12:03:05+00:00",
       "first_seen_at": "2026-10-25T12:02:47+00:00",
@@ -1651,56 +1705,7 @@
   "last_attempt_at": "2026-12-03T08:19:11+00:00",
   "last_errors": [],
   "last_success_at": "2026-12-03T08:19:11+00:00",
-  "pending": {
-    "https://arxiv.org/abs/2611.41539v1": {
-      "first_seen_at": "2026-12-03T08:19:11+00:00",
-      "google_date": "vor 3 Tagen",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "of Language Model Training Dynamics. Tatsuki Okada Yusuke Sakai Taro ... GPT-NeoX (Pythia, PyTorch diff 0.0), GPT-2-style LayerNorm (GPT-2 (Radford ...",
-      "title": "LensLapse: In-Browser Logit Lens for Interactive ...",
-      "url": "https://arxiv.org/abs/2611.41539v1"
-    },
-    "https://parameterfree.com/2026/12/01/how-much-of-a-batch-does-it-take-to-change-the-gradient/": {
-      "first_seen_at": "2026-12-03T08:19:11+00:00",
-      "google_date": "vor 2 Tagen",
-      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
-      "snippet": "At update 2,507 of a language model training run, the gradient suddenly got larger. ... I took a checkpoint and original training batches for each of three Pythia ...",
-      "title": "How Much of a Batch Does It Take to Change the Gradient?",
-      "url": "https://parameterfree.com/2026/12/01/how-much-of-a-batch-does-it-take-to-change-the-gradient/"
-    },
-    "https://scholarlypublications.universiteitleiden.nl/download/1887/4308065/1?col=81522199720002711": {
-      "first_seen_at": "2026-12-03T08:19:11+00:00",
-      "google_date": "",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "Combining sparse autoencoders with activation patching, we extract monosemantic features from. Pythia-70M and Pythia-2.8B while they tackle GSM8K math problems ...",
-      "title": "of-thought reasoning with sparse autoencoding",
-      "url": "https://scholarlypublications.universiteitleiden.nl/download/1887/4308065/1?col=81522199720002711"
-    },
-    "https://www.facebook.com/kdnuggets/posts/open-weight-or-proprietary-llm-in-2026-the-answer-comes-down-to-four-questions-h/1616843350472095/": {
-      "first_seen_at": "2026-12-03T08:19:11+00:00",
-      "google_date": "",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "... Pythia from EleutherAI, which emphasize reproducibility and transparency. Their specific releases and licenses should still be examined individually. 4. The ...",
-      "title": "Open-weight vs proprietary llm comparison 2026",
-      "url": "https://www.facebook.com/kdnuggets/posts/open-weight-or-proprietary-llm-in-2026-the-answer-comes-down-to-four-questions-h/1616843350472095/"
-    },
-    "https://www.youtube.com/watch?v=XGdv2BX_Fps": {
-      "first_seen_at": "2026-12-03T08:19:11+00:00",
-      "google_date": "",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "... (Pythia-70M, \"The capital of Japan is the city of\"), walk through the ... Language Model Training Dynamics (Okada, Sakai, Watanabe) https://arxiv.org ...",
-      "title": "Watching a Language Model Learn with the Logit Lens",
-      "url": "https://www.youtube.com/watch?v=XGdv2BX_Fps"
-    },
-    "https://x.com/rasbt/status/2127808898597900493": {
-      "first_seen_at": "2026-12-03T08:19:11+00:00",
-      "google_date": "",
-      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
-      "snippet": "Basically a Pythia for 2026. Architecture-wise, it's a nice data point for ... Author of \"Build a Large Language Model From Scratch\" (amzn.to/4fqvn0D) ...",
-      "title": "Nice! A new suite of fully open models (275M to 2.7B). ...",
-      "url": "https://x.com/rasbt/status/2127808898597900493"
-    }
-  },
+  "pending": {},
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
