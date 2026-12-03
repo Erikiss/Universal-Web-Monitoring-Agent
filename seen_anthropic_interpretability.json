@@ -119,6 +119,10 @@
     "title": "Using dictionary learning features as classifiers",
     "first_seen": "2026-10-20T18:13:44+00:00"
   },
+  "https://anthropic.com/research/finding-logic-bugs": {
+    "title": "Finding Logic Bugs",
+    "first_seen": "2026-12-03T16:12:46+00:00"
+  },
   "https://anthropic.com/research/formal-verification": {
     "title": "Formal Verification",
     "first_seen": "2026-10-23T00:19:33+00:00"
@@ -190,6 +194,10 @@
   "https://anthropic.com/research/transformer-circuits": {
     "title": "Reflections on qualitative research",
     "first_seen": "2026-10-20T18:13:44+00:00"
+  },
+  "https://anthropic.com/research/wellbeing-ai-use": {
+    "title": "Wellbeing Ai Use",
+    "first_seen": "2026-12-03T16:12:46+00:00"
   },
   "https://anthropic.com/research/working-with-ai": {
     "title": "Working With Ai",
