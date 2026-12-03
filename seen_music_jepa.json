@@ -20,8 +20,8 @@
       "repo:ruiling-smartbear/bayin": "third_party",
       "repo:smikoo1000-svg/Fnf": "third_party"
     },
-    "last_digest_at": "2026-11-21T15:32:47+00:00",
-    "next_digest_at": "2026-11-28T15:32:47+00:00",
+    "last_digest_at": "2026-12-03T09:21:07+00:00",
+    "next_digest_at": "2026-12-10T09:21:07+00:00",
     "pending": {},
     "version": 1
   },
@@ -30,7 +30,7 @@
     "GitHub Metadaten smikoo1000-svg/Fnf": "FetchError: HTTP 404: https://api.github.com/repos/smikoo1000-svg/Fnf",
     "Hugging Face Modell standardmodelbio/SMB-v1-1.7B-Structure": "FetchError: HTTP 401: https://huggingface.co/api/models/standardmodelbio/SMB-v1-1.7B-Structure"
   },
-  "last_checked": "2026-12-02T04:54:20+00:00",
+  "last_checked": "2026-12-03T09:21:07+00:00",
   "observations": {
     "arxiv": {
       "links": [],
@@ -1054,6 +1054,7 @@
         "https://github.com/anh-nn01/Time-Aware-World-Model",
         "https://github.com/antonioo-c/GeoDrive",
         "https://github.com/anuragajay/hip",
+        "https://github.com/aravindvenu7/MABL",
         "https://github.com/arnavkj1995/WEAVER",
         "https://github.com/aronvallinder/llm-donor-game",
         "https://github.com/aspuru-guzik-group/acdc_laser",
@@ -2185,6 +2186,7 @@
         "https://github.com/anh-nn01/Time-Aware-World-Model",
         "https://github.com/antonioo-c/GeoDrive",
         "https://github.com/anuragajay/hip",
+        "https://github.com/aravindvenu7/MABL",
         "https://github.com/arnavkj1995/WEAVER",
         "https://github.com/aronvallinder/llm-donor-game",
         "https://github.com/aspuru-guzik-group/acdc_laser",
@@ -2603,7 +2605,7 @@
         "https://huggingface.co/papers/2604.22748"
       ],
       "related": true,
-      "stamp": "e639bda4cdcf3abb5b8a95c44ad4f9daae65e408e0adc6d5dfe0182e6ddfae91"
+      "stamp": "bdd09c11151035fc77e44f376cf6b28977aaa72cc97f901a611de1ad24164cb7"
     },
     "guangjun1997327/PianoAutomaticAnnotationSystem": {
       "exact_paper": true,
