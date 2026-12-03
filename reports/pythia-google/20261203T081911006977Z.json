@@ -1,0 +1,418 @@
+{
+  "checked_at": "2026-12-03T08:19:11+00:00",
+  "errors": [],
+  "last_success_at": "2026-12-03T08:19:11+00:00",
+  "new_count": 6,
+  "pending_count": 6,
+  "pending_results": [
+    {
+      "first_seen_at": "2026-12-03T08:19:11+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Combining sparse autoencoders with activation patching, we extract monosemantic features from. Pythia-70M and Pythia-2.8B while they tackle GSM8K math problems ...",
+      "title": "of-thought reasoning with sparse autoencoding",
+      "url": "https://scholarlypublications.universiteitleiden.nl/download/1887/4308065/1?col=81522199720002711"
+    },
+    {
+      "first_seen_at": "2026-12-03T08:19:11+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "of Language Model Training Dynamics. Tatsuki Okada Yusuke Sakai Taro ... GPT-NeoX (Pythia, PyTorch diff 0.0), GPT-2-style LayerNorm (GPT-2 (Radford ...",
+      "title": "LensLapse: In-Browser Logit Lens for Interactive ...",
+      "url": "https://arxiv.org/abs/2611.41539v1"
+    },
+    {
+      "first_seen_at": "2026-12-03T08:19:11+00:00",
+      "google_date": "",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "Basically a Pythia for 2026. Architecture-wise, it's a nice data point for ... Author of \"Build a Large Language Model From Scratch\" (amzn.to/4fqvn0D) ...",
+      "title": "Nice! A new suite of fully open models (275M to 2.7B). ...",
+      "url": "https://x.com/rasbt/status/2127808898597900493"
+    },
+    {
+      "first_seen_at": "2026-12-03T08:19:11+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... (Pythia-70M, \"The capital of Japan is the city of\"), walk through the ... Language Model Training Dynamics (Okada, Sakai, Watanabe) https://arxiv.org ...",
+      "title": "Watching a Language Model Learn with the Logit Lens",
+      "url": "https://www.youtube.com/watch?v=XGdv2BX_Fps"
+    },
+    {
+      "first_seen_at": "2026-12-03T08:19:11+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia from EleutherAI, which emphasize reproducibility and transparency. Their specific releases and licenses should still be examined individually. 4. The ...",
+      "title": "Open-weight vs proprietary llm comparison 2026",
+      "url": "https://www.facebook.com/kdnuggets/posts/open-weight-or-proprietary-llm-in-2026-the-answer-comes-down-to-four-questions-h/1616843350472095/"
+    },
+    {
+      "first_seen_at": "2026-12-03T08:19:11+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "At update 2,507 of a language model training run, the gradient suddenly got larger. ... I took a checkpoint and original training batches for each of three Pythia ...",
+      "title": "How Much of a Batch Does It Take to Change the Gradient?",
+      "url": "https://parameterfree.com/2026/12/01/how-much-of-a-batch-does-it-take-to-change-the-gradient/"
+    }
+  ],
+  "queries": [
+    {
+      "label": "24 Stunden",
+      "q": "pythia",
+      "tbs": "qdr:d"
+    },
+    {
+      "label": "Überlappung/Nachholen: 4 Tage",
+      "q": "pythia",
+      "tbs": "qdr:d4"
+    },
+    {
+      "label": "Ergänzende Modellsuche: 4 Tage",
+      "q": "pythia (EleutherAI OR \"GPT-NeoX\" OR \"language model\" OR Sprachmodell OR \"mechanistic interpretability\")",
+      "tbs": "qdr:d4"
+    }
+  ],
+  "results": [
+    {
+      "classification": "excluded",
+      "google_date": "vor 2 Tagen",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "An intriguing name with connections to Greek mythology, Pythia was the title of the high priestess at the Temple of Apollo in Delphi.",
+      "title": "Pythia Name Meaning, Origin & Popularity",
+      "url": "https://nameberry.com/name/pythia"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia was the High Priestess of the Oracle of Delphi in Ancient Greece. Her ambiguous prophecies were only given every 7th of the month, except for the Winter ...",
+      "title": "Meet Pythia in ORACLE, a New Fantasy Book Coming ...",
+      "url": "https://www.facebook.com/groups/817644758281128/posts/29719821574303395/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Suites of small LMs like Pythia have enabled a wealth of open research. But since Pythia's 2023 release, model training has come a long way.",
+      "title": "Post",
+      "url": "https://x.com/allen_ai/status/2127440276151062577"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Provided to YouTube by DistroKid Pythia · Vincent Eoppolo The New Utopians ℗ 2417805 Records DK Released on: 2017-03-27 Studio Producer: Vincent Eoppolo ...",
+      "title": "Pythia",
+      "url": "https://www.youtube.com/watch?v=7C5EvQCCFEU"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 14 Stunden",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "The Pythia of Delphi (Delphic oracle), in her temple, giving prophecies to people. Etching by M Dasio, 1901. Created 1901. Oracles. Delphian oracle.",
+      "title": "The Pythia of Delphi (Delphic oracle), in her temple, giving ...",
+      "url": "https://www.lookandlearn.com/history-images/YW025911V/The-Pythia-of-Delphi-Delphic-oracle-in-her-temple-giving-prophecies-to-people"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "11/30 at 11:59pm PST) Enter for a chance to win the first-ever pair of Pythia Tieks. Discover Ourania's Muse, the celestial Muse Board creation ...",
+      "title": "Step Inside the Tieksmas Vault: Five Archive Treasures & ...",
+      "url": "https://www.facebook.com/Tieks/videos/shop-the-tieksmas-vault/3156981374497446/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia Voice uses Android's Accessibility service for one purpose: to show the dictation button above the keyboard and insert the text you dictated into the ...",
+      "title": "Pythia Voice: Voice to Text - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=app.pythiavoice"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 9 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Eve's reveal clown is the campiest thing any drag race franchise has ever done. And then you have Pythia, Synthia, Gia and maybe less so Kendall with some of ...",
+      "title": "IMO this is the best performance ever in a Rusical! Pythia ...",
+      "url": "https://www.reddit.com/r/rupaulsdragrace/comments/1ybdvc0/imo_this_is_the_best_performance_ever_in_a/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Finished up this beautiful Pythia named Kalliope recently!! Swipe to see her trying out some beverages ✨She really likes mead!",
+      "title": "Finished up this beautiful Pythia named Kalliope recently! ...",
+      "url": "https://www.instagram.com/p/DgagEI2FUKP/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia, released in 2023, became one of the most widely used suites of its kind. Researchers have relied on its shared training recipe and intermediate ...",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in ...",
+      "url": "https://allenai.org/blog/olmicro"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "... Pythia (Heisenberg) (Greek Edit) ℗ 1172254 Records DK Released on: 2026-12-01 Composer: GenerativeAI Auto-generated by YouTube. Pythia (Heisenberg) (Greek Edit).",
+      "title": "Pythia (Heisenberg) (Greek Edit)",
+      "url": "https://www.youtube.com/watch?v=2KY3h4QS_Uc"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "The video uses a series of cinematic digital paintings narrated by a male voice describing the myth of the Oracle (Pythia). The story explains that upon ...",
+      "title": "Pythia and Damon's slow-burn romance in Oracle by Min- ...",
+      "url": "https://www.facebook.com/groups/2031427033815829/posts/4275329166092260/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Suites of small LMs like Pythia have enabled a wealth of open research. But since Pythia's 2023 release, model training has come a long way.",
+      "title": "Ai2",
+      "url": "https://x.com/allen_ai/status/2127440276151062577/photo/1"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia 是一款生产级SQL 注入检测扫描器，将伦理置于首位。专为渗透测试人员、安全研究员和DevSecOps 工程师设计，通过6 种检测方法识别SQL 注入漏洞，并可直接集成到CI/ ...",
+      "title": "pythia-sql-clairvoyance — 高级SQL注入扫描器，具备AI驱动分析",
+      "url": "https://kitploit.com/zh/tools/github/rodhnin/pythia-sql-clairvoyance"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 10 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Meet Pythia, a laboratory rat connected to an artificial intelligence system through implanted brain electrodes. But the real story isn't about the rat ...",
+      "title": "This Rat Is Connected to AI. Are Humans Next? A rat that can ...",
+      "url": "https://www.instagram.com/reel/Dgdl9V9SBTO/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Great to have philosophy, psychoanalysis, broader spiritual practices and psychadelics be brought together into a toothsome mulligan stew of words and thoughts.",
+      "title": "On Anti-Oedipus (feat. Katie Pythia and Weston Robins)",
+      "url": "https://www.youtube.com/watch?v=4rBp8yisXRA"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia Sports, which provides horse and greyhound racing pricing, data and risk management services to bookmakers, was appointed ARC's exclusive PGR data ...",
+      "title": "Pythia Sports Launches New Data Feed for Arena Racing ...",
+      "url": "https://sportsbettingoperator.com/news/pythia-sports-launches-new-data-feed-for-arena-racing-companys-premier-greyhound-racing-service/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 16 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Made for the following body types: Bibo+ Tre, Dionys, LaRue, LavaBod, Muse+, Neobelly, NeoLithe, Pythia, Rosaline, Rue+, TBSE Andor, TBSE Echo, TBSE X, The ...",
+      "title": "Wanderer [Tre, TBSE, Resonecho, Neolithe, Rosaline ...",
+      "url": "https://www.glamourdresser.com/mods/wanderer-tre-tbse-resonecho-neolithe-rosaline-muse-pythia-dionys-yab-rue-lavabod"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Ask Pythia is a magical 1990s desktop simulator set amongst the buzz of tech optimism and cool witchcraft. Answer emails with the correct advice, ...",
+      "title": "Ask Pythia",
+      "url": "https://store.steampowered.com/app/4882070/Ask_Pythia/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 19 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia supports 2,048 tokens. The denser checkpoints and longer context give researchers a controlled way to study training dynamics, long-context behavior, ...",
+      "title": "Ai2's Olmicro Releases 1707 Training Snapshots to ...",
+      "url": "https://alphasignal.ai/repo/ai2-s-olmicro-releases-1-707-training-snapshots-to-expose-how-small-models-learn"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia Sports, which provides horse and greyhound racing pricing, data and risk management services to bookmakers, was appointed ARC's exclusive PGR data ...",
+      "title": "Pythia Sports Launches New Data Feed for Arena Racing ...",
+      "url": "https://sportsbettingoperator.com/news/pythia-sports-launches-new-data-feed-for-arena-racing-companys-premier-greyhound-racing-service/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "The Pythia answered each inquiry without hesitation, which added to her fame. How did she do it? Both the Pythia and her petitioners were prepared for their ...",
+      "title": "The Ancient Greek Who Spotted Projection 2500 Years Ago ...",
+      "url": "https://www.facebook.com/groups/356207880681647/posts/976777421958020/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 23 Stunden",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Download stock image of “The Pythia of the Temple of Apollo at Delphi. Illustration for Las Supersticiones De La Humanidad by Jose Coroleu (F Seix, 1881).",
+      "title": "The Pythia of the Temple of Apollo at Delphi stock image",
+      "url": "https://www.lookandlearn.com/history-images/M533576/The-Pythia-of-the-Temple-of-Apollo-at-Delphi"
+    },
+    {
+      "classification": "match",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Combining sparse autoencoders with activation patching, we extract monosemantic features from. Pythia-70M and Pythia-2.8B while they tackle GSM8K math problems ...",
+      "title": "of-thought reasoning with sparse autoencoding",
+      "url": "https://scholarlypublications.universiteitleiden.nl/download/1887/4308065/1?col=81522199720002711"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Suites of small LMs like Pythia have enabled a wealth of open research. But since Pythia's 2023 release, model training has come a long way.",
+      "title": "Post",
+      "url": "https://x.com/allen_ai/status/2127440276151062577"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 2 Tagen",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "The smoke is already in your lungs before you open your mouth. This is what it was really like to be the Pythia, the Oracle at Delphi: a village girl chosen ...",
+      "title": "Why It Sucks to Be the Oracle at Delphi (in Ancient Greece)",
+      "url": "https://www.youtube.com/watch?v=FXnhxuudOKs"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 2 Tagen",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "PYTHIA 8.3 is a tool: partonic scatterings, strings and hadronization, tuned to data. No hydrodynamics, no thermal medium, no phase transition by ...",
+      "title": "Intermittency and fractality in pp collisions at √s = 7 TeV ...",
+      "url": "https://fisindico.uniandes.edu.co/event/18/contributions/446/attachments/289/406/SILAFAE%202026%20%E2%80%94%20Intermittency%20in%20PYTHIA_261201_081222.PDF"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 2 Tagen",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia: The priestess and oracle at the temple of Apollo at Delphi. Elysian Fields / Isles of the Blessed: A blessed afterlife associated with heroes. The ...",
+      "title": "Lecture Summary: Greek Mythology and Thebes",
+      "url": "https://www.studocu.com/en-us/document/hunter-college-cuny/classical-mythology/lecture-summary-greek-mythology-and-thebes/180562475"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "Our work goes beyond prior external and attributional ap- proaches by directly probing LLM internal representations with mechanistic interpretability. We ...",
+      "title": "of-thought reasoning with sparse autoencoding",
+      "url": "https://scholarlypublications.universiteitleiden.nl/download/1887/4308065/1?col=81522199720002711"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 3 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "of Language Model Training Dynamics. Tatsuki Okada Yusuke Sakai Taro ... GPT-NeoX (Pythia, PyTorch diff 0.0), GPT-2-style LayerNorm (GPT-2 (Radford ...",
+      "title": "LensLapse: In-Browser Logit Lens for Interactive ...",
+      "url": "https://arxiv.org/abs/2611.41539v1"
+    },
+    {
+      "classification": "match",
+      "google_date": "",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "Basically a Pythia for 2026. Architecture-wise, it's a nice data point for ... Author of \"Build a Large Language Model From Scratch\" (amzn.to/4fqvn0D) ...",
+      "title": "Nice! A new suite of fully open models (275M to 2.7B). ...",
+      "url": "https://x.com/rasbt/status/2127808898597900493"
+    },
+    {
+      "classification": "match",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "... (Pythia-70M, \"The capital of Japan is the city of\"), walk through the ... Language Model Training Dynamics (Okada, Sakai, Watanabe) https://arxiv.org ...",
+      "title": "Watching a Language Model Learn with the Logit Lens",
+      "url": "https://www.youtube.com/watch?v=XGdv2BX_Fps"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "Whether you're investigating how model capabilities develop, exploring new architectures or post-training techniques, or adapting a small language model for ...",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in ...",
+      "url": "https://allenai.org/blog/olmicro"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "Language-model agent workflows are usually verified step by step and increasingly organized as teams of role-specialized agents.",
+      "title": "Jointly Verifiable Completion, Information Partitioning and ...",
+      "url": "https://www.preprints.org/frontend/manuscript/1a57bbd0c500668a74544799466c6470/download_pub"
+    },
+    {
+      "classification": "match",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "... Pythia from EleutherAI, which emphasize reproducibility and transparency. Their specific releases and licenses should still be examined individually. 4. The ...",
+      "title": "Open-weight vs proprietary llm comparison 2026",
+      "url": "https://www.facebook.com/kdnuggets/posts/open-weight-or-proprietary-llm-in-2026-the-answer-comes-down-to-four-questions-h/1616843350472095/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "... Language Model Training Dynamics (Okada, Sakai, Watanabe) https://arxiv.org/abs/2611.41539 Narration is an AI-synthesized voice. #Shorts #PaperExplained ...",
+      "title": "When does a language model start saying \"Tokyo\"? #Shorts",
+      "url": "https://www.youtube.com/shorts/UDx1N7Og4C8"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 2 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "At update 2,507 of a language model training run, the gradient suddenly got larger. ... I took a checkpoint and original training batches for each of three Pythia ...",
+      "title": "How Much of a Batch Does It Take to Change the Gradient?",
+      "url": "https://parameterfree.com/2026/12/01/how-much-of-a-batch-does-it-take-to-change-the-gradient/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "Training a language model under a limited budget requires a choice among model size, training token count, and data quality. Larger models, more training tokens ...",
+      "title": "Joint Resource Allocation for Language Model Training ...",
+      "url": "https://www.mdpi.com/2079-9292/15/23/5609/pdf"
+    }
+  ]
+}
