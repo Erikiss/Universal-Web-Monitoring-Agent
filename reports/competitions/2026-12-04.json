@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-04",
+  "checked_at": "2026-12-04T16:07:42+00:00",
+  "competitions": [
+    {
+      "id": "tig",
+      "name": "The Innovation Game",
+      "description": "Live algorithm submissions, public source branches and protocol status. Daily snapshots are not a replay of every blockchain block.",
+      "checks": [
+        {
+          "source_id": "tig-live",
+          "depth": "deep",
+          "status": "unvollständig",
+          "url": "https://github.com/tig-foundation/tig-monorepo",
+          "stats": {
+            "baseline": false,
+            "block_id": "d4c0f144acb8b47f4b53b6c0f93e489a",
+            "block_height": 1455475,
+            "round": 145,
+            "records": 827,
+            "depth": "deep",
+            "coverage": "daily block snapshot; not an exhaustive block history",
+            "source_checks": 30,
+            "pending_sources": 201,
+            "public_branches": 755,
+            "source_errors": 0,
+            "baseline_content_uninspected": 263,
+            "source_coverage": "partial: pending branches are retained for later runs"
+          },
+          "warnings": [],
+          "errors": [
+            "TIG source coverage incomplete: 201 branches pending after 30 checks (max_source_checks=30); no pending source snapshot was advanced"
+          ]
+        },
+        {
+          "source_id": "tig-papers",
+          "depth": "deep",
+          "status": "ok",
+          "url": "https://arxiv.org",
+          "stats": {
+            "baseline": false,
+            "pages": 1,
+            "papers_observed": 0,
+            "cutoff": "2026-12-01T09:14:57.029874Z",
+            "seed_papers": 0
+          },
+          "warnings": [],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "sakana-core-war",
+      "name": "Sakana AI — Core War / Digital Red Queen",
+      "description": "Competitive assembly-program research framework. No continuously operated public submission leaderboard has been verified.",
+      "checks": [
+        {
+          "source_id": "drq-code",
+          "depth": "standard",
+          "status": "ok",
+          "url": "https://github.com/SakanaAI/drq",
+          "stats": {
+            "files": 653,
+            "baseline": false,
+            "depth": "standard",
+            "commit": "6b2f4459f9dc53f3e533ed5f1263129df71067d7",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "drq-project",
+          "depth": "standard",
+          "status": "ok",
+          "url": "https://pub.sakana.ai/drq/",
+          "stats": {
+            "baseline": false,
+            "characters": 44337,
+            "javascript_evaluated": false,
+            "embedded_json_blocks": 0,
+            "linked_resources": 18
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "core-war-papers",
+          "depth": "standard",
+          "status": "ok",
+          "url": "https://arxiv.org",
+          "stats": {
+            "baseline": false,
+            "pages": 1,
+            "papers_observed": 1,
+            "cutoff": "2026-12-01T09:14:59.741092Z",
+            "seed_papers": 1
+          },
+          "warnings": [],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "sakana-sudoku",
+      "name": "Sakana AI — Sudoku-Bench research and status",
+      "description": "The official repository currently marks Sudoku-Bench discontinued; watch for status changes, benchmark updates and new research.",
+      "checks": [
+        {
+          "source_id": "sudoku-repository",
+          "depth": "deep",
+          "status": "ok",
+          "url": "https://github.com/SakanaAI/Sudoku-Bench",
+          "stats": {
+            "files": 1,
+            "baseline": false,
+            "depth": "deep",
+            "commit": "48fd26702ecedbecfe1ffdd3edc91a346c1137e8",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "sudoku-project",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://pub.sakana.ai/sudoku/",
+          "stats": {
+            "baseline": false,
+            "characters": 8635,
+            "javascript_evaluated": false,
+            "embedded_json_blocks": 0,
+            "linked_resources": 26
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "sudoku-papers",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://arxiv.org",
+          "stats": {
+            "baseline": false,
+            "pages": 1,
+            "papers_observed": 4,
+            "cutoff": "2026-12-01T09:15:04.888940Z",
+            "seed_papers": 1
+          },
+          "warnings": [],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "assembly-alife",
+      "name": "Assembly, program evolution and artificial life",
+      "description": "Related research, including Google's Paradigms of Intelligence team; these publications are not Sakana competition entries.",
+      "checks": [
+        {
+          "source_id": "google-poi-publications",
+          "depth": "deep",
+          "status": "ok",
+          "url": "https://github.com/paradigms-of-intelligence/.github",
+          "stats": {
+            "files": 1,
+            "baseline": false,
+            "depth": "deep",
+            "commit": "836952fa24feaf492c3c4e7d9c063267a0a1b75a",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "google-computational-life-code",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://github.com/paradigms-of-intelligence/cubff",
+          "stats": {
+            "files": 60,
+            "baseline": false,
+            "depth": "light",
+            "commit": "f212e849027c98fcf4b242eccfb5fed435223e23",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "assembly-alife-papers",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://arxiv.org",
+          "stats": {
+            "baseline": false,
+            "pages": 1,
+            "papers_observed": 4,
+            "cutoff": "2026-12-01T09:15:13.446439Z",
+            "seed_papers": 4
+          },
+          "warnings": [],
+          "errors": []
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "tig:submission:code:c001_a151:80aa820bef1817e6b025",
+      "kind": "submission",
+      "title": "TIG rceprobe01: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Newly observed submission",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c001_a151",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1453735,
+          "round_submitted": 145,
+          "round_pushed": 147,
+          "round_active": null,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "rceprobe01",
+          "player_id": "0xed965fa467e5aef3be138e21b86217eee8334360",
+          "challenge_id": "c001",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": null,
+        "block_id": "d4c0f144acb8b47f4b53b6c0f93e489a",
+        "height": 1455475,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-04T16:07:42+00:00",
+      "key": "tig-live:tig:submission:code:c001_a151:80aa820bef1817e6b025"
+    },
+    {
+      "id": "tig:source:satisfiability/talos:2c809da5915614c346e3",
+      "kind": "source",
+      "title": "TIG source updated: satisfiability/talos",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/67ac5aaa17f278611f6d32ae1c53968bf0dbb496/tig-algorithms",
+      "detail": "8 added/changed source files; 0 removed; 8 source files total.\nREADME metadata (author supplied):\n* **Challenge Name:** satisfiability\n* **Algorithm Name:** talos\n* **Identity of Submitter:** zhenglcc\n* **Identity of Creator of Algorithmic Method:** zhenglcc\n* **Unique Algorithm Identifier (UAI):** null\nText analysis limited to 4/8 changed files; all source hashes recorded\nStored excerpt truncated: tig-algorithms/src/satisfiability/talos/README.md\nText omitted for oversized/unknown-size file: tig-algorithms/src/satisfiability/talos/track1.rs",
+      "metadata": {
+        "branch": "satisfiability/talos",
+        "head": "67ac5aaa17f278611f6d32ae1c53968bf0dbb496",
+        "previous_head": "67ac5aaa17f278611f6d32ae1c53968bf0dbb496",
+        "changed_files": [
+          "tig-algorithms/src/satisfiability/talos/README.md",
+          "tig-algorithms/src/satisfiability/talos/fuel.rs",
+          "tig-algorithms/src/satisfiability/talos/mod.rs",
+          "tig-algorithms/src/satisfiability/talos/track1.rs",
+          "tig-algorithms/src/satisfiability/talos/track2.rs",
+          "tig-algorithms/src/satisfiability/talos/track3.rs",
+          "tig-algorithms/src/satisfiability/talos/track4.rs",
+          "tig-algorithms/src/satisfiability/talos/track5.rs"
+        ],
+        "removed_files": [],
+        "source_fingerprint": "cf67077f9c5f35b75c5c"
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-04T16:07:42+00:00",
+      "key": "tig-live:tig:source:satisfiability/talos:2c809da5915614c346e3"
+    },
+    {
+      "id": "tig:source:satisfiability/tekinon_v3:edfd4c785f8a729a7671",
+      "kind": "source",
+      "title": "TIG source updated: satisfiability/tekinon_v3",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/72e523a1e87afed75b34ec3dba0bf99f888459e6/tig-algorithms",
+      "detail": "3 added/changed source files; 0 removed; 3 source files total.\nREADME metadata (author supplied):\n* **Challenge Name:** satisfiability\n* **Algorithm Name:** tekinon_v3\n* **Identity of Submitter:** tilk\n* **Identity of Creator of Algorithmic Method:** null\n* **Unique Algorithm Identifier (UAI):** null\nStored excerpt truncated: tig-algorithms/src/satisfiability/tekinon_v3/mod.rs\nStored excerpt truncated: tig-algorithms/src/satisfiability/tekinon_v3/screen.rs",
+      "metadata": {
+        "branch": "satisfiability/tekinon_v3",
+        "head": "72e523a1e87afed75b34ec3dba0bf99f888459e6",
+        "previous_head": "72e523a1e87afed75b34ec3dba0bf99f888459e6",
+        "changed_files": [
+          "tig-algorithms/src/satisfiability/tekinon_v3/README.md",
+          "tig-algorithms/src/satisfiability/tekinon_v3/mod.rs",
+          "tig-algorithms/src/satisfiability/tekinon_v3/screen.rs"
+        ],
+        "removed_files": [],
+        "source_fingerprint": "f045e03a72d809ef38a3"
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-04T16:07:42+00:00",
+      "key": "tig-live:tig:source:satisfiability/tekinon_v3:edfd4c785f8a729a7671"
+    },
+    {
+      "id": "tig:source:satisfiability/ubelos:5c223d57eea47eb3e810",
+      "kind": "source",
+      "title": "TIG source updated: satisfiability/ubelos",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/7d5689179c03505d9d5a7db171576f81b50738d4/tig-algorithms",
+      "detail": "4 added/changed source files; 0 removed; 4 source files total.\nREADME metadata (author supplied):\n* **Challenge Name:** satisfiability\n* **Algorithm Name:** ubelos\n* **Identity of Submitter:** ubelai\n* **Identity of Creator of Algorithmic Method:** null\n* **Unique Algorithm Identifier (UAI):** null\nStored excerpt truncated: tig-algorithms/src/satisfiability/ubelos/mod.rs\nStored excerpt truncated: tig-algorithms/src/satisfiability/ubelos/sp_bcp.rs\nStored excerpt truncated: tig-algorithms/src/satisfiability/ubelos/tekinon.rs",
+      "metadata": {
+        "branch": "satisfiability/ubelos",
+        "head": "7d5689179c03505d9d5a7db171576f81b50738d4",
+        "previous_head": "7d5689179c03505d9d5a7db171576f81b50738d4",
+        "changed_files": [
+          "tig-algorithms/src/satisfiability/ubelos/README.md",
+          "tig-algorithms/src/satisfiability/ubelos/mod.rs",
+          "tig-algorithms/src/satisfiability/ubelos/sp_bcp.rs",
+          "tig-algorithms/src/satisfiability/ubelos/tekinon.rs"
+        ],
+        "removed_files": [],
+        "source_fingerprint": "5d563f12e2f84ec54e7e"
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-04T16:07:42+00:00",
+      "key": "tig-live:tig:source:satisfiability/ubelos:5c223d57eea47eb3e810"
+    },
+    {
+      "id": "arxiv:2612.04990:v1:2026-12-03T04:56:58Z",
+      "kind": "paper_published",
+      "title": "EvoReasoner: Geometry Guided Expert Specialization for Recursive Reasoning",
+      "url": "https://arxiv.org/abs/2612.04990v1",
+      "detail": "Recursive reasoning models extend computation by repeatedly applying shared parameters, yet a single shared transition function must serve solved inputs and unresolved hard instances alike. Adapting parameters to those unresolved instances while preserving fast early inference requires a common signal that both selects a specialist's training population and triggers that specialist on new inputs. We introduce EvoReasoner, a geometry guided expert cascade that uses recurrent classification token (CLS) representations as this shared operational interface. At an intermediate recurrent checkpoint, principal component analysis and binary K means partition CLS states into two clusters, which training correctness labels identify as success enriched and failure enriched regions. Each successor expert inherits its parent's parameters, doubles the maximum recurrent step budget, and fine tunes on the failure enriched training subset with a one sided alignment objective referenced to the parent's success enriched states. At inference, each nonterminal expert projects its intermediate CLS state onto the frozen partition to complete the instance locally or forward it to the next specialist. Across Sudoku Extreme, N-Queens, Nonogram, Maze Hard, and Graph Coloring, EvoReasoner improves exact match accuracy over standalone Tiny Recursive Model (TRM) baselines. On Sudoku Extreme, the three expert cascade reaches 95.78% exact match at 28.76 mean executed recurrent steps, improving on standalone TRM-64 by 9.45 percentage points while using 55.06% fewer steps than a flat 64 step execution. Component controls and frozen expert router comparisons isolate the contributions of subset fine tuning, geometric routing, and conditional expert retention.",
+      "published": "2026-12-03T04:56:58Z",
+      "updated": "2026-12-03T04:56:58Z",
+      "metadata": {
+        "paper_id": "2612.04990",
+        "version": 1,
+        "updated": "2026-12-03T04:56:58Z",
+        "authors": [
+          "Haowen Chen",
+          "Han Li",
+          "Junyu Zhong",
+          "Guozhang Chen"
+        ],
+        "previous_version": null
+      },
+      "source_id": "sudoku-papers",
+      "competition_id": "sakana-sudoku",
+      "detected_at": "2026-12-04T16:07:42+00:00",
+      "key": "sudoku-papers:arxiv:2612.04990:v1:2026-12-03T04:56:58Z"
+    },
+    {
+      "id": "arxiv:2610.30068:v4:2026-12-03T18:11:41Z",
+      "kind": "paper_discovered",
+      "title": "Loopholing All the Way: Language Modeling with pure Self-Conditioning",
+      "url": "https://arxiv.org/abs/2610.30068v4",
+      "detail": "Recent Diffusion Language Models (DLMs) use Self-Conditioning (SC), or Loopholing, to improve their performance. While SC is traditionally seen as an auxiliary heuristic, its empirical success raises the question: can a continuous generative model be based purely on Self-Conditioning? We answer affirmatively with LAW (``Loopholing All the Way''), which propagates the Expected Embedding under the denoiser's prediction across steps, decoding the tokens once, at the end. On Sudoku, LAW outperforms previous Discrete and Continuous Diffusion Models, including Loopholing Discrete Diffusion. On Maze, LAW is the most accurate from 2 to 64 NFE. After training on TinyGSM and sampling at temperature 1 with 1024 NFE, LAW solves 42.2% of GSM8K problems against 34.5% for uniform Loopholing Discrete Diffusion. Additionally, fine-tuning a pre-trained Uniform Diffusion Model (Duo) with LAW increases its accuracy from 17.2% to 48.1%. Finally, on OpenWebText, LAW pushes the Pareto frontier and approaches Autoregressive Models (ARMs) with 64 NFE. Find our code at https://github.com/ilievanadezhda/law.",
+      "published": "2026-10-21T17:25:08Z",
+      "updated": "2026-12-03T18:11:41Z",
+      "metadata": {
+        "paper_id": "2610.30068",
+        "version": 4,
+        "updated": "2026-12-03T18:11:41Z",
+        "authors": [
+          "Adrien Deschenaux",
+          "Nadezhda Ilieva",
+          "Justin Deschenaux",
+          "Manuel Madeira",
+          "Dorina Thanou",
+          "Aurélien Lucchi",
+          "Antonio Orvieto",
+          "Caglar Gulcehre",
+          "Pascal Frossard"
+        ],
+        "previous_version": null
+      },
+      "source_id": "sudoku-papers",
+      "competition_id": "sakana-sudoku",
+      "detected_at": "2026-12-04T16:07:42+00:00",
+      "key": "sudoku-papers:arxiv:2610.30068:v4:2026-12-03T18:11:41Z"
+    }
+  ],
+  "error_count": 1
+}
