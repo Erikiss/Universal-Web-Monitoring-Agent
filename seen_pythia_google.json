@@ -1702,10 +1702,19 @@
       "url": "https://zhuanlan.zhihu.com/p/2096482642027983491"
     }
   },
-  "last_attempt_at": "2026-12-03T08:19:11+00:00",
+  "last_attempt_at": "2026-12-04T15:23:31+00:00",
   "last_errors": [],
-  "last_success_at": "2026-12-03T08:19:11+00:00",
-  "pending": {},
+  "last_success_at": "2026-12-04T15:23:31+00:00",
+  "pending": {
+    "https://aclanthology.org/people/patrick-shafto/": {
+      "first_seen_at": "2026-12-04T15:23:31+00:00",
+      "google_date": "vor 10 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "By analyzing annotated speech samples from specified age ranges of four children and intermediate training checkpoints of the Pythia-70m language model ...",
+      "title": "Patrick Shafto",
+      "url": "https://aclanthology.org/people/patrick-shafto/"
+    }
+  },
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
