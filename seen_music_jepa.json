@@ -30,7 +30,7 @@
     "GitHub Metadaten smikoo1000-svg/Fnf": "FetchError: HTTP 404: https://api.github.com/repos/smikoo1000-svg/Fnf",
     "Hugging Face Modell standardmodelbio/SMB-v1-1.7B-Structure": "FetchError: HTTP 401: https://huggingface.co/api/models/standardmodelbio/SMB-v1-1.7B-Structure"
   },
-  "last_checked": "2026-12-03T09:21:07+00:00",
+  "last_checked": "2026-12-04T16:20:37+00:00",
   "observations": {
     "arxiv": {
       "links": [],
@@ -1701,13 +1701,21 @@
       "exact_paper": false,
       "links": [],
       "related": true,
-      "stamp": "36be5efc5035a67d9abcbeef97f23234d3733bb09057cddc30352d532d2a1c89"
+      "stamp": "28f44321967a689c2862899765aa22b9f8f024a462a01a782f33de0443498285"
     },
     "Sound-of-AI-Lab-Open-Science/music-understanding-baselines": {
       "exact_paper": false,
       "links": [],
       "related": true,
       "stamp": "9b2f0ae4a073526ce05c67eabcdaeded3e804fe4ae3ceef719af7b74419a9772"
+    },
+    "Sound-of-AI-Lab-Open-Science/musymjepa": {
+      "exact_paper": false,
+      "links": [
+        "https://huggingface.co/SoundOfAILabs/MuSymJEPA"
+      ],
+      "related": true,
+      "stamp": "22edfa7cdff3374eb5ee96131a11892969c5a21fb7e2041586e42f86113eb9ba"
     },
     "SuperInstance/fleet-jepa-midi": {
       "exact_paper": true,
@@ -2760,6 +2768,22 @@
       "links": [],
       "related": false,
       "stamp": "3fa992fdd419668059a3778493bddddce2a31d94fc5bdd4d6e5d9363b126d20a"
+    },
+    "liuziyang839/ai-for-music": {
+      "exact_paper": false,
+      "links": [
+        "https://github.com/liuziyang839/LICENSE",
+        "https://github.com/liuziyang839/README.zh-CN.md",
+        "https://github.com/liuziyang839/ai-for-music",
+        "https://github.com/liuziyang839/ai/README.md",
+        "https://github.com/liuziyang839/docs/README.md",
+        "https://github.com/liuziyang839/docs/screenshots/mixer-overview.png",
+        "https://github.com/liuziyang839/docs/screenshots/score-engraving.png",
+        "https://github.com/liuziyang839/docs/screenshots/song-analysis.png",
+        "https://github.com/liuziyang839/docs/screenshots/workspace-overview.png"
+      ],
+      "related": true,
+      "stamp": "4dac079e87a934dba455653501a28bf6e312a96e66dee7977383037ec47b2fb9"
     },
     "prateekstark/svs-retnet-jepa": {
       "exact_paper": false,
