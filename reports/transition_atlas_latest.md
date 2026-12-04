@@ -1,4 +1,4 @@
-# Transition-Atlas watch — 2026-12-03T09:26:16Z
+# Transition-Atlas watch — 2026-12-04T16:24:38Z
 
 Originalpaper: https://arxiv.org/abs/2609.12591
 Neue Hinweise: 0 | fehlgeschlagene Quellenchecks: 0
