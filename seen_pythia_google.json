@@ -738,6 +738,15 @@
       "title": "mradermacher/pythia-410m-i1-GGUF - Pirate Face",
       "url": "https://pirateface.co/mradermacher/pythia-410m-i1-GGUF"
     },
+    "https://repocloud.io/categories/ai/?page=4": {
+      "delivered_at": "2026-12-05T15:57:22+00:00",
+      "first_seen_at": "2026-12-05T15:56:59+00:00",
+      "google_date": "vor 14 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
+      "title": "AI apps - Page 4",
+      "url": "https://repocloud.io/categories/ai/?page=4"
+    },
     "https://repocloud.io/details/Bloomberg%20Terminal/": {
       "delivered_at": "2026-10-24T11:40:20+00:00",
       "first_seen_at": "2026-10-24T11:40:00+00:00",
@@ -1034,6 +1043,15 @@
       "snippet": "... Language Model (LLM), a complex, multi- stage computational pipeline unfolds ... They used various datasets and tested different models, such as: - Pythia ...",
       "title": "# ***ℹ******ℹ******ℹ****** What Is LLM Inference ? ****** ...",
       "url": "https://www.facebook.com/groups/2675412082839539/posts/2875361079511304/"
+    },
+    "https://www.facebook.com/groups/429305511132495/posts/2211689316227430/": {
+      "delivered_at": "2026-12-05T15:57:22+00:00",
+      "first_seen_at": "2026-12-05T15:56:59+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "https://github.com/EleutherAI/gpt-neox GPT4ALL gpt4all: a chatbot trained ... https://github.com/EleutherAI/polyglot Pythia Interpreting Autoregressive ...",
+      "title": "Buy Private Game Development Repositories for LLM ...",
+      "url": "https://www.facebook.com/groups/429305511132495/posts/2211689316227430/"
     },
     "https://www.facebook.com/groups/482308113525227/posts/1732958508460175/": {
       "delivered_at": "2026-10-23T12:09:52+00:00",
@@ -1386,6 +1404,15 @@
       "title": "Nishantha Ruwan - Beyond SAEs",
       "url": "https://www.linkedin.com/posts/nishantha-ruwan-15b301b2_beyond-saes-consistent-concept-discovery-activity-7517950489972338688-Qgyw"
     },
+    "https://www.linkedin.com/pulse/age-understanding-thomas-jiralerspong-gq5yf": {
+      "delivered_at": "2026-12-05T15:57:22+00:00",
+      "first_seen_at": "2026-12-05T15:56:59+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... mechanistic interpretability ... We have to ensure that projects like Ai2's OLMo, EleutherAI's Pythia, the Marin project and Trillium Labs are well funded.",
+      "title": "The Age of Understanding",
+      "url": "https://www.linkedin.com/pulse/age-understanding-thomas-jiralerspong-gq5yf"
+    },
     "https://www.linkedin.com/pulse/open-weights-data-american-ai-leadership-jose-m-plehn-ph-d--f4dhe": {
       "delivered_at": "2026-11-22T14:55:40+00:00",
       "first_seen_at": "2026-11-22T14:55:18+00:00",
@@ -1714,32 +1741,7 @@
   "last_attempt_at": "2026-12-05T15:56:59+00:00",
   "last_errors": [],
   "last_success_at": "2026-12-05T15:56:59+00:00",
-  "pending": {
-    "https://repocloud.io/categories/ai/?page=4": {
-      "first_seen_at": "2026-12-05T15:56:59+00:00",
-      "google_date": "vor 14 Stunden",
-      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
-      "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
-      "title": "AI apps - Page 4",
-      "url": "https://repocloud.io/categories/ai/?page=4"
-    },
-    "https://www.facebook.com/groups/429305511132495/posts/2211689316227430/": {
-      "first_seen_at": "2026-12-05T15:56:59+00:00",
-      "google_date": "",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "https://github.com/EleutherAI/gpt-neox GPT4ALL gpt4all: a chatbot trained ... https://github.com/EleutherAI/polyglot Pythia Interpreting Autoregressive ...",
-      "title": "Buy Private Game Development Repositories for LLM ...",
-      "url": "https://www.facebook.com/groups/429305511132495/posts/2211689316227430/"
-    },
-    "https://www.linkedin.com/pulse/age-understanding-thomas-jiralerspong-gq5yf": {
-      "first_seen_at": "2026-12-05T15:56:59+00:00",
-      "google_date": "",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "... mechanistic interpretability ... We have to ensure that projects like Ai2's OLMo, EleutherAI's Pythia, the Marin project and Trillium Labs are well funded.",
-      "title": "The Age of Understanding",
-      "url": "https://www.linkedin.com/pulse/age-understanding-thomas-jiralerspong-gq5yf"
-    }
-  },
+  "pending": {},
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
