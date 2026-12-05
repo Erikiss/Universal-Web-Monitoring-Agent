@@ -1711,10 +1711,35 @@
       "url": "https://zhuanlan.zhihu.com/p/2096482642027983491"
     }
   },
-  "last_attempt_at": "2026-12-04T15:23:31+00:00",
+  "last_attempt_at": "2026-12-05T15:56:59+00:00",
   "last_errors": [],
-  "last_success_at": "2026-12-04T15:23:31+00:00",
-  "pending": {},
+  "last_success_at": "2026-12-05T15:56:59+00:00",
+  "pending": {
+    "https://repocloud.io/categories/ai/?page=4": {
+      "first_seen_at": "2026-12-05T15:56:59+00:00",
+      "google_date": "vor 14 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
+      "title": "AI apps - Page 4",
+      "url": "https://repocloud.io/categories/ai/?page=4"
+    },
+    "https://www.facebook.com/groups/429305511132495/posts/2211689316227430/": {
+      "first_seen_at": "2026-12-05T15:56:59+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "https://github.com/EleutherAI/gpt-neox GPT4ALL gpt4all: a chatbot trained ... https://github.com/EleutherAI/polyglot Pythia Interpreting Autoregressive ...",
+      "title": "Buy Private Game Development Repositories for LLM ...",
+      "url": "https://www.facebook.com/groups/429305511132495/posts/2211689316227430/"
+    },
+    "https://www.linkedin.com/pulse/age-understanding-thomas-jiralerspong-gq5yf": {
+      "first_seen_at": "2026-12-05T15:56:59+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... mechanistic interpretability ... We have to ensure that projects like Ai2's OLMo, EleutherAI's Pythia, the Marin project and Trillium Labs are well funded.",
+      "title": "The Age of Understanding",
+      "url": "https://www.linkedin.com/pulse/age-understanding-thomas-jiralerspong-gq5yf"
+    }
+  },
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
