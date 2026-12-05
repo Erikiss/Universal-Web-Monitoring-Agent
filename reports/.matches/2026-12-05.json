@@ -1,0 +1,93 @@
+[
+  {
+    "author": "Zvi",
+    "baseScore": 22,
+    "id": "E8xAPWLcsemKeenMm",
+    "postedAt": "2026-12-05T13:10:51.305Z",
+    "section": "Personal/All",
+    "title": "AI Makes Breakthroughs in Cryptography",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography",
+    "visualEvidence": [
+      "img \ud83e\udee1   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/BK7E4jHNMykpnt796/d1npgvvemallibub9hlm  Product Hunt ",
+      "figure       ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/E8xAPWLcsemKeenMm/wqubfywtqjxtcdbxahxw   ",
+      "figure       "
+    ],
+    "visualizationScore": 15,
+    "wordCount": 8669
+  },
+  {
+    "author": "williawa",
+    "baseScore": 13,
+    "id": "rDaHDJoxGbFyGrYod",
+    "postedAt": "2026-12-05T10:23:54.080Z",
+    "section": "Frontpage",
+    "title": "Unbraided (&Can you intuit 4d space better than Astra?)",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/rDaHDJoxGbFyGrYod/unbraided-and-can-you-intuit-4d-space-better-than-astra",
+    "visualEvidence": [
+      "figure     Accurate orbital mechanics! Modulo accurate 4d gravity falling off as , thus not allowing the existence of stable orbits (pictured: would not be a stable orbit)  Unbraid",
+      "img Yes. Accurate orbital mechanics! Modulo the fact that gravity would fall off with 1/r^3, not allowing for the existence of orbits.   https://res.cloudinary.com/lesswrong-2-0/im",
+      "figure      Think of it like a 2d creature lifted into 3d. Fortunately you can also rotate your eyes/bodyily orientation about the axis you are facing, allowing you to see all the ",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796391963/lexical_client_uploads/hoyxnzdj9unhau7uqzwy.png   "
+    ],
+    "visualizationScore": 8,
+    "wordCount": 4364
+  },
+  {
+    "author": "tvb",
+    "baseScore": 3,
+    "id": "yg46hoKTRPE8AYGRq",
+    "postedAt": "2026-12-04T22:53:56.431Z",
+    "section": "Frontpage",
+    "title": "Detecting Steganographic Reasoning Capability via Transfer Learning Effects",
+    "topicScore": 4,
+    "url": "https://www.lesswrong.com/posts/yg46hoKTRPE8AYGRq/detecting-steganographic-reasoning-capability-via-transfer",
+    "visualEvidence": [
+      "figure     Figure 1 : An overview of our detection protocol for steganographic reasoning capabilities. (a) We fine-tune the model under test on a measurement task (A5 group side ta",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796311383/lexical_client_uploads/furpnz0wtykipvh92qyd.png   Figure 1 : An overview of our detection protocol",
+      "figure     Figure 2: The setup we use to elicit steganographic reasoning capabilities in models via supervised fine-tuning. The main task reasoning (in blue) is the cover for the s",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796312675/lexical_client_uploads/ehwmcucrjhjsxqczhwbz.png   Figure 2: The setup we use to elicit steganograp",
+      "table     Side Task Description Example rolling_mod_sum Running sum of a number sequence, taken mod m after each number. mod 3: [2, 1, 5, 4, 4] \u2192 [2, 0, 2, 0, 1] limited_arithmetic"
+    ],
+    "visualizationScore": 55,
+    "wordCount": 3389
+  },
+  {
+    "author": "TheBatmanofButler",
+    "baseScore": 1,
+    "id": "zECsvugvt47efiEFA",
+    "postedAt": "2026-12-04T22:37:44.907Z",
+    "section": "Frontpage",
+    "title": "How Do You Verify a Computation You\u2019re Not Allowed to See?",
+    "topicScore": 5,
+    "url": "https://www.lesswrong.com/posts/zECsvugvt47efiEFA/how-do-you-verify-a-computation-you-re-not-allowed-to-see",
+    "visualEvidence": [
+      "figure     Courtesy of Astra 6.2 AI disclosure: I used Astra 6.2 to assist with research, technical fact-checking, editing, illustration, and this AI disclosure. TL;DR: In this pos",
+      "img An elegant scientific editorial illustration of a complex neural network diagram printed on aged ivory paper, with almost all of its internal layers concealed behind thick blac",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796363105/lexical_client_uploads/mbcifuikdwzwa2smytmf.png  I think that if I were writing this article a yea"
+    ],
+    "visualizationScore": 7,
+    "wordCount": 4107
+  },
+  {
+    "author": "Jennifer Lin",
+    "baseScore": 22,
+    "id": "gKcntpv2sJQzAEGEb",
+    "postedAt": "2026-12-04T18:52:18.810Z",
+    "section": "Frontpage",
+    "title": "Understanding compositional representation learning with the staircase model",
+    "topicScore": 8,
+    "url": "https://www.lesswrong.com/posts/gKcntpv2sJQzAEGEb/understanding-compositional-representation-learning-with-the",
+    "visualEvidence": [
+      "figure     Figure 1. The early-time learning hierarchy. Arrows link learned features to the higher-order use of the learned features for prediction. See the bullet points in the te",
+      "img Screenshot 2026-12-03 at 1.22.11\u202fPM.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796325958/lexical_client_uploads/mq57sc2apwrdtitzp2ka.png   Figure 1. The earl",
+      "figure     Figure 2. Numerical results from integrating the MFT equations in the note with learning rate (solid lines), and early-time perturbative results (dashed lines). On the l",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796138312/lexical_client_uploads/pdn9yyf76fmvzdh5ni9o.png   Figure 2. Numerical results from integrating the MFT equa"
+    ],
+    "visualizationScore": 12,
+    "wordCount": 1880
+  }
+]
