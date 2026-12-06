@@ -1738,10 +1738,35 @@
       "url": "https://zhuanlan.zhihu.com/p/2096482642027983491"
     }
   },
-  "last_attempt_at": "2026-12-05T15:56:59+00:00",
+  "last_attempt_at": "2026-12-06T15:58:26+00:00",
   "last_errors": [],
-  "last_success_at": "2026-12-05T15:56:59+00:00",
-  "pending": {},
+  "last_success_at": "2026-12-06T15:58:26+00:00",
+  "pending": {
+    "https://www.itpro.com/artificial-intelligence/mlops/the-hidden-cost-of-data-poisoning-in-machine-learning": {
+      "first_seen_at": "2026-12-06T15:58:26+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "... language model into disclosing sensitive data. Meanwhile, another ... Pythia to proprietary platforms like ChatGPT. How does this threat affect ...",
+      "title": "The hidden cost of data poisoning in machine learning",
+      "url": "https://www.itpro.com/artificial-intelligence/mlops/the-hidden-cost-of-data-poisoning-in-machine-learning"
+    },
+    "https://www.youtube.com/shorts/Qs-vaC9eWCc": {
+      "first_seen_at": "2026-12-06T15:58:26+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "... language model (LLM) reads a word, its attention has to add up to exactly ... Pythia. The idea is now built into Hugging Face Transformers, and ...",
+      "title": "Delete 4 Words, and AI Gets Dumb (Attention Sinks) #llms ...",
+      "url": "https://www.youtube.com/shorts/Qs-vaC9eWCc"
+    },
+    "https://x.com/bremen79/status/2128363916870951065": {
+      "first_seen_at": "2026-12-06T15:58:26+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Dec 1. At update 2,507 of a language model training run, the gradient spiked. ... Dec 1. On Pythia 1B the pattern was “season than season than”. Filling 1 ...",
+      "title": "Francesco Orabona",
+      "url": "https://x.com/bremen79/status/2128363916870951065"
+    }
+  },
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
