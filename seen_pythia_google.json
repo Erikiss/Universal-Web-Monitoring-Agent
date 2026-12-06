@@ -1359,6 +1359,15 @@
       "title": "Hinton: AI isn't code you can just read \"No, ...",
       "url": "https://www.instagram.com/reel/De6ebItgZNv/"
     },
+    "https://www.itpro.com/artificial-intelligence/mlops/the-hidden-cost-of-data-poisoning-in-machine-learning": {
+      "delivered_at": "2026-12-06T15:58:50+00:00",
+      "first_seen_at": "2026-12-06T15:58:26+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "... language model into disclosing sensitive data. Meanwhile, another ... Pythia to proprietary platforms like ChatGPT. How does this threat affect ...",
+      "title": "The hidden cost of data poisoning in machine learning",
+      "url": "https://www.itpro.com/artificial-intelligence/mlops/the-hidden-cost-of-data-poisoning-in-machine-learning"
+    },
     "https://www.legalpythia.com/case-studies/ambrosys": {
       "delivered_at": "2026-11-17T16:30:33+00:00",
       "first_seen_at": "2026-11-17T16:30:06+00:00",
@@ -1611,6 +1620,15 @@
       "title": "IQuest-Q1 is a sparse Mixture-of-Experts foundation model ...",
       "url": "https://www.threads.com/@sipirtu/post/De1ArVPDrgB/i-quest-q-is-a-sparse-mixture-of-experts-foundation-model-with-billion/"
     },
+    "https://www.youtube.com/shorts/Qs-vaC9eWCc": {
+      "delivered_at": "2026-12-06T15:58:50+00:00",
+      "first_seen_at": "2026-12-06T15:58:26+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "... language model (LLM) reads a word, its attention has to add up to exactly ... Pythia. The idea is now built into Hugging Face Transformers, and ...",
+      "title": "Delete 4 Words, and AI Gets Dumb (Attention Sinks) #llms ...",
+      "url": "https://www.youtube.com/shorts/Qs-vaC9eWCc"
+    },
     "https://www.youtube.com/shorts/ddiK6P2Qm5s": {
       "delivered_at": "2026-11-23T18:46:49+00:00",
       "first_seen_at": "2026-11-23T18:46:27+00:00",
@@ -1710,6 +1728,15 @@
       "title": "\"Haven't read this yet (tho \"polysemantacy is just not-being- ...",
       "url": "https://x.com/_aidan_clark_/status/2110829883261960249"
     },
+    "https://x.com/bremen79/status/2128363916870951065": {
+      "delivered_at": "2026-12-06T15:58:50+00:00",
+      "first_seen_at": "2026-12-06T15:58:26+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Dec 1. At update 2,507 of a language model training run, the gradient spiked. ... Dec 1. On Pythia 1B the pattern was “season than season than”. Filling 1 ...",
+      "title": "Francesco Orabona",
+      "url": "https://x.com/bremen79/status/2128363916870951065"
+    },
     "https://x.com/pratyushmaini/status/2122496448319357245": {
       "delivered_at": "2026-11-17T16:30:33+00:00",
       "first_seen_at": "2026-11-17T16:30:06+00:00",
@@ -1741,32 +1768,7 @@
   "last_attempt_at": "2026-12-06T15:58:26+00:00",
   "last_errors": [],
   "last_success_at": "2026-12-06T15:58:26+00:00",
-  "pending": {
-    "https://www.itpro.com/artificial-intelligence/mlops/the-hidden-cost-of-data-poisoning-in-machine-learning": {
-      "first_seen_at": "2026-12-06T15:58:26+00:00",
-      "google_date": "vor 2 Tagen",
-      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
-      "snippet": "... language model into disclosing sensitive data. Meanwhile, another ... Pythia to proprietary platforms like ChatGPT. How does this threat affect ...",
-      "title": "The hidden cost of data poisoning in machine learning",
-      "url": "https://www.itpro.com/artificial-intelligence/mlops/the-hidden-cost-of-data-poisoning-in-machine-learning"
-    },
-    "https://www.youtube.com/shorts/Qs-vaC9eWCc": {
-      "first_seen_at": "2026-12-06T15:58:26+00:00",
-      "google_date": "vor 3 Tagen",
-      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
-      "snippet": "... language model (LLM) reads a word, its attention has to add up to exactly ... Pythia. The idea is now built into Hugging Face Transformers, and ...",
-      "title": "Delete 4 Words, and AI Gets Dumb (Attention Sinks) #llms ...",
-      "url": "https://www.youtube.com/shorts/Qs-vaC9eWCc"
-    },
-    "https://x.com/bremen79/status/2128363916870951065": {
-      "first_seen_at": "2026-12-06T15:58:26+00:00",
-      "google_date": "",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "Dec 1. At update 2,507 of a language model training run, the gradient spiked. ... Dec 1. On Pythia 1B the pattern was “season than season than”. Filling 1 ...",
-      "title": "Francesco Orabona",
-      "url": "https://x.com/bremen79/status/2128363916870951065"
-    }
-  },
+  "pending": {},
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
