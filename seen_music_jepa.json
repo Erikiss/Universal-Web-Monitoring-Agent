@@ -30,7 +30,7 @@
     "GitHub Metadaten smikoo1000-svg/Fnf": "FetchError: HTTP 404: https://api.github.com/repos/smikoo1000-svg/Fnf",
     "Hugging Face Modell standardmodelbio/SMB-v1-1.7B-Structure": "FetchError: HTTP 401: https://huggingface.co/api/models/standardmodelbio/SMB-v1-1.7B-Structure"
   },
-  "last_checked": "2026-12-05T16:31:26+00:00",
+  "last_checked": "2026-12-06T16:32:52+00:00",
   "observations": {
     "arxiv": {
       "links": [],
@@ -2783,7 +2783,7 @@
         "https://github.com/liuziyang839/docs/screenshots/workspace-overview.png"
       ],
       "related": true,
-      "stamp": "4dac079e87a934dba455653501a28bf6e312a96e66dee7977383037ec47b2fb9"
+      "stamp": "647801ae782210db031edb52fbdb8dd7bc6a4b5ae5e0e3cb8deb137339995e08"
     },
     "prateekstark/svs-retnet-jepa": {
       "exact_paper": false,
