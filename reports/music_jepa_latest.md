@@ -1,7 +1,7 @@
 # Music-JEPA — Prüfbericht
-2026-12-06T16:32:52+00:00
+2026-12-07T20:58:11+00:00
 
-Tagesalarm: 0 Meldungen.
+Tagesalarm: 2 Meldungen.
 Neue Drittanbieter-Signale dieses Laufs: 0 (kein Tagesalarm).
 Wochensammlung dieses Laufs: 0 Quellen.
 Für spätere Wochensammlung vorgemerkt: 0 Quellen.
@@ -9,17 +9,27 @@ Nächste Wochensammlung frühestens: 2026-12-10T09:21:07+00:00 (nächster Lauf; 
 Abruffehler in diesem Lauf: 3.
 
 # Music-JEPA — täglicher Alarm
-2026-12-06T16:32:52+00:00
+2026-12-07T20:58:11+00:00
 
 Klare Quellenänderung bedeutet NICHT automatisch: Code und Gewichte veröffentlicht.
 
 ## Status der direkt überwachten Quellen
 arXiv-Paper: keine neue Änderung erkannt (Erstabruf setzt nur den Vergleichsstand).
-Offizielle Projektseite: keine neue Änderung erkannt (Erstabruf setzt nur den Vergleichsstand).
-Dateien der offiziellen Demo-Website: keine neue Änderung erkannt (Erstabruf setzt nur den Vergleichsstand).
+Offizielle Projektseite: ÄNDERUNG ERKANNT — klarer Treffer an direkt überwachter Quelle.
+Dateien der offiziellen Demo-Website: ÄNDERUNG ERKANNT — klarer Treffer an direkt überwachter Quelle.
 
 ## A. KLARE TREFFER — direkte Paper-/Projektänderungen
-Neue Meldungen: 0.
+Neue Meldungen: 2.
+
+### Projektseite geaendert (keine inhaltliche Release-Pruefung)
+https://zzwaang.github.io/music-jepa-demo/
+Herkunft: Direkte Überwachung der Paper-/Projektquelle; kein Suchtreffer.
+- Das HTML der offiziellen Projektseite hat sich geändert.
+
+### Projekt-Repository geaendert (auch Medien/Assets)
+https://github.com/ZZWaang/music-jepa-demo
+Herkunft: Direkte Überwachung der Paper-/Projektquelle; kein Suchtreffer.
+- Dateien der offiziellen Demo-Website wurden geändert (einschließlich Medien/Assets).
 
 ## B. AUTOREN-/PROJEKTHINWEISE — kein bestätigter Release
 Neue Meldungen: 0.

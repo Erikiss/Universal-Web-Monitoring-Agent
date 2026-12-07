@@ -30,7 +30,7 @@
     "GitHub Metadaten smikoo1000-svg/Fnf": "FetchError: HTTP 404: https://api.github.com/repos/smikoo1000-svg/Fnf",
     "Hugging Face Modell standardmodelbio/SMB-v1-1.7B-Structure": "FetchError: HTTP 401: https://huggingface.co/api/models/standardmodelbio/SMB-v1-1.7B-Structure"
   },
-  "last_checked": "2026-12-06T16:32:52+00:00",
+  "last_checked": "2026-12-07T20:58:11+00:00",
   "observations": {
     "arxiv": {
       "links": [],
@@ -419,13 +419,13 @@
       ]
     },
     "project-page": {
-      "html_sha256": "e1b2113512b51007d0f3918346cda0cfd80e532b977e1257b6894fd6a103f40f",
+      "html_sha256": "fe77065d5da121c6e8a386cbe94e50f0b910b0cb9277dd3da38b9b89c8059926",
       "links": [
         "https://github.com/ZZWaang/music-jepa"
       ]
     },
     "project-source": {
-      "tree_sha": "8fc0d3d18f286a1e9faa5e09c541ff842207ae11"
+      "tree_sha": "ad9087dc252e146917399d2fd7b0d41e0f0b3e63"
     },
     "repo:ADEPT-ORG/JEPA-Survey": {
       "code_files": [
@@ -1857,7 +1857,7 @@
       "exact_paper": false,
       "links": [],
       "related": true,
-      "stamp": "034d035ebb04fbe612c765c2c399a1503083fed00390b9b08905ff177c99bb2b"
+      "stamp": "2503add46e0bdd721f75726ee345fe847562e64e6010953db0d17ad167623348"
     },
     "ZZWaang/polyphonic-chord-texture-disentanglement": {
       "exact_paper": false,
@@ -2777,13 +2777,17 @@
         "https://github.com/liuziyang839/ai-for-music",
         "https://github.com/liuziyang839/ai/README.md",
         "https://github.com/liuziyang839/docs/README.md",
-        "https://github.com/liuziyang839/docs/screenshots/mixer-overview.png",
+        "https://github.com/liuziyang839/docs/screenshots/arrange-part.webp",
+        "https://github.com/liuziyang839/docs/screenshots/arrange-song.webp",
+        "https://github.com/liuziyang839/docs/screenshots/drum-sequencer.webp",
+        "https://github.com/liuziyang839/docs/screenshots/mixer.webp",
+        "https://github.com/liuziyang839/docs/screenshots/overview.webp",
         "https://github.com/liuziyang839/docs/screenshots/score-engraving.png",
         "https://github.com/liuziyang839/docs/screenshots/song-analysis.png",
-        "https://github.com/liuziyang839/docs/screenshots/workspace-overview.png"
+        "https://github.com/liuziyang839/docs/screenshots/synth-window.webp"
       ],
       "related": true,
-      "stamp": "647801ae782210db031edb52fbdb8dd7bc6a4b5ae5e0e3cb8deb137339995e08"
+      "stamp": "ea422052e96736f0349eb2bfc9b0cb4771e7cbcedb634e84701a7f201c99c76c"
     },
     "prateekstark/svs-retnet-jepa": {
       "exact_paper": false,
