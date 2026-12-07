@@ -1765,10 +1765,43 @@
       "url": "https://zhuanlan.zhihu.com/p/2096482642027983491"
     }
   },
-  "last_attempt_at": "2026-12-06T15:58:26+00:00",
+  "last_attempt_at": "2026-12-07T20:15:04+00:00",
   "last_errors": [],
-  "last_success_at": "2026-12-06T15:58:26+00:00",
-  "pending": {},
+  "last_success_at": "2026-12-07T20:15:04+00:00",
+  "pending": {
+    "https://huggingface.co/EleutherAI/sae-pythia-70m-32k/blame/main/layers.3/sae.safetensors": {
+      "first_seen_at": "2026-12-07T20:15:04+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "We're on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Blame for layers.3/sae.safetensors · EleutherAI/sae-pythia- ...",
+      "url": "https://huggingface.co/EleutherAI/sae-pythia-70m-32k/blame/main/layers.3/sae.safetensors"
+    },
+    "https://huggingface.co/Ppear/pythia-6.9b-grpo/tree/70e676d752b69049e5ab722b4bdc2d7c92ebe861": {
+      "first_seen_at": "2026-12-07T20:15:04+00:00",
+      "google_date": "vor 12 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Run Ppear/pythia-6.9b-grpo on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.",
+      "title": "Ppear/pythia-6.9b-grpo at 70e676d",
+      "url": "https://huggingface.co/Ppear/pythia-6.9b-grpo/tree/70e676d752b69049e5ab722b4bdc2d7c92ebe861"
+    },
+    "https://huggingface.co/yarph/pythia-160m-checkpoints/tree/cbc86420ec73f856d034d8db7598b1154ecdbcab/global_step100100": {
+      "first_seen_at": "2026-12-07T20:15:04+00:00",
+      "google_date": "vor 16 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "We're on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "yarph/pythia-160m-checkpoints at cbc8642",
+      "url": "https://huggingface.co/yarph/pythia-160m-checkpoints/tree/cbc86420ec73f856d034d8db7598b1154ecdbcab/global_step100100"
+    },
+    "https://www.neoteo.com/en/dolly-ai-an-open-source-ai-designed-for-commercial-use": {
+      "first_seen_at": "2026-12-07T20:15:04+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "The new version doubles the number of parameters (12 billion) and is based on EleutherAI's pythia model. However, Databricks created a training set derived ...",
+      "title": "Dolly AI 2.0: Open Source and Commercial AI Model",
+      "url": "https://www.neoteo.com/en/dolly-ai-an-open-source-ai-designed-for-commercial-use"
+    }
+  },
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
