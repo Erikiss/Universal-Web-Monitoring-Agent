@@ -1,0 +1,532 @@
+{
+  "date": "2026-12-08",
+  "checked_at": "2026-12-08T19:38:05+00:00",
+  "competitions": [
+    {
+      "id": "tig",
+      "name": "The Innovation Game",
+      "description": "Live algorithm submissions, public source branches and protocol status. Daily snapshots are not a replay of every blockchain block.",
+      "checks": [
+        {
+          "source_id": "tig-live",
+          "depth": "deep",
+          "status": "unvollständig",
+          "url": "https://github.com/tig-foundation/tig-monorepo",
+          "stats": {
+            "baseline": false,
+            "block_id": "0b50135847b6743254849184e6574de1",
+            "block_height": 1461444,
+            "round": 145,
+            "records": 834,
+            "depth": "deep",
+            "coverage": "daily block snapshot; not an exhaustive block history",
+            "source_checks": 30,
+            "pending_sources": 81,
+            "public_branches": 755,
+            "source_errors": 0,
+            "baseline_content_uninspected": 146,
+            "source_coverage": "partial: pending branches are retained for later runs"
+          },
+          "warnings": [],
+          "errors": [
+            "TIG source coverage incomplete: 81 branches pending after 30 checks (max_source_checks=30); no pending source snapshot was advanced"
+          ]
+        },
+        {
+          "source_id": "tig-papers",
+          "depth": "deep",
+          "status": "fehlgeschlagen",
+          "url": "https://arxiv.org",
+          "errors": [
+            "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=45)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sakana-core-war",
+      "name": "Sakana AI — Core War / Digital Red Queen",
+      "description": "Competitive assembly-program research framework. No continuously operated public submission leaderboard has been verified.",
+      "checks": [
+        {
+          "source_id": "drq-code",
+          "depth": "standard",
+          "status": "ok",
+          "url": "https://github.com/SakanaAI/drq",
+          "stats": {
+            "files": 653,
+            "baseline": false,
+            "depth": "standard",
+            "commit": "6b2f4459f9dc53f3e533ed5f1263129df71067d7",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "drq-project",
+          "depth": "standard",
+          "status": "ok",
+          "url": "https://pub.sakana.ai/drq/",
+          "stats": {
+            "baseline": false,
+            "characters": 44337,
+            "javascript_evaluated": false,
+            "embedded_json_blocks": 0,
+            "linked_resources": 18
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "core-war-papers",
+          "depth": "standard",
+          "status": "fehlgeschlagen",
+          "url": "https://arxiv.org",
+          "errors": [
+            "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=45)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sakana-sudoku",
+      "name": "Sakana AI — Sudoku-Bench research and status",
+      "description": "The official repository currently marks Sudoku-Bench discontinued; watch for status changes, benchmark updates and new research.",
+      "checks": [
+        {
+          "source_id": "sudoku-repository",
+          "depth": "deep",
+          "status": "ok",
+          "url": "https://github.com/SakanaAI/Sudoku-Bench",
+          "stats": {
+            "files": 1,
+            "baseline": false,
+            "depth": "deep",
+            "commit": "48fd26702ecedbecfe1ffdd3edc91a346c1137e8",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "sudoku-project",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://pub.sakana.ai/sudoku/",
+          "stats": {
+            "baseline": false,
+            "characters": 8635,
+            "javascript_evaluated": false,
+            "embedded_json_blocks": 0,
+            "linked_resources": 26
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "sudoku-papers",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://arxiv.org",
+          "stats": {
+            "baseline": false,
+            "pages": 1,
+            "papers_observed": 1,
+            "cutoff": "2026-12-05T20:54:51.402643Z",
+            "seed_papers": 1
+          },
+          "warnings": [],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "assembly-alife",
+      "name": "Assembly, program evolution and artificial life",
+      "description": "Related research, including Google's Paradigms of Intelligence team; these publications are not Sakana competition entries.",
+      "checks": [
+        {
+          "source_id": "google-poi-publications",
+          "depth": "deep",
+          "status": "ok",
+          "url": "https://github.com/paradigms-of-intelligence/.github",
+          "stats": {
+            "files": 1,
+            "baseline": false,
+            "depth": "deep",
+            "commit": "836952fa24feaf492c3c4e7d9c063267a0a1b75a",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "google-computational-life-code",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://github.com/paradigms-of-intelligence/cubff",
+          "stats": {
+            "files": 60,
+            "baseline": false,
+            "depth": "light",
+            "commit": "f212e849027c98fcf4b242eccfb5fed435223e23",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "assembly-alife-papers",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://arxiv.org",
+          "stats": {
+            "baseline": false,
+            "pages": 1,
+            "papers_observed": 4,
+            "cutoff": "2026-12-05T20:54:59.658162Z",
+            "seed_papers": 4
+          },
+          "warnings": [],
+          "errors": []
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "tig:submission:code:c007_a046:82b39b71576b4f3d5920",
+      "kind": "submission",
+      "title": "TIG etna_highcap: merged",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/job_scheduling/etna_highcap/tig-algorithms/",
+      "detail": "Adoption: 9.16% → 0.00%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c007_a046",
+        "stage": "merged",
+        "state": {
+          "block_confirmed": 1367872,
+          "round_submitted": 136,
+          "round_pushed": 138,
+          "round_active": 140,
+          "round_merged": 141,
+          "banned": false
+        },
+        "details": {
+          "name": "etna_highcap",
+          "player_id": "0x003551a316597a1ea553f3498d246499ef76905c",
+          "challenge_id": "c007",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.0,
+        "compile_success": true,
+        "block_id": "0b50135847b6743254849184e6574de1",
+        "height": 1461444,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-08T19:38:05+00:00",
+      "key": "tig-live:tig:submission:code:c007_a046:82b39b71576b4f3d5920"
+    },
+    {
+      "id": "tig:submission:code:c007_a062:4b7b784026b5c86af37c",
+      "kind": "submission",
+      "title": "TIG ember_pinatubo: merged",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/job_scheduling/ember_pinatubo/tig-algorithms/",
+      "detail": "Adoption: 42.05% → 55.58%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c007_a062",
+        "stage": "merged",
+        "state": {
+          "block_confirmed": 1410962,
+          "round_submitted": 140,
+          "round_pushed": 142,
+          "round_active": 144,
+          "round_merged": 145,
+          "banned": false
+        },
+        "details": {
+          "name": "ember_pinatubo",
+          "player_id": "0x26c3c880f00daee5f6857837b19499d833338474",
+          "challenge_id": "c007",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.5557875833975504,
+        "compile_success": true,
+        "block_id": "0b50135847b6743254849184e6574de1",
+        "height": 1461444,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-08T19:38:05+00:00",
+      "key": "tig-live:tig:submission:code:c007_a062:4b7b784026b5c86af37c"
+    },
+    {
+      "id": "tig:submission:code:c003_a156:15e30a4e6ff544e86118",
+      "kind": "submission",
+      "title": "TIG packrun: active",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/knapsack/packrun/tig-algorithms/",
+      "detail": "Adoption: 9.81% → 4.75%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c003_a156",
+        "stage": "active",
+        "state": {
+          "block_confirmed": 1360641,
+          "round_submitted": 135,
+          "round_pushed": 137,
+          "round_active": 139,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "packrun",
+          "player_id": "0x3ce59606c2c3929d3f3b0f147b900942ae21fffe",
+          "challenge_id": "c003",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.047480797099022545,
+        "compile_success": true,
+        "block_id": "0b50135847b6743254849184e6574de1",
+        "height": 1461444,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-08T19:38:05+00:00",
+      "key": "tig-live:tig:submission:code:c003_a156:15e30a4e6ff544e86118"
+    },
+    {
+      "id": "tig:submission:code:c001_a137:c1402a60c826656f9187",
+      "kind": "submission",
+      "title": "TIG sat_tailwalk_v8: merged",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/satisfiability/sat_tailwalk_v8/tig-algorithms/",
+      "detail": "Adoption: 5.38% → 0.00%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c001_a137",
+        "stage": "merged",
+        "state": {
+          "block_confirmed": 1401105,
+          "round_submitted": 139,
+          "round_pushed": 141,
+          "round_active": 143,
+          "round_merged": 145,
+          "banned": false
+        },
+        "details": {
+          "name": "sat_tailwalk_v8",
+          "player_id": "0xe992838015d546a41fb5cdf3259e3b0ac2d8f94f",
+          "challenge_id": "c001",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.0,
+        "compile_success": true,
+        "block_id": "0b50135847b6743254849184e6574de1",
+        "height": 1461444,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-08T19:38:05+00:00",
+      "key": "tig-live:tig:submission:code:c001_a137:c1402a60c826656f9187"
+    },
+    {
+      "id": "tig:submission:code:c005_a053:0ed3f7ea28fe0a08c081",
+      "kind": "submission",
+      "title": "TIG zofogin_v5: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Newly observed submission",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c005_a053",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1461245,
+          "round_submitted": 145,
+          "round_pushed": 147,
+          "round_active": 149,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "zofogin_v5",
+          "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
+          "challenge_id": "c005",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": true,
+        "block_id": "0b50135847b6743254849184e6574de1",
+        "height": 1461444,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-08T19:38:05+00:00",
+      "key": "tig-live:tig:submission:code:c005_a053:0ed3f7ea28fe0a08c081"
+    },
+    {
+      "id": "tig:submission:code:c001_a152:c231a403822abd64983e",
+      "kind": "submission",
+      "title": "TIG sat_lumen: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Newly observed submission",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c001_a152",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1461213,
+          "round_submitted": 145,
+          "round_pushed": 147,
+          "round_active": 149,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "sat_lumen",
+          "player_id": "0xb286a5fbca8ba669b94555775b164c11afe1e178",
+          "challenge_id": "c001",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": true,
+        "block_id": "0b50135847b6743254849184e6574de1",
+        "height": 1461444,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-08T19:38:05+00:00",
+      "key": "tig-live:tig:submission:code:c001_a152:c231a403822abd64983e"
+    },
+    {
+      "id": "tig:submission:code:c003_a162:edda23daf8cbbf0eaf82",
+      "kind": "submission",
+      "title": "TIG packsat_talos: active",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/knapsack/packsat_talos/tig-algorithms/",
+      "detail": "Adoption: 31.41% → 39.57%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c003_a162",
+        "stage": "active",
+        "state": {
+          "block_confirmed": 1420236,
+          "round_submitted": 141,
+          "round_pushed": 143,
+          "round_active": 145,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "packsat_talos",
+          "player_id": "0xfe2a215c01a1d98f9364619a68798cce8442ef9c",
+          "challenge_id": "c003",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.3956864747074451,
+        "compile_success": true,
+        "block_id": "0b50135847b6743254849184e6574de1",
+        "height": 1461444,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-08T19:38:05+00:00",
+      "key": "tig-live:tig:submission:code:c003_a162:edda23daf8cbbf0eaf82"
+    },
+    {
+      "id": "tig:source:vehicle_routing/alize:008ae112da6ee144ea5a",
+      "kind": "source",
+      "title": "TIG source updated: vehicle_routing/alize",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/658e50883de1a0220d502f2c1596bbf9c47604ee/tig-algorithms",
+      "detail": "16 added/changed source files; 0 removed; 16 source files total.\nREADME metadata (author supplied):\n* **Challenge Name:** vehicle_routing\n* **Algorithm Name:** alize\n* **Identity of Submitter:** Fred\n* **Identity of Creator of Algorithmic Method:** Thibaut Vidal\n* **Unique Algorithm Identifier (UAI):** c002_a110\nText analysis limited to 4/16 changed files; all source hashes recorded\nStored excerpt truncated: tig-algorithms/src/vehicle_routing/alize/README.md\nStored excerpt truncated: tig-algorithms/src/vehicle_routing/alize/compression.rs\nStored excerpt truncated: tig-algorithms/src/vehicle_routing/alize/constructive.rs\nStored excerpt truncated: tig-algorithms/src/vehicle_routing/alize/genetic.rs",
+      "metadata": {
+        "branch": "vehicle_routing/alize",
+        "head": "658e50883de1a0220d502f2c1596bbf9c47604ee",
+        "previous_head": "658e50883de1a0220d502f2c1596bbf9c47604ee",
+        "changed_files": [
+          "tig-algorithms/src/vehicle_routing/alize/README.md",
+          "tig-algorithms/src/vehicle_routing/alize/compression.rs",
+          "tig-algorithms/src/vehicle_routing/alize/constructive.rs",
+          "tig-algorithms/src/vehicle_routing/alize/genetic.rs",
+          "tig-algorithms/src/vehicle_routing/alize/individual.rs",
+          "tig-algorithms/src/vehicle_routing/alize/loader_tig.rs",
+          "tig-algorithms/src/vehicle_routing/alize/local_search.rs",
+          "tig-algorithms/src/vehicle_routing/alize/mod.rs",
+          "tig-algorithms/src/vehicle_routing/alize/params.rs",
+          "tig-algorithms/src/vehicle_routing/alize/population.rs",
+          "tig-algorithms/src/vehicle_routing/alize/pred_queue.rs",
+          "tig-algorithms/src/vehicle_routing/alize/problem.rs",
+          "tig-algorithms/src/vehicle_routing/alize/quality.rs",
+          "tig-algorithms/src/vehicle_routing/alize/reverse_mode.rs",
+          "tig-algorithms/src/vehicle_routing/alize/sequence.rs",
+          "tig-algorithms/src/vehicle_routing/alize/solver.rs"
+        ],
+        "removed_files": [],
+        "source_fingerprint": "92a56893803a16465bb2"
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-08T19:38:05+00:00",
+      "key": "tig-live:tig:source:vehicle_routing/alize:008ae112da6ee144ea5a"
+    },
+    {
+      "id": "tig:source:vehicle_routing/autan:830236f3a44111a233ca",
+      "kind": "source",
+      "title": "TIG source updated: vehicle_routing/autan",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/8c6ddfebc7f0c0399a1011c182d1c39cfa55073c/tig-algorithms",
+      "detail": "16 added/changed source files; 0 removed; 16 source files total.\nREADME metadata (author supplied):\n* **Challenge Name:** vehicle_routing\n* **Algorithm Name:** autan\n* **Identity of Submitter:** Fred\n* **Identity of Creator of Algorithmic Method:** Thibaut Vidal\n* **Unique Algorithm Identifier (UAI):** c002_a110\nText analysis limited to 4/16 changed files; all source hashes recorded\nStored excerpt truncated: tig-algorithms/src/vehicle_routing/autan/README.md\nStored excerpt truncated: tig-algorithms/src/vehicle_routing/autan/compression.rs\nStored excerpt truncated: tig-algorithms/src/vehicle_routing/autan/constructive.rs\nStored excerpt truncated: tig-algorithms/src/vehicle_routing/autan/genetic.rs",
+      "metadata": {
+        "branch": "vehicle_routing/autan",
+        "head": "8c6ddfebc7f0c0399a1011c182d1c39cfa55073c",
+        "previous_head": "8c6ddfebc7f0c0399a1011c182d1c39cfa55073c",
+        "changed_files": [
+          "tig-algorithms/src/vehicle_routing/autan/README.md",
+          "tig-algorithms/src/vehicle_routing/autan/compression.rs",
+          "tig-algorithms/src/vehicle_routing/autan/constructive.rs",
+          "tig-algorithms/src/vehicle_routing/autan/genetic.rs",
+          "tig-algorithms/src/vehicle_routing/autan/individual.rs",
+          "tig-algorithms/src/vehicle_routing/autan/loader_tig.rs",
+          "tig-algorithms/src/vehicle_routing/autan/local_search.rs",
+          "tig-algorithms/src/vehicle_routing/autan/mod.rs",
+          "tig-algorithms/src/vehicle_routing/autan/params.rs",
+          "tig-algorithms/src/vehicle_routing/autan/population.rs",
+          "tig-algorithms/src/vehicle_routing/autan/pred_queue.rs",
+          "tig-algorithms/src/vehicle_routing/autan/problem.rs",
+          "tig-algorithms/src/vehicle_routing/autan/quality.rs",
+          "tig-algorithms/src/vehicle_routing/autan/reverse_mode.rs",
+          "tig-algorithms/src/vehicle_routing/autan/sequence.rs",
+          "tig-algorithms/src/vehicle_routing/autan/solver.rs"
+        ],
+        "removed_files": [],
+        "source_fingerprint": "9b7fe3e61d4fc893b03f"
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-08T19:38:05+00:00",
+      "key": "tig-live:tig:source:vehicle_routing/autan:830236f3a44111a233ca"
+    }
+  ],
+  "error_count": 3
+}
