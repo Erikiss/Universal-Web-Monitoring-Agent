@@ -522,6 +522,15 @@
       "title": "Models",
       "url": "https://huggingface.co/models?library=transformers&num_parameters=min%3A0%2Cmax%3A1B&pipeline_tag=text-generation&sort=downloads"
     },
+    "https://huggingface.co/mradermacher/pythia-1.4b-deduped-rp-280m-4k-i1-GGUF/blame/13563f29f50cd524ae0e13c71cf7236f2081af83/imatrix.dat": {
+      "delivered_at": "2026-12-08T19:07:25+00:00",
+      "first_seen_at": "2026-12-08T19:07:01+00:00",
+      "google_date": "vor 1 Tag",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Run mradermacher/pythia-1.4b-deduped-rp-280m-4k-i1-GGUF on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.",
+      "title": "mradermacher/pythia-1.4b-deduped-rp-280m-4k-i1-GGUF ...",
+      "url": "https://huggingface.co/mradermacher/pythia-1.4b-deduped-rp-280m-4k-i1-GGUF/blame/13563f29f50cd524ae0e13c71cf7236f2081af83/imatrix.dat"
+    },
     "https://huggingface.co/papers/2611.30634": {
       "delivered_at": "2026-11-25T17:39:25+00:00",
       "first_seen_at": "2026-11-25T17:38:47+00:00",
@@ -548,6 +557,15 @@
       "snippet": "... language model (LLM) agent memory systems fail to preserve it. Existing ... We show that StreamingLLM can enable Llama-2, MPT, Falcon, and Pythia to ...",
       "title": "Daily Papers",
       "url": "https://huggingface.co/papers?q=dialogue+streams"
+    },
+    "https://huggingface.co/sashaboguraev/pythia-160m-ppt-music_steps500-seed324/tree/main/stage1/checkpoint-200": {
+      "delivered_at": "2026-12-08T19:07:25+00:00",
+      "first_seen_at": "2026-12-08T19:07:01+00:00",
+      "google_date": "vor 1 Tag",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Safetensors · English · pre-pretraining · language-model · pythia-160m · music_steps500 · openwebtext.",
+      "title": "stage1/checkpoint-200/ · sashaboguraev/pythia-160m-ppt- ...",
+      "url": "https://huggingface.co/sashaboguraev/pythia-160m-ppt-music_steps500-seed324/tree/main/stage1/checkpoint-200"
     },
     "https://huggingface.co/sashaboguraev/pythia-160m-ppt-nca-seed324/commits/main/stage2": {
       "delivered_at": "2026-10-23T12:09:52+00:00",
@@ -1804,24 +1822,7 @@
   "last_attempt_at": "2026-12-08T19:07:01+00:00",
   "last_errors": [],
   "last_success_at": "2026-12-08T19:07:01+00:00",
-  "pending": {
-    "https://huggingface.co/mradermacher/pythia-1.4b-deduped-rp-280m-4k-i1-GGUF/blame/13563f29f50cd524ae0e13c71cf7236f2081af83/imatrix.dat": {
-      "first_seen_at": "2026-12-08T19:07:01+00:00",
-      "google_date": "vor 1 Tag",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "Run mradermacher/pythia-1.4b-deduped-rp-280m-4k-i1-GGUF on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.",
-      "title": "mradermacher/pythia-1.4b-deduped-rp-280m-4k-i1-GGUF ...",
-      "url": "https://huggingface.co/mradermacher/pythia-1.4b-deduped-rp-280m-4k-i1-GGUF/blame/13563f29f50cd524ae0e13c71cf7236f2081af83/imatrix.dat"
-    },
-    "https://huggingface.co/sashaboguraev/pythia-160m-ppt-music_steps500-seed324/tree/main/stage1/checkpoint-200": {
-      "first_seen_at": "2026-12-08T19:07:01+00:00",
-      "google_date": "vor 1 Tag",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "Safetensors · English · pre-pretraining · language-model · pythia-160m · music_steps500 · openwebtext.",
-      "title": "stage1/checkpoint-200/ · sashaboguraev/pythia-160m-ppt- ...",
-      "url": "https://huggingface.co/sashaboguraev/pythia-160m-ppt-music_steps500-seed324/tree/main/stage1/checkpoint-200"
-    }
-  },
+  "pending": {},
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
