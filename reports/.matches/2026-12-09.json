@@ -1,0 +1,111 @@
+[
+  {
+    "author": "Shagun Chadha",
+    "baseScore": 1,
+    "id": "me7tuLpgXjGt89DqK",
+    "postedAt": "2026-12-09T19:30:02.407Z",
+    "section": "Frontpage",
+    "title": "To Think or To Hide? That is the question. How well does CoT monitorability fare in looped transformers?",
+    "topicScore": 6,
+    "url": "https://www.lesswrong.com/posts/me7tuLpgXjGt89DqK/to-think-or-to-hide-that-is-the-question-how-well-does-cot",
+    "visualEvidence": [
+      "img three memory houses   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796830111/lexical_client_uploads/ecw081x0baaobjlzqiej.png  One may call this the most radical form",
+      "figure      Two major results were concluded by them. Firstly, looping increased Dory's No-CoT Reasoning Index (NCRI) (which is a suite of math problems of adjustable difficulty so",
+      "img fig2_westover_kuhn_setup.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796830215/lexical_client_uploads/mcgjnqvjtdgjwjmoxsir.png   ",
+      "img fig3_summary_table.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796830262/lexical_client_uploads/evkfm1qvxdihmhlr6wpz.png  Other work on continuous latent mode"
+    ],
+    "visualizationScore": 6,
+    "wordCount": 2339
+  },
+  {
+    "author": "Zvi",
+    "baseScore": 11,
+    "id": "DmhuPxLFGGuM2fkrZ",
+    "postedAt": "2026-12-09T16:21:04.468Z",
+    "section": "Personal/All",
+    "title": "Exploring Perplexity and How to Pace the Frontier",
+    "topicScore": 11,
+    "url": "https://www.lesswrong.com/posts/DmhuPxLFGGuM2fkrZ/exploring-perplexity-and-how-to-pace-the-frontier",
+    "visualEvidence": [
+      "figure       ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/DmhuPxLFGGuM2fkrZ/rtlmuy06h41mfgtzq6ab   ",
+      "figure       ",
+      "figure       "
+    ],
+    "visualizationScore": 57,
+    "wordCount": 8715
+  },
+  {
+    "author": "StevenWagter",
+    "baseScore": 12,
+    "id": "ea43zomAe5zFCbsEN",
+    "postedAt": "2026-12-09T15:46:10.544Z",
+    "section": "Frontpage",
+    "title": "Alignment training via grafting avoids post-training erosion",
+    "topicScore": 19,
+    "url": "https://www.lesswrong.com/posts/ea43zomAe5zFCbsEN/alignment-training-via-grafting-avoids-post-training-erosion",
+    "visualEvidence": [
+      "figure     Figure 1. Unlike the sequential training pipelines of midtraining and post-hoc SDF, a graft weight diff is trained in parallel with post-training and then added. The bot",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796821448/lexical_client_uploads/aehizrh0s8sefjyqkm4i.png   Figure 1. Unlike the sequential training pipelines of mid",
+      "figure     Figure 2. A comparison of scores on various evals after SFT for a control model (trained on generic text instead of midtraining SDF), a midtrained model, and grafted mod",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796751947/lexical_client_uploads/rd3iimelwm8690y8ls3y.png   Figure 2. A comparison of scores on various evals after S",
+      "figure     Figure 3. An ImpossibleBench task with contradictory tests. The experiment uses ImpossibleBench , which consists of various algorithmic tasks. [5] The catch is that in t"
+    ],
+    "visualizationScore": 36,
+    "wordCount": 2123
+  },
+  {
+    "author": "Ronith Sharmila",
+    "baseScore": 3,
+    "id": "XPsTFWZqzSj2G7emA",
+    "postedAt": "2026-12-09T09:12:37.424Z",
+    "section": "Frontpage",
+    "title": "What Is It Like to Be a Whirlpool?",
+    "topicScore": 8,
+    "url": "https://www.lesswrong.com/posts/XPsTFWZqzSj2G7emA/what-is-it-like-to-be-a-whirlpool-1",
+    "visualEvidence": [
+      "table     Property A possible relationship with experience Global workspace Some of the activity through which experience arises might depend on coordination across different proce"
+    ],
+    "visualizationScore": 4,
+    "wordCount": 6025
+  },
+  {
+    "author": "Guney Turker",
+    "baseScore": 10,
+    "id": "fEmwTPW74mnDLDSLg",
+    "postedAt": "2026-12-09T08:23:22.775Z",
+    "section": "Frontpage",
+    "title": "Zero Willpower Systems - #3",
+    "topicScore": 7,
+    "url": "https://www.lesswrong.com/posts/fEmwTPW74mnDLDSLg/zero-willpower-systems-3",
+    "visualEvidence": [
+      "figure      When I look at my task page, this is what I actually see. Just two tasks, in big letters, and the rest of the day is hidden under a toggle below. Think of a normal Asan",
+      "img Focus screen: only two big tasks   https://res.cloudinary.com/cea/image/upload/f_auto,q_auto/v1/mirroredImages/jLPbaepeYPuWB4ELi/ijv1awrscsk660gunoiw   ",
+      "figure      When I click a task, it opens with no distractions or overwhelm, just the task, a text box to work in, and a Done button for when I finish. The purpose of this page is ",
+      "img An open task: just its name, a box for my notes and a Done button   https://res.cloudinary.com/cea/image/upload/f_auto,q_auto/v1/mirroredImages/jLPbaepeYPuWB4ELi/m7zpfo55a62cyv",
+      "figure      Now compare it with how the same tasks would look in Asana.  Same work, but only looking at this makes me want to go home. The system I created for this simply shows th"
+    ],
+    "visualizationScore": 52,
+    "wordCount": 2048
+  },
+  {
+    "author": "J\u00e9r\u00e9my Scheurer",
+    "baseScore": 20,
+    "id": "bm7R7p7ijXiTevBm8",
+    "postedAt": "2026-12-09T08:11:20.652Z",
+    "section": "Frontpage",
+    "title": "Rare Events May Dominate Misalignment Risk",
+    "topicScore": 5,
+    "url": "https://www.lesswrong.com/posts/bm7R7p7ijXiTevBm8/rare-events-may-dominate-misalignment-risk",
+    "visualEvidence": [
+      "img Two speech bubbles side by side: one chart of falling visible misbehavior and one chart of the worst incident getting more severe.   https://res.cloudinary.com/lesswrong-2-0/im",
+      "img Two bar charts of US wildfires. Fires per year: about 78,600 in the 1990s and 63,400 from 2016 to 2025, 20% fewer. Acres burned per year: 3.3 million in the 1990s and 7.1 milli",
+      "img Two bar charts. Height: the tallest of 1,000 people is 202 cm, the tallest of 1,000,000 is 218 cm. Wealth: the wealthiest of 1,000 Americans has $50 million, the wealthiest of ",
+      "img Three pairs of bars on one scale showing the share of total harm caused by the worst 10%, 1% and 0.01% of sessions. Worst 10%: 56% under the Pareto example, 33% under the expon",
+      "img Three pairs of bars on one scale comparing our data with a light-tailed exponential that has the same zero-cost share and average cost. Costliest 10% of sessions, 57% versus 52"
+    ],
+    "visualizationScore": 32,
+    "wordCount": 14485
+  }
+]
