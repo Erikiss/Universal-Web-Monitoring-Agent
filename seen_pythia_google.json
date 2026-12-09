@@ -1819,10 +1819,75 @@
       "url": "https://zhuanlan.zhihu.com/p/2096482642027983491"
     }
   },
-  "last_attempt_at": "2026-12-08T19:07:01+00:00",
+  "last_attempt_at": "2026-12-09T21:45:33+00:00",
   "last_errors": [],
-  "last_success_at": "2026-12-08T19:07:01+00:00",
-  "pending": {},
+  "last_success_at": "2026-12-09T21:45:33+00:00",
+  "pending": {
+    "https://agix.com/models/": {
+      "first_seen_at": "2026-12-09T21:45:33+00:00",
+      "google_date": "vor 4 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Public model releases per AGI and frontier lab … 2,096 models released on Hugging Face. EleutherAI 99 981 pythia-160m-weight-seed2-corrected",
+      "title": "Open model releases: which AI labs ship the most models | AGIX",
+      "url": "https://agix.com/models/"
+    },
+    "https://arxiv.org/abs/2612.09458": {
+      "first_seen_at": "2026-12-09T21:45:33+00:00",
+      "google_date": "vor 4 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Across 1,440 protected Pythia-70M and Pythia-160M executions, moving the public note keeps ... language model inference. ICLR (2026). 34. Ma, Y., Li, Y., Schmid, ...",
+      "title": "PrefixLift: Authorized Prompt Reordering for Selective Two- ...",
+      "url": "https://arxiv.org/abs/2612.09458"
+    },
+    "https://geotoolbox.ai/blog/open-weights-vs-open-source": {
+      "first_seen_at": "2026-12-09T21:45:33+00:00",
+      "google_date": "vor 4 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "It has company: EleutherAI's Pythia and LLM360's Amber and CrystalCoder are ... Wikipedia - Llama (language model): open source status and license - en ...",
+      "title": "Open Weights vs Open Source: The Real Difference (2026)",
+      "url": "https://geotoolbox.ai/blog/open-weights-vs-open-source"
+    },
+    "https://hexagonmath.org/2612.00703v1": {
+      "first_seen_at": "2026-12-09T21:45:33+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... language model Pythia-70m, which loses its diversity at a synthetic fraction that falls with the number of topics. A recommender with a sequential rule ...",
+      "title": "THE THREE LAWS OF AI DEGENERATION - Hexagon",
+      "url": "https://hexagonmath.org/2612.00703v1"
+    },
+    "https://openresearch.sh/abs/2502.12170": {
+      "first_seen_at": "2026-12-09T21:45:33+00:00",
+      "google_date": "vor 4 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "In language-model experiments, MUDDPythia-2.8B nearly matches Pythia-6.9B: both reach perplexity 6.29, with 55.0% versus 55.1% zero-shot accuracy. It is ...",
+      "title": "Breaking Residual Bottlenecks in Transformers via ...",
+      "url": "https://openresearch.sh/abs/2502.12170"
+    },
+    "https://research-ideas.org/idea?id=1128": {
+      "first_seen_at": "2026-12-09T21:45:33+00:00",
+      "google_date": "vor 1 Tag",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "Evaluate function-space endpoint forecasting in two new regimes: first, use public open-weight language model checkpoint suites (such as Pythia or OLMo ...",
+      "title": "Function-Space Endpoint Forecasting Across Non-Cosine ...",
+      "url": "https://research-ideas.org/idea?id=1128"
+    },
+    "https://www.aigcage.com/papers/llm-theory": {
+      "first_seen_at": "2026-12-09T21:45:33+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "Large language model (LLM) agents that serve the same user across sessions ... We study J-space across Pythia scales and pretraining checkpoints and ...",
+      "title": "LLM 理论进展论文｜AIGCage - AI生成时代",
+      "url": "https://www.aigcage.com/papers/llm-theory"
+    },
+    "https://www.facebook.com/100083020104382/posts/deepseek-and-llama-are-not-open-source-theyre-open-weight-and-the-difference-mat/1149161497861176/": {
+      "first_seen_at": "2026-12-09T21:45:33+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Models that passed OSI validation: Pythia, OLMo, Amber, CrystalCoder and T5. ... Pythia from EleutherAI, which emphasize reproducibility and transparency.",
+      "title": "DeepSeek and Llama Are Not Open Source",
+      "url": "https://www.facebook.com/100083020104382/posts/deepseek-and-llama-are-not-open-source-theyre-open-weight-and-the-difference-mat/1149161497861176/"
+    }
+  },
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
