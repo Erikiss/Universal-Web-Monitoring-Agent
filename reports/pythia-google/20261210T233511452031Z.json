@@ -1,0 +1,108 @@
+{
+  "checked_at": "2026-12-10T23:35:11+00:00",
+  "errors": [],
+  "last_success_at": "2026-12-10T23:35:11+00:00",
+  "new_count": 0,
+  "pending_count": 0,
+  "pending_results": [],
+  "queries": [
+    {
+      "label": "24 Stunden",
+      "q": "pythia",
+      "tbs": "qdr:d"
+    },
+    {
+      "label": "Überlappung/Nachholen: 4 Tage",
+      "q": "pythia",
+      "tbs": "qdr:d4"
+    },
+    {
+      "label": "Ergänzende Modellsuche: 4 Tage",
+      "q": "pythia (EleutherAI OR \"GPT-NeoX\" OR \"language model\" OR Sprachmodell OR \"mechanistic interpretability\")",
+      "tbs": "qdr:d4"
+    }
+  ],
+  "results": [
+    {
+      "classification": "unclear",
+      "google_date": "vor 4 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Discover Pythia clothing reviews and explore stylish streetwear like trendy pastel jeans and unique hoodies for 2025.See more videos about Pythia Clothing, ...",
+      "title": "Pythia Clothing Review",
+      "url": "https://www.tiktok.com/discover/pythia-clothing-review"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "MARAN PYTHIA (IMO: 9402902) is a Crude Oil Tanker and is sailing under the flag of Greece. Her length overall (LOA) is 274 meters and her width is 48.04 meters.",
+      "title": "MARAN PYTHIA (IMO 9402902), Crude Oil Tanker",
+      "url": "https://www.marinetraffic.com/en/ais/details/ships/shipid:213980/mmsi:240893000/imo:9402902/vessel:MARAN_PYTHIA"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "\"Pythia\" Wordmark for Pythia (@pythia) that didn't make the cut. Art and creative direction by @precisiondesigngroup. precisiondesigngroup.",
+      "title": "\"Pythia\" Unused Star Logo for Pythia (@pythia",
+      "url": "https://www.instagram.com/p/DgsMRgijn1-/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "The project aims to develop a new generation of clinical-grade wearable devices able to continuously monitor biomarkers of cardiovascular health and heart ...",
+      "title": "Xsensio joins MIT-led PYTHIA project for next-generation ...",
+      "url": "https://bioalps.org/xsensio-joins-mit-led-pythia-project-for-next-generation-cardiovascular-wearables/"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 4 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Run Ppear/pythia-6.9b-grpo on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.",
+      "title": "Ppear/pythia-6.9b-grpo at 70e676d",
+      "url": "https://huggingface.co/Ppear/pythia-6.9b-grpo/tree/70e676d752b69049e5ab722b4bdc2d7c92ebe861"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 12 Stunden",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "The hadronic rescattering model in Pythia 8 describes secondary interactions between hadrons produced in a collision. Starting from a space–time picture of ...",
+      "title": "GPU Acceleration of Hadronic Rescattering in Pythia 8.3",
+      "url": "https://arxiv.org/abs/2612.15350v1"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 18 Stunden",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "An intriguing name with connections to Greek mythology, Pythia was the title of the high priestess at the Temple of Apollo in Delphi.",
+      "title": "Pythia Name Meaning, Origin & Popularity",
+      "url": "https://nameberry.com/name/pythia"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia Labs is focused on helping manufacturers make their machines intelligent, enabling the transition to smarter, data-driven factories.",
+      "title": "Material Scientist at Pythia Labs — California, United States",
+      "url": "https://www.linkedin.com/jobs/view/material-scientist-at-pythia-labs-4500401478"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Provided to YouTube by DistroKid Pythia · Rachel is Kozi Lifelines ℗ Kozi Records Released on: 2026-12-11 Guitar ( Electric): Rachel Kozinski Vocal: Rachel ...",
+      "title": "Pythia",
+      "url": "https://www.youtube.com/watch?v=lzZIgNN19y4"
+    }
+  ]
+}
