@@ -1,0 +1,58 @@
+name: arXiv keyword watch
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Search without saving state'
+        type: boolean
+        default: false
+  schedule:
+    # Daily 07:23 UTC, before the research ledger's ingest at 09:17 UTC.
+    - cron: '23 7 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arxiv-keyword-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Unit tests
+        run: python -m unittest test_arxiv_keyword_watch -v
+
+      - name: Run watch
+        run: python arxiv_keyword_watch.py ${{ inputs.dry_run == true && '--dry-run' || '' }}
+
+      - name: Commit state
+        if: inputs.dry_run != true
+        run: |
+          git config user.name "arxiv-keyword-watch-bot"
+          git config user.email "arxiv-keyword-watch-bot@users.noreply.github.com"
+          git add seen_arxiv_keywords.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Update arXiv keyword watch state"
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            git pull --rebase
+          done
+          git push
