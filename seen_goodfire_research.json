@@ -199,6 +199,10 @@
     "title": "Predictive Data Debugging: Reveal and Shape What Your Model Learns, Before You Train",
     "first_seen": "2026-07-28T18:51:09+00:00"
   },
+  "https://goodfire.ai/research/primer-steering": {
+    "title": "Primer Steering",
+    "first_seen": "2026-12-11T07:05:38+00:00"
+  },
   "https://goodfire.ai/research/priors-in-time": {
     "title": "Priors in Time: Missing Inductive Biases for Language Model Interpretability",
     "first_seen": "2026-07-28T18:51:09+00:00"
