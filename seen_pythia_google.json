@@ -1891,10 +1891,142 @@
       "url": "https://zhuanlan.zhihu.com/p/2096482642027983491"
     }
   },
-  "last_attempt_at": "2026-12-10T23:35:11+00:00",
-  "last_errors": [],
+  "last_attempt_at": "2026-12-11T23:57:16+00:00",
+  "last_errors": [
+    "24 Stunden: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten",
+    "Überlappung/Nachholen: 4 Tage: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten"
+  ],
   "last_success_at": "2026-12-10T23:35:11+00:00",
-  "pending": {},
+  "pending": {
+    "https://arxiv.org/abs/2612.13092": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "vor 4 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Targeting the parallel-residual GPT-NeoX / Pythia family with zero ground-truth leakage, our low-order algebraic and multi-scale refinement framework recovers ...",
+      "title": "Parameter Recovery of Parallel-Residual Transformers ...",
+      "url": "https://arxiv.org/abs/2612.13092"
+    },
+    "https://arxiv.org/abs/2612.13889": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "vor 4 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Pythia-12B-deduped's performance on mathematical tasks. The deduplicated version of the Pile (Gao et al., 2020) was accessed through HuggingFace via EleutherAI ...",
+      "title": "Reflections of Human Mathematical Cognition in NLP ...",
+      "url": "https://arxiv.org/abs/2612.13889"
+    },
+    "https://arxiv.org/abs/2612.16593": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "vor 18 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "(2023) Pythia: a suite for analyzing large language models across training and scaling. In International Conference on Machine Learning, pp. 2397–2430 ...",
+      "title": "RRL-HOI: Reflective Reinforcement Learning for Open ...",
+      "url": "https://arxiv.org/abs/2612.16593"
+    },
+    "https://bsky.app/profile/ai2.bsky.social/post/3n466oy5cip25": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Models learn a shared fact key early, then refine their own. Swapping subject keys between checkpoints of Pythia-160M, Pythia-410M and OLMicro-275M: when a key ...",
+      "title": "Post by @ai2.bsky.social — Bluesky",
+      "url": "https://bsky.app/profile/ai2.bsky.social/post/3n466oy5cip25"
+    },
+    "https://bsky.app/profile/ai2.bsky.social/post/3n466p42ltq2p": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Swapping subject keys between checkpoints of Pythia-160M, Pythia-410M and OLMicro-275M: when a key first appears it transfers about as… buff.ly. 7:40 AM ...",
+      "title": "Post by @ai2.bsky.social — Bluesky",
+      "url": "https://bsky.app/profile/ai2.bsky.social/post/3n466p42ltq2p"
+    },
+    "https://casrai.org/guides/direct-preference-optimization": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "vor 20 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Single-turn dialogue on the Anthropic HH dataset with Pythia-2.8B. Two further results are reported. On out-of-distribution CNN/DailyMail articles, GPT-4 ...",
+      "title": "Direct Preference Optimization (DPO) Explained",
+      "url": "https://casrai.org/guides/direct-preference-optimization"
+    },
+    "https://huggingface.co/EleutherAI/pythia-1b-subtraction_increment0/tree/296c1ef7ef76a79edf43c0936822106a0f36bde4": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "vor 23 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "We're on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "EleutherAI/pythia-1b-subtraction_increment0 at 296c1ef",
+      "url": "https://huggingface.co/EleutherAI/pythia-1b-subtraction_increment0/tree/296c1ef7ef76a79edf43c0936822106a0f36bde4"
+    },
+    "https://huggingface.co/Ppear/pythia-6.9b-grpo/tree/3e80a1fed31116a870395a24a2704e46b08caa2f": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "vor 4 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Run Ppear/pythia-6.9b-grpo on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.",
+      "title": "Ppear/pythia-6.9b-grpo at 3e80a1f",
+      "url": "https://huggingface.co/Ppear/pythia-6.9b-grpo/tree/3e80a1fed31116a870395a24a2704e46b08caa2f"
+    },
+    "https://huggingface.co/arrahman786/NexVora-TinyMind-14M": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "vor 19 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "This release contains a Q3_K_M quantized version of EleutherAI Pythia-14M, sourced from the TensorBlock GGUF repository. No additional training or fine-tuning ...",
+      "title": "arrahman786/NexVora-TinyMind-14M",
+      "url": "https://huggingface.co/arrahman786/NexVora-TinyMind-14M"
+    },
+    "https://www.barakgahtan.com/files/The-Residual-Streams-Effective-Depth-ACML2026-supplement.pdf": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Pythia-160MOLMo-2-1B Qwen3.5-4B Llama-3.1-8BGemma-3-12b. 0.0. 0.2. 0.4. 0.6 ... Pythia-410M Pythia-1.4B OLMo-2-1B Pythia-1B. Model. 0.00. 0.05. 0.10. 0.15. 0.20.",
+      "title": "The Residual Stream's Effective Depth",
+      "url": "https://www.barakgahtan.com/files/The-Residual-Streams-Effective-Depth-ACML2026-supplement.pdf"
+    },
+    "https://www.facebook.com/100083020104382/posts/frontier-open-weight-open-source-three-terms-people-mix-up-all-the-time-heres-th/1150200154423977/": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia from EleutherAI, which emphasize reproducibility and transparency. Their specific releases and licenses should still be examined individually. 4. The ...",
+      "title": "Frontier vs Open Weight vs Open Source AI Explained Clearly",
+      "url": "https://www.facebook.com/100083020104382/posts/frontier-open-weight-open-source-three-terms-people-mix-up-all-the-time-heres-th/1150200154423977/"
+    },
+    "https://www.facebook.com/100083020104382/videos/frontier-open-weight-open-source-three-terms-people-mix-up-all-the-time-heres-th/1153646324326311/": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "com/EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm machinelearning deepseek llama chatgpt gemini claude genai aiexplained ...",
+      "title": "Frontier vs Open Weight vs Open Source AI Explained Clearly",
+      "url": "https://www.facebook.com/100083020104382/videos/frontier-open-weight-open-source-three-terms-people-mix-up-all-the-time-heres-th/1153646324326311/"
+    },
+    "https://www.instagram.com/reel/DgwX1yON9Tq/": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "vor 1 Tag",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm machinelearning deepseek llama chatgpt gemini claude genai aiexplained ...",
+      "title": "FRONTIER (GPT, Gemini, Claude) Among the most capable AI ...",
+      "url": "https://www.instagram.com/reel/DgwX1yON9Tq/"
+    },
+    "https://www.youtube.com/shorts/J2COoQkM8eY": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia (EleutherAI), OLMo (Ai2), Amber & CrystalCoder (LLM360), and T5 (Google). But the attention gap is massive: last month on Hugging Face, Llama 3.1 ...",
+      "title": "DeepSeek & Llama Aren't Open Source (Here's the Proof)",
+      "url": "https://www.youtube.com/shorts/J2COoQkM8eY"
+    },
+    "https://www.youtube.com/shorts/cJ9h9cFjs44": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... EleutherAI/pythia Follow for daily AI explained clearly. #ai #opensource #llm #shorts.",
+      "title": "Frontier vs Open Weight vs Open Source AI: The Real Difference",
+      "url": "https://www.youtube.com/shorts/cJ9h9cFjs44"
+    },
+    "https://www.youtube.com/watch?v=ZfDZqlUy6mc": {
+      "first_seen_at": "2026-12-11T23:57:16+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... pythia-1.4b) across 14 training checkpoints — and put the speedometer up against Charles Dickens. ⏱️ Chapters 0:00 The AI Speed Limit 0:35 Jakub ...",
+      "title": "OpenAI Wants an AI Speed Limit — Measured by Surprise",
+      "url": "https://www.youtube.com/watch?v=ZfDZqlUy6mc"
+    }
+  },
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
