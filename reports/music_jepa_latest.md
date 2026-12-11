@@ -1,15 +1,15 @@
 # Music-JEPA — Prüfbericht
-2026-12-09T22:42:41+00:00
+2026-12-11T00:33:48+00:00
 
-Tagesalarm: 0 Meldungen.
+Tagesalarm: 1 Meldungen.
 Neue Drittanbieter-Signale dieses Laufs: 0 (kein Tagesalarm).
 Wochensammlung dieses Laufs: 0 Quellen.
 Für spätere Wochensammlung vorgemerkt: 0 Quellen.
 Nächste Wochensammlung frühestens: 2026-12-10T09:21:07+00:00 (nächster Lauf; nur mit neuen Hinweisen).
-Abruffehler in diesem Lauf: 3.
+Abruffehler in diesem Lauf: 4.
 
 # Music-JEPA — täglicher Alarm
-2026-12-09T22:42:41+00:00
+2026-12-11T00:33:48+00:00
 
 Klare Quellenänderung bedeutet NICHT automatisch: Code und Gewichte veröffentlicht.
 
@@ -25,7 +25,13 @@ Neue Meldungen: 0.
 Neue Meldungen: 0.
 
 ## C. TECHNISCHE STÖRUNGEN — keine Forschungstreffer
-Neue Meldungen: 0.
+Neue Meldungen: 1.
+
+### Technischer Fehler: GitHub Metadaten ruiling-smartbear/bayin
+https://arxiv.org/abs/2607.22000
+Herkunft: Technischer Abruffehler; kein neuer Release-Hinweis.
+- FetchError: HTTP 404: https://api.github.com/repos/ruiling-smartbear/bayin
+Kein Release-Nachweis; diese Quelle konnte nicht geprueft werden.
 
 Drittanbieter-Suchtreffer lösen diese Tagesmail nicht aus. Sie werden separat,
 frühestens alle sieben Tage und nur bei neuen Hinweisen als Wochensammlung verschickt.
@@ -65,7 +71,6 @@ OK: GitHub Repository leofan90/Awesome-World-Models
 OK: GitHub Repository liuziyang839/ai-for-music
 OK: GitHub Repository matrix-agent/awesome-agentic-world-modeling
 OK: GitHub Repository prateekstark/svs-retnet-jepa
-OK: GitHub Repository ruiling-smartbear/bayin
 OK: GitHub Repository Sound-of-AI-Lab-Open-Science/JEPA-reproduce-music-jepa-lightning
 OK: GitHub Repository Sound-of-AI-Lab-Open-Science/music-understanding-baselines
 OK: GitHub Repository Sound-of-AI-Lab-Open-Science/musymjepa
@@ -97,5 +102,6 @@ OK: Hugging Face Modell boretsyury/MeFEm
 OK: Hugging Face Modell cloudkites/her2-reader
 OK: Hugging Face discovery
 FEHLER: GitHub Metadaten NeilKhandelwal/drum-jepa: FetchError: HTTP 404: https://api.github.com/repos/NeilKhandelwal/drum-jepa
+FEHLER: GitHub Metadaten ruiling-smartbear/bayin: FetchError: HTTP 404: https://api.github.com/repos/ruiling-smartbear/bayin
 FEHLER: GitHub Metadaten smikoo1000-svg/Fnf: FetchError: HTTP 404: https://api.github.com/repos/smikoo1000-svg/Fnf
 FEHLER: Hugging Face Modell standardmodelbio/SMB-v1-1.7B-Structure: FetchError: HTTP 401: https://huggingface.co/api/models/standardmodelbio/SMB-v1-1.7B-Structure

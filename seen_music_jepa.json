@@ -27,10 +27,11 @@
   },
   "errors": {
     "GitHub Metadaten NeilKhandelwal/drum-jepa": "FetchError: HTTP 404: https://api.github.com/repos/NeilKhandelwal/drum-jepa",
+    "GitHub Metadaten ruiling-smartbear/bayin": "FetchError: HTTP 404: https://api.github.com/repos/ruiling-smartbear/bayin",
     "GitHub Metadaten smikoo1000-svg/Fnf": "FetchError: HTTP 404: https://api.github.com/repos/smikoo1000-svg/Fnf",
     "Hugging Face Modell standardmodelbio/SMB-v1-1.7B-Structure": "FetchError: HTTP 401: https://huggingface.co/api/models/standardmodelbio/SMB-v1-1.7B-Structure"
   },
-  "last_checked": "2026-12-09T22:42:41+00:00",
+  "last_checked": "2026-12-11T00:33:48+00:00",
   "observations": {
     "arxiv": {
       "links": [],
@@ -2761,7 +2762,7 @@
         "https://zenodo.org/records/23377894/files"
       ],
       "related": false,
-      "stamp": "d5bc288e59fc40da4d1c76da6146aa79b0f3e9c7a1ed27b5e72b7060a17bdd9b"
+      "stamp": "712117034e18fb1d442d9f226d746fdacda25bf8b229f8f31934d0da8258c347"
     },
     "kunfang98927/musicgroundingbench.github.io": {
       "exact_paper": false,
