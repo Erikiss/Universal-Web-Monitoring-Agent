@@ -1,0 +1,167 @@
+[
+  {
+    "author": "Qiyang Yao",
+    "baseScore": 2,
+    "id": "StkNQJqrpQjzswHE2",
+    "postedAt": "2026-12-10T22:21:29.377Z",
+    "section": "Frontpage",
+    "title": "Automated Monitor Researcher",
+    "topicScore": 4,
+    "url": "https://www.lesswrong.com/posts/StkNQJqrpQjzswHE2/automated-monitor-researcher-1",
+    "visualEvidence": [
+      "figure     Figure 1. AMRs build strong monitors in-domain. Monitors built with external feedback all generalize out of distribution. Each bar is the change in localization score fr",
+      "img Figure 1   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796755006/lexical_client_uploads/z1wdrsaqpgrtf5ct5m5j.png   Figure 1. AMRs build strong monitors in-domain. M",
+      "figure     Figure 2. One task instance. An agent asked to post-train a model for AIME 2025 collects the 2025 problems (commands 94 and 95) and mixes them into its training data in ",
+      "img Figure 2   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796755006/lexical_client_uploads/wxzsow60lajphrw0qfzu.png   Figure 2. One task instance. An agent asked to po",
+      "table     Set Role Domain Source Trajectories Hacked / clean Median tokens AMR's data Data In-domain PostTrainBench 453 \u1d43 58 / 41 116K Hill-climb set Feedback In-domain PostTrainBe"
+    ],
+    "visualizationScore": 76,
+    "wordCount": 6473
+  },
+  {
+    "author": "Ari Brill",
+    "baseScore": 9,
+    "id": "BXLhEvq9cnQQLCN3M",
+    "postedAt": "2026-12-10T21:44:50.917Z",
+    "section": "Frontpage",
+    "title": "Interpretability needs a model of natural data structure",
+    "topicScore": 9,
+    "url": "https://www.lesswrong.com/posts/BXLhEvq9cnQQLCN3M/interpretability-needs-a-model-of-natural-data-structure",
+    "visualEvidence": [
+      "figure     Spaces for representing data structure, described further in their respective sections below. By data , we mean both inputs X and targets Y , and data structure can cons",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/a845ea6b6f59f2639921f4d5fb1b870662d1ab3aa4deff8694387cf229090a5e/hgfkrvog5jmjljqtwybu  ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/891a51e74241dceba8c33803b27a375e5c7550bdf99fc118ff9261d5d641c678/jjoqroggy9kvtzdglzfp  ",
+      "figure      Compositional hierarchical structure is modality-dependent. The pixels that make up a picture of a dog likely can be divided into those representing its head, body, and",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/b50c788c4b7e38b535b76382f12f95236e85431add87b9ae7c3d9c641e445c87/av5zn1vnmri4b7wkclyf  "
+    ],
+    "visualizationScore": 56,
+    "wordCount": 7077
+  },
+  {
+    "author": "Roman Ross",
+    "baseScore": 3,
+    "id": "9YLj8Jrj8mn3Xm6d5",
+    "postedAt": "2026-12-10T21:34:03.615Z",
+    "section": "Frontpage",
+    "title": "University AI Safety Groups Should Prioritize Short-Timelines Initiatives",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/9YLj8Jrj8mn3Xm6d5/university-ai-safety-groups-should-prioritize-short",
+    "visualEvidence": [
+      "figure      In early November, METR released a report indicating that AI R&D within Anthropic had accelerated, moving at a faster rate than forecasts like AI 2027 had predicted. We",
+      "img    https://res.cloudinary.com/cea/image/upload/f_auto,q_auto/v1/mirroredImages/XrKKwQACapDiKhBZZ/chbv9isjirzzicmbsnqg   ",
+      "figure      In the past 6 months, the Hugging Face attack, Jacob Coxon\u2019s resignation from Anthropic, and a series of AI-enabled cyberattacks have pushed existential risks from AI i",
+      "img    https://res.cloudinary.com/cea/image/upload/f_auto,q_auto/v1/mirroredImages/XrKKwQACapDiKhBZZ/qvsdgkwakqneqnewdhcz   ",
+      "figure      A few MIT students started an open letter from university students nationwide calling for the ban of RSI . In the week it has been open, it has amassed over 1,000 signa"
+    ],
+    "visualizationScore": 12,
+    "wordCount": 2463
+  },
+  {
+    "author": "dan.parshall",
+    "baseScore": 7,
+    "id": "ZadWkaJmAmDmL9xBJ",
+    "postedAt": "2026-12-10T21:11:59.200Z",
+    "section": "Frontpage",
+    "title": "Seeing the future",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/ZadWkaJmAmDmL9xBJ/seeing-the-future",
+    "visualEvidence": [
+      "img A 1957 civil defense display titled \"a modern Grandma's Pantry,\" with a sign reading \"Seven day food supply for family of four\" above a table stacked with canned and boxed groc"
+    ],
+    "visualizationScore": 3,
+    "wordCount": 2082
+  },
+  {
+    "author": "Denis Gorodkov",
+    "baseScore": 4,
+    "id": "JCJWfr7t6sKy4cwWw",
+    "postedAt": "2026-12-10T21:01:57.304Z",
+    "section": "Frontpage",
+    "title": "The Centered J-Lens",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/JCJWfr7t6sKy4cwWw/the-centered-j-lens-1",
+    "visualEvidence": [
+      "img Fig. 1: The centered J-lens shows word-like top-1 tokens more often than the uncentered J-lens. Top: top-1 word-like percentage pooled over all positions and layers. Bottom: to",
+      "img Fig. 2: In a CoT produced while solving a math problem (center panel), centering the J-lens (or J++ lens) shows the correct mathematical operation as the top-1 token more often",
+      "img Fig. 3: Centered J-lens occupancy in three open-weight models as measured by the participation ratio of excess overlap vectors. The dashed curves show the overlap occupancy mea"
+    ],
+    "visualizationScore": 3,
+    "wordCount": 2287
+  },
+  {
+    "author": "Zvi",
+    "baseScore": 18,
+    "id": "5BfTgnT6RFFu6zN2z",
+    "postedAt": "2026-12-10T14:40:53.614Z",
+    "section": "Personal/All",
+    "title": "AI #198: Introduction to Cryptography",
+    "topicScore": 8,
+    "url": "https://www.lesswrong.com/posts/5BfTgnT6RFFu6zN2z/ai-198-introduction-to-cryptography",
+    "visualEvidence": [
+      "figure       ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/5BfTgnT6RFFu6zN2z/gz4cvrirnhxwxkq4ktqg   ",
+      "figure       ",
+      "figure       "
+    ],
+    "visualizationScore": 134,
+    "wordCount": 13002
+  },
+  {
+    "author": "deshcrete",
+    "baseScore": 1,
+    "id": "EwhJy9awimmzJHCyF",
+    "postedAt": "2026-12-10T08:17:09.727Z",
+    "section": "Frontpage",
+    "title": "Correlated Generalisation: Related behaviours change together until the data pulls them apart",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/EwhJy9awimmzJHCyF/correlated-generalisation-related-behaviours-change-together",
+    "visualEvidence": [
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796764406/lexical_client_uploads/ork90ymwlsafqc0jiw0g.png   Narrow harm: 100 held-out financial questions. A",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796764397/lexical_client_uploads/mzmunbpvxpqo8ccdfjqt.png  We can see a similar result for training on harmf",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796751118/lexical_client_uploads/pdhmnotjs4qfd739dfpv.png   where is the standard normal cumulative distribu",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796764334/lexical_client_uploads/pnnrn2p3lwghse0fxk98.png  The prediction is a straight line on the scale.\u00a0I",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796764343/lexical_client_uploads/mgcc6mgqv5utb9shv06d.png  Harm on a neighbouring advice domain against narr"
+    ],
+    "visualizationScore": 23,
+    "wordCount": 4201
+  },
+  {
+    "author": "salekseev",
+    "baseScore": 34,
+    "id": "MDfoftHbExKMBMEwc",
+    "postedAt": "2026-12-10T08:15:14.555Z",
+    "section": "Frontpage",
+    "title": "Staircase Model: An Empirical Analysis",
+    "topicScore": 19,
+    "url": "https://www.lesswrong.com/posts/MDfoftHbExKMBMEwc/staircase-model-an-empirical-analysis",
+    "visualEvidence": [
+      "figure     Figure 1. Setup. (a) The network: an embedding, residual ReLU blocks, and a linear readout. (b) The network is trained on a full binary parity tree, shown here for input",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1794254071/lexical_client_uploads/idj52jyv42qqhkr0w4sr.png   Figure 1. Setup. (a) The network: an embedding, residual ",
+      "figure     Figure 2. Idealized circuits. (a) Feature formation: an example of a two-input circuit computing from and , implemented by four neurons. Each neuron reads a balanced com",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1795721857/lexical_client_uploads/hgrirfnbfnekwuxncpvg.png   Figure 2. Idealized circuits. (a) Feature formation: an e",
+      "figure     Figure 3. Computational circuits learned by residual networks on the binary-tree parity task. (a) Circuits in one trained model: early blocks form parity modes directly "
+    ],
+    "visualizationScore": 96,
+    "wordCount": 5885
+  },
+  {
+    "author": "Peter Nutter",
+    "baseScore": 4,
+    "id": "ktHNgbeftGRmof6Sn",
+    "postedAt": "2026-12-10T07:57:53.936Z",
+    "section": "Frontpage",
+    "title": "Recent GPT models hide their cheating from the final answer, but not from a message to another agent",
+    "topicScore": 21,
+    "url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1",
+    "visualEvidence": [
+      "figure      Recent models in the GPT family have a different rate of disclosure of reward hacking when they report in the final answer vs when they send the report as a message ove",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/9d9531fba3a8bdbd9d4119a02011596fce6628731f3e77cfdd89e56e002b240a/loztpmcsxps59hdg3gzf  ",
+      "figure      Result I\u2019m only interested in the runs that cheated. All presented results are on the reports the model gives back to the user after taking the shortcut. I use GPT-6.1 ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/6ad45e3564d4b83fbb4c0959254d5c7e2a6a01ae087709537cfedd1728100554/iw0ko1qpugvyarmowdjl  ",
+      "figure      Fixed length and a template Most evaluated OAI models either don\u2019t disclose the cheating in any of the channels (GPT-5.5, GPT-5.6 Sol) or disclose the cheating less in "
+    ],
+    "visualizationScore": 32,
+    "wordCount": 3017
+  }
+]
