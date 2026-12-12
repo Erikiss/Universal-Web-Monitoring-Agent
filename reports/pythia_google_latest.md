@@ -1,8 +1,8 @@
 # Pythia – tägliche Google-Websuche
 
-2026-12-11T23:57:16+00:00
+2026-12-12T22:45:07+00:00
 
-Neu vorgemerkt: 16 | Noch zu versenden: 16
+Neu vorgemerkt: 6 | Noch zu versenden: 6
 Letzte vollständig erfolgreiche Suche: 2026-12-10T23:35:11+00:00
 
 Google-Websuche via SerpApi; keine Beschränkung auf News, Dateityp oder Quellsprache.
@@ -19,89 +19,64 @@ Unklare Treffer werden dokumentiert und nicht als bereits gemeldet gespeichert.
 
 ## Sammelmeldung – vorgemerkte Treffer dieses Laufs
 
-EleutherAI/pythia-1b-subtraction_increment0 at 296c1ef
-https://huggingface.co/EleutherAI/pythia-1b-subtraction_increment0/tree/296c1ef7ef76a79edf43c0936822106a0f36bde4
-We're on a journey to advance and democratize artificial intelligence through open source and open science.
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
+Global network-wide element-wise max | ˆ θ − θ| (L ∞ error ...
+https://www.researchgate.net/figure/Global-network-wide-element-wise-max-th-th-L-error-and-exact-argmax-locations_tbl1_419056884
+... pythia-14m (Attack Seed 1 vs. Attack Seed 2). from publication: Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia
+Erstmals gefunden: 2026-12-12T22:45:07+00:00
 
-arrahman786/NexVora-TinyMind-14M
-https://huggingface.co/arrahman786/NexVora-TinyMind-14M
-This release contains a Q3_K_M quantized version of EleutherAI Pythia-14M, sourced from the TensorBlock GGUF repository. No additional training or fine-tuning ...
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
+God's Eye View on RepoCloud, Live Spatial Intelligence ...
+https://repocloud.io/details/gods-eye-view/
+With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...
+Erstmals gefunden: 2026-12-12T22:45:07+00:00
 
-RRL-HOI: Reflective Reinforcement Learning for Open ...
-https://arxiv.org/abs/2612.16593
-(2023) Pythia: a suite for analyzing large language models across training and scaling. In International Conference on Machine Learning, pp. 2397–2430 ...
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
+Social Analyzer - OSINT Profile Discovery
+https://repocloud.io/details/social-analyzer/
+With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...
+Erstmals gefunden: 2026-12-12T22:45:07+00:00
 
-Direct Preference Optimization (DPO) Explained
-https://casrai.org/guides/direct-preference-optimization
-Single-turn dialogue on the Anthropic HH dataset with Pythia-2.8B. Two further results are reported. On out-of-distribution CNN/DailyMail articles, GPT-4 ...
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
+Investigación y publicaciones – ManPla.net
+https://manpla.net/papers
+Las lecturas confirmatorias se fijaron antes de sus medidas. La versión 1.0 (Pythia-410M y un ViT-B/16 afinado) es la del contraste de 44 imágenes de 5.000.
+Erstmals gefunden: 2026-12-12T22:45:07+00:00
 
-OpenAI Wants an AI Speed Limit — Measured by Surprise
-https://www.youtube.com/watch?v=ZfDZqlUy6mc
-... pythia-1.4b) across 14 training checkpoints — and put the speedometer up against Charles Dickens. ⏱️ Chapters 0:00 The AI Speed Limit 0:35 Jakub ...
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
+EleutherAI/pythia-1b-deduped 磁力下载· Pirate Face
+https://pirateface.co/zh/EleutherAI/pythia-1b-deduped
+通过磁力链接下载EleutherAI/pythia-1b-deduped：3.9 GiB safetensors，apache-2.0 许可证。当前3 个做种者。
+Erstmals gefunden: 2026-12-12T22:45:07+00:00
 
-Ppear/pythia-6.9b-grpo at 3e80a1f
-https://huggingface.co/Ppear/pythia-6.9b-grpo/tree/3e80a1fed31116a870395a24a2704e46b08caa2f
-Run Ppear/pythia-6.9b-grpo on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
-
-Parameter Recovery of Parallel-Residual Transformers ...
-https://arxiv.org/abs/2612.13092
-Targeting the parallel-residual GPT-NeoX / Pythia family with zero ground-truth leakage, our low-order algebraic and multi-scale refinement framework recovers ...
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
-
-Post by @ai2.bsky.social — Bluesky
-https://bsky.app/profile/ai2.bsky.social/post/3n466oy5cip25
-Models learn a shared fact key early, then refine their own. Swapping subject keys between checkpoints of Pythia-160M, Pythia-410M and OLMicro-275M: when a key ...
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
-
-Post by @ai2.bsky.social — Bluesky
-https://bsky.app/profile/ai2.bsky.social/post/3n466p42ltq2p
-Swapping subject keys between checkpoints of Pythia-160M, Pythia-410M and OLMicro-275M: when a key first appears it transfers about as… buff.ly. 7:40 AM ...
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
-
-The Residual Stream's Effective Depth
-https://www.barakgahtan.com/files/The-Residual-Streams-Effective-Depth-ACML2026-supplement.pdf
-Pythia-160MOLMo-2-1B Qwen3.5-4B Llama-3.1-8BGemma-3-12b. 0.0. 0.2. 0.4. 0.6 ... Pythia-410M Pythia-1.4B OLMo-2-1B Pythia-1B. Model. 0.00. 0.05. 0.10. 0.15. 0.20.
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
-
-Frontier vs Open Weight vs Open Source AI Explained Clearly
-https://www.facebook.com/100083020104382/posts/frontier-open-weight-open-source-three-terms-people-mix-up-all-the-time-heres-th/1150200154423977/
-... Pythia from EleutherAI, which emphasize reproducibility and transparency. Their specific releases and licenses should still be examined individually. 4. The ...
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
-
-Frontier vs Open Weight vs Open Source AI: The Real Difference
-https://www.youtube.com/shorts/cJ9h9cFjs44
-... EleutherAI/pythia Follow for daily AI explained clearly. #ai #opensource #llm #shorts.
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
-
-FRONTIER (GPT, Gemini, Claude) Among the most capable AI ...
-https://www.instagram.com/reel/DgwX1yON9Tq/
-... EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm machinelearning deepseek llama chatgpt gemini claude genai aiexplained ...
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
-
-Frontier vs Open Weight vs Open Source AI Explained Clearly
-https://www.facebook.com/100083020104382/videos/frontier-open-weight-open-source-three-terms-people-mix-up-all-the-time-heres-th/1153646324326311/
-com/EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm machinelearning deepseek llama chatgpt gemini claude genai aiexplained ...
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
-
-DeepSeek & Llama Aren't Open Source (Here's the Proof)
-https://www.youtube.com/shorts/J2COoQkM8eY
-... Pythia (EleutherAI), OLMo (Ai2), Amber & CrystalCoder (LLM360), and T5 (Google). But the attention gap is massive: last month on Hugging Face, Llama 3.1 ...
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
-
-Reflections of Human Mathematical Cognition in NLP ...
-https://arxiv.org/abs/2612.13889
-Pythia-12B-deduped's performance on mathematical tasks. The deduplicated version of the Pile (Gao et al., 2020) was accessed through HuggingFace via EleutherAI ...
-Erstmals gefunden: 2026-12-11T23:57:16+00:00
+1Introduction
+https://arxiv.org/abs/2612.14880v1
+On the standard benchmarks it outperforms Pythia-410m except on HellaSwag and falls below the three Qwen models on all of them; compared with Salamandra-2B it ...
+Erstmals gefunden: 2026-12-12T22:45:07+00:00
 
 
 ## Modelltreffer
 
+Global network-wide element-wise max | ˆ θ − θ| (L ∞ error ...
+https://www.researchgate.net/figure/Global-network-wide-element-wise-max-th-th-L-error-and-exact-argmax-locations_tbl1_419056884
+... pythia-14m (Attack Seed 1 vs. Attack Seed 2). from publication: Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+God's Eye View on RepoCloud, Live Spatial Intelligence ...
+https://repocloud.io/details/gods-eye-view/
+With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
+Social Analyzer - OSINT Profile Discovery
+https://repocloud.io/details/social-analyzer/
+With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
+Investigación y publicaciones – ManPla.net
+https://manpla.net/papers
+Las lecturas confirmatorias se fijaron antes de sus medidas. La versión 1.0 (Pythia-410M y un ViT-B/16 afinado) es la del contraste de 44 imágenes de 5.000.
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+EleutherAI/pythia-1b-deduped 磁力下载· Pirate Face
+https://pirateface.co/zh/EleutherAI/pythia-1b-deduped
+通过磁力链接下载EleutherAI/pythia-1b-deduped：3.9 GiB safetensors，apache-2.0 许可证。当前3 个做种者。
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
 EleutherAI/pythia-1b-subtraction_increment0 at 296c1ef
 https://huggingface.co/EleutherAI/pythia-1b-subtraction_increment0/tree/296c1ef7ef76a79edf43c0936822106a0f36bde4
 We're on a journey to advance and democratize artificial intelligence through open source and open science.
@@ -112,187 +87,102 @@ https://huggingface.co/arrahman786/NexVora-TinyMind-14M
 This release contains a Q3_K_M quantized version of EleutherAI Pythia-14M, sourced from the TensorBlock GGUF repository. No additional training or fine-tuning ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-RRL-HOI: Reflective Reinforcement Learning for Open ...
-https://arxiv.org/abs/2612.16593
-(2023) Pythia: a suite for analyzing large language models across training and scaling. In International Conference on Machine Learning, pp. 2397–2430 ...
-Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
-
-Direct Preference Optimization (DPO) Explained
-https://casrai.org/guides/direct-preference-optimization
-Single-turn dialogue on the Anthropic HH dataset with Pythia-2.8B. Two further results are reported. On out-of-distribution CNN/DailyMail articles, GPT-4 ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-OpenAI Wants an AI Speed Limit — Measured by Surprise
-https://www.youtube.com/watch?v=ZfDZqlUy6mc
-... pythia-1.4b) across 14 training checkpoints — and put the speedometer up against Charles Dickens. ⏱️ Chapters 0:00 The AI Speed Limit 0:35 Jakub ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Ppear/pythia-6.9b-grpo at 3e80a1f
-https://huggingface.co/Ppear/pythia-6.9b-grpo/tree/3e80a1fed31116a870395a24a2704e46b08caa2f
-We're on a journey to advance and democratize artificial intelligence through open source and open science.
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Parameter Recovery of Parallel-Residual Transformers ...
-https://arxiv.org/abs/2612.13092
-Lowering target inference to standard 32-bit (FP32) precision on a real pretrained language model ... Targeting the parallel-residual GPT-NeoX / Pythia family ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Post by @ai2.bsky.social — Bluesky
-https://bsky.app/profile/ai2.bsky.social/post/3n466oy5cip25
-Models learn a shared fact key early, then refine their own. Swapping subject keys between checkpoints of Pythia-160M, Pythia-410M and OLMicro-275M: when a key ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Post by @ai2.bsky.social — Bluesky
-https://bsky.app/profile/ai2.bsky.social/post/3n466p42ltq2p
-Swapping subject keys between checkpoints of Pythia-160M, Pythia-410M and OLMicro-275M: when a key first appears it transfers about as… buff.ly. 7:40 AM ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-The Residual Stream's Effective Depth
-https://www.barakgahtan.com/files/The-Residual-Streams-Effective-Depth-ACML2026-supplement.pdf
-Pythia-160MOLMo-2-1B Qwen3.5-4B Llama-3.1-8BGemma-3-12b. 0.0. 0.2. 0.4. 0.6 ... Pythia-410M Pythia-1.4B OLMo-2-1B Pythia-1B. Model. 0.00. 0.05. 0.10. 0.15. 0.20.
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Function-Space Endpoint Forecasting Across Non-Cosine ...
-https://research-ideas.org/idea?id=1128
-Large GPU cluster (for training controlled non-cosine vision ablation runs and evaluating multi-billion-parameter LLM checkpoint suites like Pythia/OLMo).
-Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
-
-Frontier vs Open Weight vs Open Source AI Explained Clearly
-https://www.facebook.com/100083020104382/posts/frontier-open-weight-open-source-three-terms-people-mix-up-all-the-time-heres-th/1150200154423977/
-... Pythia from EleutherAI, which emphasize reproducibility and transparency. Their specific releases and licenses should still be examined individually. 4. The ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Frontier vs Open Weight vs Open Source AI: The Real Difference
-https://www.youtube.com/shorts/cJ9h9cFjs44
-... EleutherAI/pythia Follow for daily AI explained clearly. #ai #opensource #llm #shorts.
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-FRONTIER (GPT, Gemini, Claude) Among the most capable AI ...
-https://www.instagram.com/reel/DgwX1yON9Tq/
-... EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm machinelearning deepseek llama chatgpt gemini claude genai aiexplained ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Frontier vs Open Weight vs Open Source AI Explained Clearly
-https://www.facebook.com/100083020104382/videos/frontier-open-weight-open-source-three-terms-people-mix-up-all-the-time-heres-th/1153646324326311/
-com/EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm machinelearning deepseek llama chatgpt gemini claude genai aiexplained ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-DeepSeek & Llama Aren't Open Source (Here's the Proof)
-https://www.youtube.com/shorts/J2COoQkM8eY
-... Pythia (EleutherAI), OLMo (Ai2), Amber & CrystalCoder (LLM360), and T5 (Google). But the attention gap is massive: last month on Hugging Face, Llama 3.1 ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-DeepSeek and Llama Are Not Open Source
-https://www.facebook.com/100083020104382/posts/deepseek-and-llama-are-not-open-source-theyre-open-weight-and-the-difference-mat/1149161497861176/
-Examples worth examining include OLMo from Ai2 and Pythia from EleutherAI, which emphasize reproducibility and transparency.
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Reflections of Human Mathematical Cognition in NLP ...
-https://arxiv.org/abs/2612.13889
-Pythia-12B-deduped's performance on mathematical tasks. The deduplicated version of the Pile (Gao et al., 2020) was accessed through HuggingFace via EleutherAI ...
+1Introduction
+https://arxiv.org/abs/2612.14880v1
+On the standard benchmarks it outperforms Pythia-410m except on HellaSwag and falls below the three Qwen models on all of them; compared with Salamandra-2B it ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
 
 ## Unklar – zur Nachprüfung
 
-Pythia Embodied in Seattle (11 Dec) | Schedule | Vamos
-https://www.vamoseventos.com/event/pythia-embodied-942983f3-94c0-4a90-8015-cb751058ac83
-Pythia Embodied speculates on technology's role in exerting control over the female and feminized body, and it interrogates how the use of AI is seen by ...
+Pythia Cap: Partially Conductive on X - OpenAI is losing in AI
+https://x.com/PythiaR/status/2131539518998343752
+Pythia Cap: Partially Conductive on X: "OpenAI is losing in AI". Conversation. @PythiaR. Pythia Cap: Partially Conductive.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Amanati - Pythia / Inyoung Choreography
-https://www.youtube.com/watch?v=EkciTgHvaRw
-Class Level : Learner Choreographer / Inyoung Song / Amanati - Pythia Reserve a 1MILLION Class ▷ https://www.1milliondance.com/schedule/week 🛍️1M Store ...
+One prediction a day. That is the smallest training habit ...
+https://www.instagram.com/p/Dg1AvOriYJU/
+That is the smallest training habit that works. Reads and the journal live inside Pythia. Free to start. Download Pythia: https://apps.apple.com/us/app/pythia ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Photos by Pythia knots (@pythiaknots) · December 11, 2026
-https://www.instagram.com/p/Dgy1ZaaGA2Y/
-Sometimes, the best things in life are the simplest. Fresh air. Wild places. Saltwater. And a little time to slow down and take it all in.
+Happy Hour ( We're all going to die here)
+https://www.ndbrno.cz/en/program/happy-hour-8/
+The ancient oracle Pythia becomes a guide through the landscape of contemporary uncertainty, anxiety, and the constant pressure to be happy. She reveals ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Pythia & George Kerasias Belt: St-Isidore - Drag Crave
-https://x.com/Drag_Crave/status/2131492200546496975
-: Pythia & George Kerasias Belt: St-Isidore. 8:51 PM · Dec 11, 2026·. 150. Views. Log in or sign up for X. See what's happening and join the conversation.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Hiro Evangelista Paints the Dragon Red on Canada's Drag Race
-https://www.facebook.com/Itshiroevangelista/videos/she-paints-the-dragon-red-%EF%B8%8Fcanadasdragrace-rupaulsdragrace-paintthetownred-paris/920832904453076/
-This is a fan-edited compilation celebrating Canadian drag performer Pythia from RuPaul's Drag Race / Canada's Drag Race, posted August 2026. The video ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Quark–gluon fraction inference under generator variation
-https://arxiv.org/abs/2612.16797v1
-In an exploratory 13 TeV Pythia-to-Herwig transfer with 64,000 generated events and provisional recoil labels, the MAE at a 50% mixture is 5.51 percentage ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Amanati - Pythia / Inyoung Choreography
-https://www.youtube.com/watch?v=XWwSXpyepS4
-This content isn't available. Amanati - Pythia / Inyoung Choreography. @lkzlkz-r7n No likes No views 18 min ago. more. Subscribe. Comments. Comment.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Game Development Portfolio
-https://www.legalpythia.com/portfolio/game-development
-Back to AI and SaaS services. Creative software portfolio. Game development. Alongside our business software and AI work, we have developed a video game.
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
 Sean Graham Bookmakers
 https://seangraham.com/
-Kinsley (Pythia) · 4.59 Kinsley (Pythia) · 5.18 Kinsley (Pythia) · 5.37 Kinsley (Pythia) · 5.56 Kinsley (Pythia) · Newcastle · 4.47 Newcastle · 5.06 Newcastle ...
+Hove (Pythia) · 6.06 Hove (Pythia) · 6.26 Hove (Pythia) · 6.46 Hove (Pythia) · 7.06 Hove (Pythia) · 7.26 Hove (Pythia) · 7.46 Hove (Pythia) · 8.06 Hove (Pythia) ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Paolo Perfeccion Sword Swallowing Performance on Canada's ...
-https://www.facebook.com/Itshiroevangelista/videos/she-fully-swallowed-a-sword-canadasdragrace-paoloperfeccion-rupaulsdragrace/1533402533187694/
-This is a fan-edited compilation celebrating Canadian drag performer Pythia from RuPaul's Drag Race / Canada's Drag Race, posted August 2026. The video ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Investigating jet superstructure in Higgs and vector boson ...
-https://facultyweb.kennesaw.edu/apapaefs/SESAPS_Presentation_KAI_2026.pdf
-Herwig and Pythia Monte Carlos for Higgs, Z, and W boson production. • FastJet framework for jets, R=0.4, anti-kT algorithm, E-Scheme recombination.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Coherent: Why I'm More Bullish Than Ever Entering 2027
-https://seekingalpha.com/article/4977217-coherent-why-im-more-bullish-than-ever-entering-2027
-Pythia Research focuses on multi-bagger stocks, primarily in the technology sector. Our approach combines financial analysis, behavioral finance, psychology, ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Blog
-https://nekoweb.org/explore?by=tag&page=1&q=blog&sort=lastupd
-pythia.nekoweb.org. Pythia's Domain. hexanyives.nekoweb.org. HOME - HEXANOMICON. lapinakyvyys.nekoweb.org. Site? Blog? A little of this, a little of that.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Commercial EPC & MEES Services | Pythia Energy
-https://pythiaenergy.co.uk/services/
-Commercial EPC assessments in the North West, UK-wide Level 5 DSM and practical Commercial MEES consultancy.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Puppet Gallery
-https://au.pinterest.com/ideas/puppet-gallery/958669694491/
-Pythia | Halloween puppet stage, Circus puppets, Circus doll · Circus Puppets · Circus Doll · Puppeteer Outfit · Puppet Master Aesthetic · Marionette Stage.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Canada's Drag Race - Season 7: Weekly Instagram Gains
-https://www.reddit.com/r/CanadasDragRace/comments/1yi7zaa/canadas_drag_race_season_7_weekly_instagram_gains/
-Pythia On 'S***ty' Feeling Of First 'Canada's Drag Race: All Stars' Win Not Mattering And 'Global All Stars' Needing An Exorcism · r/CanadasDragRace - Pythia ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-AristonMenHudor
-https://www.youtube.com/channel/UCCdv_y9_IvBkMEOZ35Nwc9Q/about
-The images of Greek Mythology are their images: the Pythia & the Sibyl, as well as the Socratic Diotima are the priestesses out of whom divine wisdom speaks.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Observation of nuclear modification of energy- ...
-https://cds.cern.ch/record/2927839/plots
-Energy-energy correlators are constructed by averaging the number of charged particle pairs within jets, weighted by the product of their transverse momenta ...
+"$RH -91% from the highs, or as i like to call it, a negative ...
+https://x.com/PythiaR/status/2131563813921304740
+BREAKING: Restoration Hardware stock, $RH, closed the day down -23% after its CEO warned that the US housing market downturn has “intensified” in recent ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-Logit Lens: How It Works and What Tuned Lens Fixes
-https://casrai.org/guides/logit-lens
-Logit lens explained: how it decodes transformer layers, why it is biased, how the tuned lens corrects it, and what limits evaluators should respect.
+Explore - nekoweb.org
+https://nekoweb.org/explore?page=1&sort=lastupd
+trout's website · pythia.nekoweb.org. Pythia's Domain · moose.nekoweb.org. moose · taigakarafaiya.nekoweb.org. TaigaKaraFaiya · myon.nekoweb.org. Myon! plushie.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Pythius The Lydian
+https://www.instagram.com/popular/pythius-the-lydian/
+Watch short videos about pythius the lydian from people around the world.
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-So there's this comeback queen. #CanadasDragRace Where ...
-https://www.instagram.com/reel/Dgyy3VxSU2C/
-pythia.queen's profile picture · PYTHIA. PYTHIA. Follow · foreheadbrows's profile picture · Lydia B Kollins. Lydia B Kollins. Follow · itstaranova's profile ...
+rickpazzi (Riccardo Pazzi) – Datasets
+https://huggingface.co/rickpazzi/datasets
+User profile of Riccardo Pazzi on Hugging Face.
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
+A PYTHIA está presente em espaços cuidadosamente ...
+https://www.instagram.com/p/Dg2YIKUpRal/
+A PYTHIA está presente em espaços cuidadosamente escolhidos, que compartilham do nosso olhar para a arte, a cultura, o design e a beleza atemporal.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Appetizers of Aegean Islands: Best Recipes & Restaurants
+https://www.tasteatlas.com/aegean-islands/Appetizers
+All Appetizers of Aegean Islands · Simiako garidaki · Tomatokeftedes · Pitarakia · Pitaroudia · Tirenia · Malathropita · Spinialo · Pythia.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Jennie Lei Pruett: Tomorrow is 12/12 — the last mirror date ...
+https://www.facebook.com/jenniferlei8675309/posts/122156468775195432/
+In this video, Pythia shares guidance on love, health, career, and the future. ... Ask Pythia — your personal AI oracle. Link in bio. #mirror date ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+My First Day at the Potato Factory Went Great | 1000000 Potatoes
+https://www.youtube.com/shorts/RjRpukuIYsc
+Anzeige / Werbung – paid partnership with Fighting Dreamers & Pythia Games #ad My first day at the potato factory. Potatoes on the floor, a bucket that fell ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+"When it's SaaSpocalypse but the only SaaS you own is $ ...
+https://x.com/PythiaR/status/2131564085414375569
+Pythia Cap: Partially Conductive · @PythiaR. When it's SaaSpocalypse but the only SaaS you own is $SNPS and $MSFT · SNPS. Synopsys, Inc. SNPS. $435.00. -1.67%.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Circle Me
+https://www.youtube.com/playlist?list=OLAK5uy_lJMNiIlLKfboGOn4H1Itr_JJup9PBj7og
+Circle Me. Home. Shorts. Library. this is hidden. Play all. Circle Me. Pluot Pythia • Album. 1 videoUpdated today.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Twisted Wonderland/ Spirit and Venom Forever Alone???
+https://www.reddit.com/r/Indiemakeupandmore/comments/1yitd36/twisted_wonderland_spirit_and_venom_forever_alone/
+I have screenshots of the scent lists from S&V from before the website was taken down, but I don't see a scent called forever alone.
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
+Sunny Days [Tre, TBSE, Resonecho, Neolithe, Rosaline ...
+https://www.glamourdresser.com/mods/sunny-days-tre-tbse-resonecho-neolithe-rosaline-muse-pythia-dionys-yab-rue-lavabod
+The Glamour Dresser · Premium Content: Sunny Days [Tre, TBSE, Resonecho, Neolithe, Rosaline, Muse, Pythia, Dionys, YAB, Rue, Lavabod] · The Glamour Dresser.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Greek Goddess Roast on Canada's Drag Race
+https://www.facebook.com/CanadasDragRace/posts/come-on-greek-mythology-canadasdragrace-where-to-watch-crave-wow-presents-plus/1826825992298392/
+Come on Greek mythology! 🏛️ #CanadasDragRace Where to watch: : Crave : WOW Presents Plus · Category is… · Montreal's Pythia is the gender-bending, Grecian ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+DEC 13 @ 7PM MARK THE TIME AND SAVE THE ...
+https://www.instagram.com/reel/Dg3ClnvR56E/
+Ow Pythia is about to get that S2 crown. baritonekeith. Asking all the right questions. hollywoodjade. The two of you together is sending me. kevyoh.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 Στήλη INSIDE OUT - Insider
@@ -300,224 +190,224 @@ https://www.insider.gr/stiles/inside-out
 Μια διεισδυτική ματιά στις πολιτικές εξελίξεις με αποκαλύψεις από το παρασκήνιο και την παραπολιτική διάσταση της επικαιρότητας.
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-Пифия | Pythia
-http://www.youtube.com/@mypythia-ru
-Pythia — это ИИ-оракул, который опирается на Таро, астрологию и нумерологию. Это спокойный личный проводник, помогающий разобраться в сомнениях, ...
+Pythia Vicar
+https://www.facebook.com/people/Pythia-Vicar/100027876762574/
+Pythia Vicar is on Facebook. Join Facebook to connect with Pythia Vicar and others you may know. Facebook gives people the power to share and makes the...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-The Hey Man (@itstheheyman)'s videos with original sound
-https://www.tiktok.com/@itstheheyman/video/7717870018389871903
-Pythia accuses Nethyss, also known as "Little Miss Inkblot," of "staining way too many" realities. The caller is shocked to learn that Nethyss and Pythia have a ...
+ups
+https://www.youtube.com/playlist?list=PLPNyYF9W7TS0
+382K views • 5 years ago. 2:26. Chilled Possession. Making Love Music Ensemble - Topic. 30K views • 3 years ago. 3:59 · Pythia. Amanati. 939K views • 6 years ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Delphi In Greek
-https://www.instagram.com/popular/delphi-in-greek/
-Δελφοί – Το κέντρο του αρχαίου κόσμου! 🏛️ Εκεί όπου η Γη είχε «ομφαλό», οι θεοί μιλούσαν μέσω… ... Temple of Apollo, Greece The Temple of Apollo at ...
+PARNASSOS SKI AREA SNOW REPORT
+https://www.snowreport.gr/parnassos/indexen.html
+Parnassos is one of the most beautiful mountains in Greece, full of Greek firs with ambulant vegetation and rare natural beauty that charms visitors all year ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-AdScanner – Ornico Brand Intelligence
-https://ornico.co/adscanner/
-AdScanner is Ornico's advertising intelligence solution, launching in January 2027 with full-scale monitoring and reporting across TV, radio and print in phase ...
+Orama - letras de canciones, vídeos musicales y conciertos
+https://www.shazam.com/es-es/song/1832230061/orama
+Escucha Pythia de Amanati, mira la letra, el vídeo musical y mucho más. PythiaAmanati. Escucha Hecate de Amanati, mira la letra, el vídeo musical y mucho más.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Ciena's AI Boom Is Already Priced In (NYSE:CIEN)
+https://seekingalpha.com/article/4977352-cienas-ai-boom-is-already-priced-in
+Ciena is rated a Sell, as although the $10.9B backlog supports growth, FY2027 guidance depends on a back-end-loaded supply ramp and margin improvement.
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-He acknowledged that he'd heard how difficult ticketing ...
-https://www.threads.com/@serenity_otep/post/Dgy7xxfmIV_/he-acknowledged-that-hed-heard-how-difficult-ticketing-was-this-time-he-talked/
-pythia.offscript's profile picture · Flavia Gomes (@pythia.offscript) · December 1, 2026 at 4:24 PM. Not to mention that after ticket sales for the four São ...
+pythia
+https://rvarchive.com/personal_information?user_id=2127
+Martial Arts for your mind.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Engines Podcast – Page 97
-https://www.houstonpublicmedia.org/topics/engines-podcast/page/97/
-Today, we visit Herodotus. Tags ancient women Artemisia gold-digging ants Herodotus Nitocris one-eyed men oral preservation The Histories the Pythia Xerxes ...
+Logbook - EP006 - The Invisible Part | Elite:Dangerous
+https://inara.cz/elite/logbook/99890/
+Their cargo runs are being hunted. 1. BOOMTOWN. Pythia Station · Pleiades Sector KY-Q b5-1. AYUMI. Ayumi's log. 5 May 3312. Pleiades Sector ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-the priestess sitting above a crack in the temple floor with smoke
-https://www.instagram.com/reel/DgwcS34ogxG/
-In ancient Greece, the Pythia was an ordinary woman whose ecstatic utterances were often translated and structured into verse by male priests before being ...
+Laura Jeffords Greenberg's Post - Legal AI Vendors
+https://www.linkedin.com/posts/laurajeffordsgreenberg_legal-ai-vendors-i-need-to-articulate-to-activity-7537485129431285760-cp5K
+At Legal-Pythia, we see a dedicated platform earning its spot only when it gives in-house teams what a blank chat window doesn't natively hold, clear ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Michael Jackson, Janet Jackson - Scream / Wootae ...
-https://www.youtube.com/watch?v=j92TxdbDF4g
-New. 1.5M views · 4:56 · Go to channel 1MILLION Class Videos · Amanati - Pythia / Inyoung Choreography. 1MILLION Class Videos. New. 339 views · 7:51 · Go to ...
+Numtale : Numérologie IA
+https://astrodir.com/item/numtale-five-traditions-numerology
+Pythia: AI Rüya Tabiri & Burç. Heat100+. Useful for Turkish users who want AI dream interpretation with tarot, horoscope, and numerology ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Top 20 RuPaul's Drag Race Fashion Queens - WatchMojo
-https://www.watchmojo.com/amp/articles/top-20-rupauls-drag-race-fashion-queens
-Pythia. A Conceptual, Avant-Garde Storyteller, Pythia Pushes the Boundaries With Every Look. #1: Raja Gemini. In Season 3, Raja was the undisputed queen of the ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-People starting with 'P' (page 32)
-https://himalayas.app/talent/people/p-32
-Pythia Mweene · Python Biología · Python Casts · Python R · Python Tech · Pythonic User · Pyush Thakur · Pyush Verma · Pyusha Privi · Pzochowski User · 1 · 2 ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Frank Taddeo: Brown Sugar Glazed Sausage Bites Ingredients
-https://www.facebook.com/frank.taddeo1/posts/10245408680576465/
-Sicilian drunken noodles https://melissajorealrecipes. com/sicilian-drunken-noodles/. Related Pages. Pythia. Follow · The Tennis Tactician. Follow · Slim Jim ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-MOLIY & Tyla - Body Go / ZEZE Choreography
-https://www.youtube.com/watch?v=hIksaxC7lcw
-more. Subscribe. Comments. Comment... 4:56 · Go to channel 1MILLION Class Videos · Amanati - Pythia / Inyoung Choreography. 1MILLION Class Videos. New. 842 ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-MyDr.XM | 25+ Listings for sale | Updated Dec 2026
-https://www.ebay.com/str/mydrxm
-Original SONY NP BG1 digital camera battery DSC W G Type Stamina Genuine NEW OEM. $20.50. (165). Help & Report. Smart mushroom fungus Pythia Biodeur PREVENT ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Frank Taddeo: Sicilian drunken noodles
-https://www.facebook.com/frank.taddeo1/posts/10245408662776020/
-... ⅓ cup packed brown sugar - 2 tablespoons Dijon mustard. Related Pages. Pythia · The Tennis Tactician · Slim Jim Phantom · Pink In Our Lives · Atomic Alchemy ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Does education level matter in a relationship?
-https://www.facebook.com/groups/mindoloupdates/posts/1777078684202486/
-Pythia Dpedro Chisala. God did not put any conditions when it comes to love.. if you love because of something, then that's not true love.. what if that ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Jaaragenda
-https://www.stanislascollegewestplantsoen.nl/actueel/jaaragenda
-... Pythia · Reizen en kampen · Ouders · Contacten met school · Ziek, te laat en verlof · Ouderraad en Torakel · Ondersteuning · Leermiddelen en Chromebook ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-N:C Ratio
-https://www.linkedin.com/company/n-c-ratio
-Legal-Pythia. IT System Custom Software Development. Edinburgh, Schottland. Digital Pathology Place. Biotechnology Research. Fairfield, Pennsylvania. Nucleus ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Lead Registered Dietitian at Healthcare Services Group
-https://hiringcafe.com/job/lead-registered-dietitian-healthcare-services-group-howell-michigan-fif0jutqklzx4eoc
-... Pythia Training. Headquarters. US. Jobs Lead Registered Dietitian Howell Healthcare Services Group. Browse all jobs AboutBlogCareersTalent Network Espresso Club
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Theatre, Musicals & Arts Today in Seattle
-https://www.vamoseventos.com/seattle/theatre/today
-Featured: The Elf Bar - Seattle, Liza Rein Art Show, Pythia Embodied. Tickets from $16.50 with 15% OFF verified resale. What's on at theatres in Seattle: ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-☄️🥂 𝕻𝖞𝖙𝖍𝖎𝖆 ᴿᴬᴳᴱᑫDᵢ̄ᵥ 𝕾𝖍𝖎𝖒𝖙𝖊𝖗𝖊𝖉✈️ on ...
-https://x.com/PartyPrat/status/2131274400150556836
-Pythia ᴿᴬᴳᴱᑫDᵢ̄ᵥ Shimtered✈️ · @PartyPrat. Image. View media · 6:26 AM · Dec 11, 2026·. 233. Views. 7 likes. Log in or sign up for X.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-They didn't hold back. CanadasDragRace Where to watch
-https://www.instagram.com/reel/DgyxJBQSyuE/
-pythia.queen's profile picture · PYTHIA. PYTHIA. Follow · foreheadbrows's profile picture · Lydia B Kollins. Lydia B Kollins. Follow · itstaranova's profile ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Relic Archive on Reels
-https://www.facebook.com/RelicArchive/videos/1693141565546043/
-It explains that the Pythia entered prophetic trances by inhaling 'sweet-smelling vapors' at the Temple of Apollo, a phenomenon modern geologists attribute to ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Percy Jackson and the Olympians (TV Series) Guide
-https://www.ign.com/wikis/percy-jackson-and-the-olympians-tv-series
-Pythia, Season 1. Suzanne Cryer, Echidna, Season 1. Joyce Robbins, Atropos, Season 1. La Nein Harrison, Lachesis, Season 1. Cindy Piper, Clotho, Season 1.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-올해 카의에 냥이 역대급으로 많은 이유
-https://orbi.kr/00080898321/%EC%98%AC%ED%95%B4-%EC%B9%B4%EC%9D%98%EC%97%90-%EB%83%A5%EC%9D%B4-%EC%97%AD%EB%8C%80%EA%B8%89%EC%9C%BC%EB%A1%9C-%EB%A7%8E%EC%9D%80-%EC%9D%B4%EC%9C%A0
-올해 카의에 냥이 역대급으로 많은 이유. pythia [1491159] 쪽지. 2분 전 | 조회 54. Cat holic 대학교라서 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ. 감사합니다.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Khymaera Emberfrost Shard Speculation : r/Warmachine
-https://www.reddit.com/r/Warmachine/comments/1yikmla/khymaera_emberfrost_shard_speculation/
-Oversaw creation of Pythia for support of past and potential futures, but without her own arcane power. First instance of Khymaera having Saeryn's mark.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Austin Peay 76-68 Air Force: Result, Stats and Pythia Review
-https://pythiabasketball.com/austin-peay-vs-air-force-prediction-and-stats/?d=2026-12-10
-Austin Peay 76-68 Air Force (NCAA Men's Basketball), 10 Dec: final score, quarter by quarter, and how Pythia's pre-game forecast graded.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-CoreWeave Aktie: Anleihen unter Druck
-https://www.boerse-express.com/news/articles/coreweave-aktie-anleihen-unter-druck-971074
-CoreWeave Aktie: Pythia Research dreht von Verkaufen auf Kaufen. Felix Baarz Vor 5 Tagen · CoreWeave Aktie: Meta-Deal senkt Zinslast. Felix Baarz 03. Dez ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-4.976.268.210.000] Shady [BAMBOO] & Freedom [PiM] & ...
-https://board.en.ogame.gameforge.com/index.php?postID=7283093&thread%2F859464-tot-4-976-268-210-000-shady-bamboo-freedom-pim-the-butcher-bamboo-sage-pim-the-m%2F=
-the script of Pythia encoded in the battle reports, encrypted within destruction. prophecy hides in the binary: “01100110—rebirth—01101100—fire.” the hybrid ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Doncaster, Cheltenham & Newcastle Predictions
-https://www.youtube.com/shorts/yi81jRhCHJs
-Horse Racing Tomorrow, Saturday 12 December 2026: the Pythia model's predictions for Handicap Chase (3m) & Triumph Hurdle and the best of Doncaster, ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Yule sale 100ss 160 hhr 250 hr text me now
-https://skipthegames.com/posts/eastlansing-mi/ts-escorts/yule-sale-100ss-160-hhr-250-hr/427363950161
-Books: find me as Danielle Pythia on Amazon. NEW *** Poe so Grimm out now. {AMAZON_AUTHOR_PAGE_DANIELLE_PYTHIA} · {DUCHESS_OF_THE_CATACOMBS_LINK}. • The ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Pyrrha: Sustainable Jewelry With Meaning
-https://pyrrha.com/?srsltid=AY6E96084HEVyA1Q0sIXXweF-Ls5UuIh1UcQFYGsXaATIFxFeqjT8oWl
-Meaningful jewelry designed to empower, motivate, and connect you to what matters most. Each talisman is sustainably handcrafted and cast in 100% recycled ...
+DisclaimerCoin Price (DONT)
+https://www.coinbase.com/price/disclaimercoin-solana-0388f233
+DisclaimerCoin (DONT) Price USD Today is $0.0000006731. News, predictions, charts, market cap, buy, sell, convert, and invest on the most trusted platform ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-Cam Honcho's B-day Tribute to Techno Entrades - DICE
-https://dice.fm/event/dlkvlq-cam-honchos-b-day-tribute-to-techno-11th-dec-saturn-bar-new-orleans-tickets?lng=ca
-Farem que surtis més. Portem els millors esdeveniments en directe a persones d'arreu del món. Descobreix concerts, gires i festivals a la teva zona.
+Housekeeper (Part Time) at Healthcare Services Group
+https://hiringcafe.com/job/housekeeper-part-time-healthcare-services-group-los-angeles-california-qay4v6r9kv5814yp
+... , LLCPythia Training. Headquarters. US. Similar jobs. Housekeeper roles near Los Angeles, California. 48m. Apply. Save. Mark Applied. Hide. 48m. Housekeeper.
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-Cerebras: Why Nvidia Changes Everything
-https://seekingalpha.com/article/4976957-cerebras-why-nvidia-changes-everything
-Pythia Research. Nvidia: The Dark Days Are Over (Rating Upgrade). James Foord. Datadog: A Great Time To Buy As Its Premium Crumbles. Gary Alexander. Comments.
+hard to exactly fear this let alone really truly marvel at it. ...
+https://x.com/PartyPrat/status/2131528457922506896
+☄️ Pythia ᴿᴬᴳᴱᑫDᵢ̄ᵥ Shimtered✈️ · @PartyPrat · 1h. What's moderately interesting to me is that these guys will prompt "make this in ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Pyrrha: Sustainable Jewelry With Meaning
-https://pyrrha.com/?srsltid=AY6E961a2t6upZ0WGUj6FEvvVLC-5THsdf3gih8P1PcgEU6MmcWu7yC7
-Meaningful jewelry designed to empower, motivate, and connect you to what matters most. Each talisman is sustainably handcrafted and cast in 100% recycled ...
+Interest rates: - Mama is home
+https://www.facebook.com/BlueFlameAura/posts/interest-rates/1732067072115236/
+In this video, Pythia shares guidance on love, health, career, and the future. ... Ask Pythia — your personal AI oracle. Link in bio. #mirror date ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+From Automated Discovery to Recursive Self-Improvement
+https://www.conglu.co.uk/talks/imperial-icarl-2026.pdf
+“My bar for AGI is still an AI winning a Nobel. But an AI researcher looking at the lm_head (that. *everyone* tells you to keep in high precision).
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-Racecards 11 Dec 2026 - PythiaHorseRacing
-https://pythiahorseracing.com/racecards/
-Earlier days: the races Pythia never saw while learning (from 15 Aug 2026), so every forecast there is out of sample too. Results only rows: settled races ...
+One Million Potatoes?? I Don't Even Have Hands!
+https://www.youtube.com/shorts/GPAXke_pHnI
+Anzeige / Werbung – paid partnership with Fighting Dreamers & Pythia Games #ad In this game you peel one million potatoes with your hands!
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Mayos de Navojoa vs Yaquis de Obregon Prediction & Odds
-https://pythiabaseball.com/mayos-de-navojoa-vs-yaquis-de-obregon-prediction-and-stats/
-Written by Pythia from this game's frozen forecast, the main lines and both teams' results. 1. Model Analysis. Moneyline · extra innings included. Mayos de ...
+Erasmus – Praise of Folly
+https://saemiller.com/2026/12/12/erasmus-praise-of-folly/
+Oracle / Pythia · Xuesen / Tsien / (钱学森) · Publications. Publications; Publications · Journal Publications · NASA Publications · Conference Papers with ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Συνέντευξη Τύπου σχετικά με την κυβερνοεπίθεση που ...
-https://www.gsis.gr/synenteyxi-typoy-shetika-me-tin-kybernoepithesi-poy-dehtikan-prosfata-oi-psifiakes-ypodomes-toy
-Pythia: Ερευνητικό έργο για την ανάπτυξη της τεχνολογίας των chatbots · Εθνικές Βουλευτικές και Αυτοδιοικητικές Εκλογές 2023 · Εθνικό Μητρώο Ζώων Συντροφιάς (Ε ...
+/vg/ - /vrg/ - Virtual Reality General #2008 - Video Game ...
+https://boards.4chan.org/vg/thread/590838507/vrg-virtual-reality-general-2008
+Please join on fanisk as SEA host later! EU host is Phossu much later. NA host is Pythia much much later :: /vrg/ Christmas Party 2026 - Dinner Edition ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Leroy Reddic: can you tell whos idea this was 🫢
-https://www.facebook.com/leroyreddic231/posts/1156615313630988/
-Pythia - “Blow Me Away” Shoot - (5 pts) ♥️ Toot - (4 pts) Soft Toot - (3 pts) Boot - (2 pts) Hard Boot - (1 pt) · No photo description available ...
+나도 이대 쓰고싶다
+https://orbi.kr/00080950551/%EB%82%98%EB%8F%84-%EC%9D%B4%EB%8C%80-%EC%93%B0%EA%B3%A0%EC%8B%B6%EB%8B%A4
+유익한 글을 읽었다면 작성자에게 XDK를 선물하세요. 팔로우 2 pythia ... pythia [1491159]. 사탐 메디컬의 희망(남자 지원 불가). 좋아요 0 답글 달기 신고.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-LMP Standings, Stats & Predictions 2026 - PythiaBaseball
-https://pythiabaseball.com/lmp/
-LMP 2026: standings, Pythia's game predictions and the betting stats by team and inning across 10 teams. Leader: Aguilas de Mexicali.
+Part 21 | Bosco Hoover
+https://www.facebook.com/boshoov/videos/part-21/1499875788935973/
+Lady Pythia accuses another woman, Irene, of stealing the King of Gods' sacred treasure. Irene tearfully insists the ornate gold necklace with a sword and ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-AI雲端熱錢急凍？CoreWeave暴跌、Fed再擴表高槓桿資料 ...
-https://cmnews.com.tw/article/cmoneyairesearcher-46e8d8dd-f5ae-11f1-9338-a47f6a5c8cef
-看多者如Canaccord Genuity給予「買進」評等、目標價80美元，認為AI基礎設施需求仍強，只要公司按計畫交付合約容量，現價具高回報潛力；Quantryon Capital與Pythia ...
+The devil only controls you if you let it
+https://www.youtube.com/shorts/8BXmb67P4NM
+... PYTHIA TAROT - https://amzn.to/3TO54u2 LUCKY JOURNEY TAROT - https://amzn.to/48C7MXA FANTOME TAROT DECK - https://amzn.to/3NOBFft THE CUTE GHOST TAROT ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Saikat Bhattacharjee - Saha Institute of Nuclear Physics
-https://in.linkedin.com/in/saikat-bhattacharjee-0a88b122a
-Student at Saha Institute of Nuclear Physics · Education: Saha Institute of Nuclear Physics · Location: 700047. View Saikat Bhattacharjee's profile on ...
+Day 11: A Very Maya Bookmas - Part 1 of my 2026 Book ...
+https://www.tiktok.com/@mayargatewood/video/7718205053898657038
+In Pythia, Technomancy (also called technomagic) is the intersection of magic and technology. It describes a concept where digital systems, machinery, or ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Making Mistakes is Better Than Faking Perfections
+https://medium.com/@joshuadventures/making-mistakes-is-better-than-faking-perfections-a92caf2d336f
+The crown that is your mind. Ancient travelers climbed Mount Parnassus to ask the Pythia for guidance; we type our biggest life, health, and business questions ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Vélo enfant - Vélos
+https://www.leboncoin.fr/ad/velos/3328149040
+... Pythia, idéal pour les premières aventures à deux roues. - Type de vélo : VTC - Univers : Enfant - Marque : B'Twin - Modèle : Pythia - Taille du cadre : S ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Wer streamt Angel? Serie online schauen
+https://www.werstreamt.es/serie/details/232155/angel/
+2 Die Achse der Pythia 43 Min. | Deutsch, Englisch (OV), Französisch, Italienisch, Portugiesisch, Spanisch, Ungarisch FSK 12 UT. Flatrate. Leihen - - -. Kaufen
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Neiry implants electrodes in living rats and pigeons so AI or ...
+https://www.reddit.com/r/ObscurePatentDangers/comments/1yj8xc3/neiry_implants_electrodes_in_living_rats_and/
+Pythia has answered hundreds of questions covering history, physics, and coding. The company then moved to pigeons, inserting electrodes through their ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+#pythia #езотерика #astrology #астрологія
+https://www.youtube.com/shorts/VM54lOWYu-U
+Tap to unmute. Your browser can't play this video. Learn more · @pythia.website. Subscribe. #pythia #езотерика #astrology #астрологія. Like.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Website Crawler and SEO Pixel | Chronos
+https://zeuseo.com/product/chronos-website-crawler
+PythiaAEO & AI visibility agent TheiaAEO Page Fixes — readiness per page HephaestusAEO Bulk Fixes — one issue, all pages PhemeAI Engine Optimization · View ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-Greek fire (hygron pyr) was an incendiary weapon system ...
-https://www.instagram.com/p/Dgy8pJ2pmI2/
-Seated upon the sacred tripod, enveloped in vapors from burning substances—possibly laurel oil—into which she dipped her fingertips, the Pythia entered a trance ...
+Termal'de bir tepe, bugün bile üç kız kardeşin adıyla anılıyor
+https://www.instagram.com/reel/Dg2r_PJoyOr/
+Bizanslılar Termal'in sıcak sularına Pythia diyor. Menodora, Metrodora ve Nymphodora, Bitinya'da doğmuş üç kız kardeş. Hristiyanlığı kabul edip sıcak ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Rocket Lab: Why I Believe The Biggest Upside Remains
-https://seekingalpha.com/article/4977041-rocket-lab-why-i-believe-the-biggest-upside-remains
-Pythia Research. Rocket Lab: Neutron And Iridium Set Up A 2027 Inflection · Michael Del Monte. Related Stocks. Symbol, Last Price, % Chg. RKLB. RKLB. 56.67, - ...
+She's pregnant and in charge! @Veta
+https://www.tiktok.com/@themarioadrion/video/7718186947578973454
+... only virtual. 14h ago Reply. 8 .Pythia. Yeah you liked the Good Boy comment. 15h ago Reply. 34. Sylvia H.. 11h ago Reply. 0. Luzma the Goat.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Xsensio joins MIT-led PYTHIA project for next-generation ...
-https://bioalps.org/xsensio-joins-mit-led-pythia-project-for-next-generation-cardiovascular-wearables/
-The project aims to develop a new generation of clinical-grade wearable devices able to continuously monitor biomarkers of cardiovascular health and heart ...
+Credo: I Thought It Was Overvalued Until I Did The Math ...
+https://seekingalpha.com/article/4977293-credo-i-thought-it-was-overvalued-until-i-did-the-math-again
+Pythia Research. Credo: Time To Buy The Fear In The AI Crash · Julian Lin · Credo: Not The AI Value Opportunity It May Seem · Data Maverick. Related Stocks ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+European Hockey Predictions | 12 Dec | KooKoo v Ilves
+https://www.youtube.com/shorts/QCay6NbOlWM
+... Pythia, a statistical model, published before the start. Times are CET. Full model breakdown for every game, free: https://pythiahockey.net Statistical ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Sp5der OG V2 Zip Hoodie Heather Grey
+https://hypeclinic.com/products/sp5der-og-v2-zip-hoodie-heather-grey?srsltid=AY6E960huhnmXuebjQt4tFzxXYfA3m8WvSiPzWzWJcLWoLOM4OTyzwDq
+Pythia · Skims · Sp5der · Stone Island · Stussy · Supreme · Undeveloped · Vale Forever · Works Of Madness. ACCESSORIES. ACCESSORIES. Shop All Accessories · Hats ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+It's so sad, please try to educate yourself about Australian ...
+https://www.tiktok.com/@itskatematee/video/7718280688893562120
+.Pythia. Do your flags signify current strength or boundaries? In the states it indicates if the waters are safe to get in. 1h agoReply. 1. Kimmi. Boundaries of ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+#kesfet #burçlar #aşk #reiki #spirituality
+https://www.instagram.com/reel/Dg2oSRqJzf2/
+Video by Pythia on December 04, 2026. May be an illustration of sheep and. Bir KOÇ sana aşık olduğunda ne yapar? Hafta sonuna girerken 1️⃣ Dünyayı ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+All – Page 4
+https://www.diabolikill.com/collections/all-1?page=4
+Pythia Ancient Serpent Symbolism · Amanti Inspired By Islamic Architecture · Damian Horn Talisman Collection · Dorian Floating Gemstones · Invidia Architectural ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+[SURVEY] Canada's Drag Race Season 7 Ep 4! ...
+https://www.reddit.com/r/CanadasDragRace/comments/1yj3yjj/survey_canadas_drag_race_season_7_ep_4/
+Pythia On 'S***ty' Feeling Of First 'Canada's Drag Race: All Stars' Win Not Mattering And 'Global All Stars' Needing An Exorcism · r/CanadasDragRace - Pythia ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Texas History !
+https://www.facebook.com/groups/642388255479854/posts/1100174379701237/
+active the Pythia . The Cotten Family . HuntingTexasHist Hunting Texas Hist . . Other posts. Related groups. Historic Texas. 11K members • 10+ posts a day.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Oracle Reading — Divination Practice | World Occult Directory
+https://worldoccultdirectory.com/opa/oracle-reading
+Pythia and Entheogens. Modern geological research has proposed that hydrocarbon gases, possibly ethylene, rising through fault lines beneath the Temple ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Anzeige / Werbung - Instagram
+https://www.instagram.com/reel/Dg0pVjGI-gT/
+Anzeige / Werbung – paid partnership with Fighting Dreamers & Pythia Games #ad One million potatoes?? I don't even have hands!! Some of them stare.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+✨✨✨ - YouTube
+https://www.youtube.com/playlist?list=PL0_GCzZ1Eujh3RdjVv-JQnjb0KacIqG8s
+Manifested Dreams. 2.1K views • 1 year ago. 2:46 · Amanati - Bondaze - Official Audio. Amanati. 504K views • 3 years ago. 3:59. Pythia. Amanati. 637K views • 4 ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+pytia - pisownia | Wielki słownik ortograficzny PWN
+https://sjp.pwn.pl/so/pytia.html
+Pytia - etymologia. pytia. ‹gr. Pythía›. Więcej o pochodzeniu słowa „Pytia”. Księgarnia PWN. Riley BlackKrótka historia dinozaurów. 47.34 zł. Doyle James ...
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
+OMEGA Bastion S2 — Growth Office
+https://www.omegawireless.xyz/products/bastion-s2
+Sovereign OS + Pythia runtime installed. About This Product. The Bastion S2 is a full server at a size and price a growing business can accept. It uses the ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+вот с ним @✃ ✃ ✃𓄧 𓄧 с мои другам #collage #виннипух ...
+https://www.tiktok.com/@marazm2007/photo/7718422254513556767
+... (Pythia) из ТВ-мира . EP2 «Requiem Aeternam Deo» (2016) углубляется в психологическое состояние героини, вводит школьную антиутопию и механику «социального ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Horse Racing Tomorrow: Carlisle, Southwell & Wincanton ...
+https://www.youtube.com/shorts/i438INcbn0A
+Horse Racing Tomorrow, Sunday 13 December 2026: the Pythia model's predictions for Handicap Chase (2m 5f) & Maiden Hurdle (2m) and the best of Carlisle, ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 Pythia
@@ -525,64 +415,9 @@ http://pythiacrafting.com/
 Für diese Seite sind keine Informationen verfügbar.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-"Pythia" Unused Star Logo for Pythia (@pythia
-https://www.instagram.com/p/DgsMRgijn1-/
-"Pythia" Wordmark for Pythia (@pythia) that didn't make the cut. Art and creative direction by @precisiondesigngroup. precisiondesigngroup.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Was the Pythia Bought? | Ancient Worlds at Their Peak
-https://www.youtube.com/watch?v=ZWWmG8eAUXc
-... Pythia, where geologists later found fault lines and traces of gas under the temple floor. A priest pays the oracle. A goat decides the prophecy. And ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Material Scientist at Pythia Labs — California, United States
-https://www.linkedin.com/jobs/view/material-scientist-at-pythia-labs-4500401478
-Company Description Pythia Labs is focused on helping manufacturers make their machines intelligent, enabling the transition to smarter, data-driven factories.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-MARAN PYTHIA (IMO 9402902), Crude Oil Tanker
-https://www.marinetraffic.com/he/ais/details/ships/shipid:213980
-MARAN PYTHIA (IMO: 9402902) is a Crude Oil Tanker and is sailing under the flag of Greece. Her length overall (LOA) is 274 meters and her width is 48.04 meters.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
 Pythia
 https://www.youtube.com/watch?v=lzZIgNN19y4
 Provided to YouTube by DistroKid Pythia · Rachel is Kozi Lifelines ℗ Kozi Records Released on: 2026-12-11 Guitar ( Electric): Rachel Kozinski Vocal: Rachel ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Danielle Pythia: books, biography, latest update
-https://www.amazon.in/stores/author/B0GCZM3WDM/about?_encoding=UTF8&content-id=amzn1.sym.c65444ee-5bc0-4bf8-b104-27e87a99686b&pd_rd_r=a5daa076-f620-452e-8b88-8910f8ab7846&pd_rd_w=SijYl&pd_rd_wg=FDYxh&pf_rd_p=c65444ee-5bc0-4bf8-b104-27e87a99686b&pf_rd_r=000-0000000-0000000&ref_=aufs_ap_ahdr_dsk_aa
-Danielle Pythia, also known as Demon Danni, is a Michigan author who writes where gothic darkness meets modern life. Her series Poe So Grimm: And the ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Pythia Cap: Partially Conductive on X
-https://x.com/PythiaR/status/2130316092379910295
-Pythia Cap: Partially Conductive · @PythiaR · $META making it's first higher low on that recent dip, & old channel broken. Not a bad technical setup. 2:58 PM ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Ask Pythia - Topic
-https://www.youtube.com/channel/UCmDOVNkv3Oz7FfbI0HoqaMA/about
-Ask Pythia is a magical 1990s desktop simulator set amongst the buzz of tech optimism and cool witchcraft. Answer emails with the correct advice, ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Paid partnership with Pythia Games: Imagine your only job is ...
-https://www.tiktok.com/@dimebythesword/video/7717155955305188622
-TikTok video from dimebythesword (@dimebythesword): “Paid partnership with Pythia Games: Imagine your only job is peeling potatoes, and the quota says one ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Pythia GEO AI Ready – Can ChatGPT read your PrestaShop ...
-https://www.youtube.com/watch?v=MLKUaa2EcRM
-Shoppers now ask ChatGPT, Perplexity, Gemini and Copilot what to buy. A shop that AI assistants cannot read is a shop they never mention. Pythia GEO AI ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Pythia - Willis Klein
-https://willis-klein.com/pythia/
-In 2026 Willis Klein and Louis-Philippe Robichaud cofounded Pythia Metrics. A startup dedicated to making cutting edge psychological research more ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-My fav part is the spring where the Pythia anointed each day
-https://www.threads.com/@seekingnumina/post/DgtIE3sHXzz/my-fav-part-is-the-spring-where-the-pythia-anointed-each-day-and-no-one-even/
-My fav part is the spring where the Pythia anointed each day — and NO ONE even knows to stop here on their way in! I love bringing people here on pilgrimage ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 LOOK 28: PYTHIA DRESS - AAH MIDNIGHT CLUB ...
@@ -590,9 +425,49 @@ https://www.instagram.com/p/DgxgBFun9Rt/
 The short dress features a high neckline and wide, flared sleeves with a curved geometric pattern in contrasting shades of light blue, burnt orange, gold, and ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Pythia Games Playtests & Demos on ...
-https://playtester.io/studios/pythia-games
-Welcome, new facility worker. Your task is to peel and process potatoes. Your quota is 1,000,000. Do not ask questions. Efficient workers may add automated ...
+Material Scientist at Pythia Labs — California, United States
+https://www.linkedin.com/jobs/view/material-scientist-at-pythia-labs-4500401478
+Company Description Pythia Labs is focused on helping manufacturers make their machines intelligent, enabling the transition to smarter, data-driven factories.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Xsensio Joins MIT-Led PYTHIA Project on a Wearable Patch
+https://ggba.swiss/en/xsensio-joins-an-mit-led-project-worth-up-to-usd-37-9-million/
+PYTHIA aims to build a noninvasive, chip-based wearable patch that continuously measures heart failure and sepsis biomarkers. The patch is powered by body heat ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Pythia & George Kerasias Belt: St-Isidore - Drag Crave
+https://x.com/Drag_Crave/status/2131492200546496975
+: Pythia & George Kerasias Belt: St-Isidore. 8:51 PM · Dec 11, 2026·. 150. Views. Log in or sign up for X. See what's happening and join the conversation.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Haven't registered for Pythia: The Emergency Radiology ...
+https://www.instagram.com/reel/DgusC_1OBHZ/
+Haven't registered for Pythia: The Emergency Radiology Workshop yet? What are you waiting for? Register now! Refer to the linktree available in our ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Pythia GEO AI Ready – Can ChatGPT read your PrestaShop ...
+https://www.youtube.com/watch?v=MLKUaa2EcRM
+Shoppers now ask ChatGPT, Perplexity, Gemini and Copilot what to buy. A shop that AI assistants cannot read is a shop they never mention. Pythia GEO AI ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Ask Pythia - Topic
+https://www.youtube.com/channel/UCmDOVNkv3Oz7FfbI0HoqaMA/about
+Ask Pythia is a magical 1990s desktop simulator set amongst the buzz of tech optimism and cool witchcraft. Answer emails with the correct advice, ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+FAO Areas Species - Pythia scarabaeus
+https://sealifebase.ca/Country/FaoAreaList.php?fc=2146&genusname=Pythia&id=1203&lang=laos&scientific=Pythia+scarabaeus&speciesname=scarabaeus&stockcode=4602
+Indian Ocean, Eastern, native, 77°E - 150°E; 55°S - 24°N ; Pacific, Northwest, native ; Pacific, Western Central, native ; Pacific, Eastern Central, native ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Paid partnership with Pythia Games: Imagine your only job is ...
+https://www.tiktok.com/@dimebythesword/video/7717155955305188622
+TikTok video from dimebythesword (@dimebythesword): “Paid partnership with Pythia Games: Imagine your only job is peeling potatoes, and the quota says one ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+My fav part is the spring where the Pythia anointed each day
+https://www.threads.com/@seekingnumina/post/DgtIE3sHXzz/my-fav-part-is-the-spring-where-the-pythia-anointed-each-day-and-no-one-even/
+My fav part is the spring where the Pythia anointed each day — and NO ONE even knows to stop here on their way in! I love bringing people here on pilgrimage ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 Pythia Astrology: new "Meet People" feature & compatibility ...
@@ -600,19 +475,24 @@ https://www.youtube.com/watch?v=t7aL-WN3jyA
 ... Pythia. It's free to use. I added some new features yesterday which allow you to do chart comparisons against saved charts & comparisons with other users ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Steam 创作者：Pythia Games
-https://store.steampowered.com/curator/46590211-Pythia-Games/lists/?l=schinese
-Valve Corporation。保留所有权利。所有商标均为其在美国及其它国家/地区的各自持有者所有。 隐私政策 | 法律信息 | 无障碍 | Steam 订户协议 | 退款 | Cookie.
+You: I second-guess every read. Pythia
+https://www.instagram.com/p/Dg0m_6Njj7Y/
+Talk it through with Pythia, the guide inside the app. Five conversations a day are free. Download Pythia: https://apps.apple.com/us/app/pythia-practical- ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-ລາຍຊື່ຂອງລັກສະນະສະເພາະຂອ...
-https://sealifebase.ca/PopDyn/PopCharList.php?fc=2146&genusname=Pythia&id=1203&lang=laos&speciesname=scarabaeus
-unsexed, 5 ...
+Game Development Portfolio
+https://www.legalpythia.com/portfolio/game-development
+Back to AI and SaaS services. Creative software portfolio. Game development. Alongside our business software and AI work, we have developed a video game.
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
+Amanati - Pythia / Inyoung Choreography
+https://www.youtube.com/watch?v=EkciTgHvaRw
+Class Level : Learner Choreographer / Inyoung Song / Amanati - Pythia Reserve a 1MILLION Class ▷ https://www.1milliondance.com/schedule/week 🛍️1M Store ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-datacenter #criticalfacilities #facilitymanagement #ai #bms
-https://www.linkedin.com/posts/pythia-technologies-inc-_datacenter-criticalfacilities-facilitymanagement-activity-7536082366168014849-GqVp
-... Pythia DM became one live console for every piece of critical equipment ... Pythia Technologies Inc. 24 followers. 3d. Report this post; Close menu. Coming ...
+Greek Goddess Roast on Canada's Drag Race
+https://www.facebook.com/CanadasDragRace/videos/come-on-greek-mythology-canadasdragrace-where-to-watch-crave-wow-presents-plus/1150478551236775/
+The caption promotes the show streaming July 9th on Crave Canada and WOW Presents Plus worldwide. Supplied comments show fan excitement about Pythia's return, ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 How Real-Time Feedback Gives Employees a Way to ...
@@ -620,9 +500,9 @@ https://www.convenience.org/stay-current/news/2026/december/10/how-real-time-fee
 This is one of the main reasons I created Pythia Scorecard. The checkout device hardware and AI conversation analysis gives retailers insight into interactions ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-'Only the Beginning,' Says Top Investor About Rocket Lab ...
-https://www.tipranks.com/news/article/only-the-beginning-says-top-investor-about-rocket-lab-stock
-Pythia sees government buyers wanting one supplier to build, equip and launch their satellites, and believes the hurdles of qualifying for national security ...
+Art Pythia Boutique, Δελφοί (ενημερωμένες τιμές για το 2027)
+https://www.booking.com/hotel/gr/art-pythia-boutique.el.html
+Το Art Pythia Boutique απέχει 1 χλμ από το σημείο ενδιαφέροντος Αρχαιολογικό Μουσείο Δελφών στους Δελφούς. Προσφέρει καταλύματα 3 αστέρων και έχει κοινόχρηστο ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 Find the Right AI Tool for You
@@ -630,14 +510,9 @@ https://www.nyu.edu/life/information-technology/artificial-intelligence-at-nyu/g
 Using AI for research? Explore the AI Research Gateway (Pythia). For more detailed information about available tools, visit our AI Tools, Services, & Practices ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Let Me Tell You Why Love Is the Closest Thing to Madness
-https://theebookclubx.substack.com/p/let-me-tell-you-why-love-is-the-closest/comments
-Love is not madness; fear is. When you pull out a camera to capture the moment, you miss the real person standing right in front of you.
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
-Pythia Stephenie - VHEI - Valletta Higher Education Institute
-https://vhei.eu/members/stepheniepythiav/
-Profile picture of Pythia Stephenie. Pythia Stephenie. Active 1 year ago. Activity · Profile · Gallery · Personal · Mentions · Favorites. Member Activities.
+"Wait price elasticity isn't constant over an entire demand ...
+https://x.com/PythiaR/status/2130820138828276192
+Pythia Cap: Partially Conductive · @PythiaR. Wait price elasticity isn't constant over an entire demand curve? @wallstengine · Wall St Engine · Liquid.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 Pythia Astrology released to the App Store
@@ -645,34 +520,64 @@ https://www.youtube.com/shorts/IBY7umncglc
 My app Pythia Astrology got approved for the App Store! This will by 2nd app I worked on solo to be released. Hoping to bump that up to 3 by next week!
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Novatrend TEPPICH modern für Wohn- und Schlafzimmer ...
-https://www.xxxlutz.de/p/teppich-modern-fuer-wohn-und-schlafzimmer-pythia-800002261317?srsltid=AY6E961vwO2O6fq4InOUc-TpFHR8GvfeHiRN9yrgLwbm9NhvrvbdvYeG
-Beschreibung › Der Teppich PYTHIA verbindet zeitgenössisches Können mit einem zeitlosen Karomuster in natürlichen Farbtönen, die sich leicht integrieren ...
+Investigating jet superstructure in Higgs and vector boson ...
+https://facultyweb.kennesaw.edu/apapaefs/SESAPS_Presentation_KAI_2026.pdf
+Herwig and Pythia Monte Carlos for Higgs, Z, and W boson production. • FastJet framework for jets, R=0.4, anti-kT algorithm, E-Scheme recombination.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Panel Series
-https://www.youtube.com/playlist?list=PLMzCR9ZJqMFQ
-Pythia Smart Panels and Remote Status Panels at work, each followed by its installation training for contractors and installers.
+Commercial EPC & MEES Services | Pythia Energy
+https://pythiaenergy.co.uk/services/
+Commercial EPC assessments in the North West, UK-wide Level 5 DSM and practical Commercial MEES consultancy.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Contact - Pythia Health
-https://pythiahealth.com/contact/
-Contact Us We're Ready, Let's Talk. Contact Info Address​ 202 industrial Blvd, Sugar Land, TX 77478 Email Us info@pythiahealth.com Call Us Follow Us ...
+Danielle Pythia: books, biography, latest update
+https://www.amazon.in/Danielle-Pythia/e/B0GCZM3WDM/?_encoding=UTF8&content-id=amzn1.sym.c65444ee-5bc0-4bf8-b104-27e87a99686b&pd_rd_r=1f6bbb9d-469b-4b63-aaee-55950cfe4d17&pd_rd_w=miGqv&pd_rd_wg=XAHai&pf_rd_p=c65444ee-5bc0-4bf8-b104-27e87a99686b&pf_rd_r=000-0000000-0000000
+Danielle Pythia, also known as Demon Danni, is a Michigan author who writes where gothic darkness meets modern life. Her series Poe So Grimm: And the ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Blind Gods
-https://bats.co.nz/whats-on/blind-gods/
-Based on Friedrich Dürrenmatt's short story "The dying of the Pythia". Stage rights by Diogenes Verlag AG Zürich. Adapted and directed by Loretta Diana. With ...
+Pythia Stephenie - VHEI - Valletta Higher Education Institute
+https://vhei.eu/members/stepheniepythiav/
+Profile picture of Pythia Stephenie. Pythia Stephenie. Active 1 year ago. Activity · Profile · Gallery · Personal · Mentions · Favorites. Member Activities.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-LOOK 2 - VEGA JACKET - PYTHIA SKIRT
-https://www.instagram.com/p/DgxV2cyn_Y1/
-LOOK 2 - VEGA JACKET - PYTHIA SKIRT - @aahmidnightclub on December 10, 2026.
+Pythia Equus
+https://www.youtube.com/@pythiaequus
+Playlists · Sphere · Combat · Migration studies.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Bro Was Waiting For A Monster #1000000potatoes #gaming ...
-https://www.tiktok.com/@moregalixcey/video/7717439747785805078
-... Pythia Games”. Bro Was Waiting For A Monster Bro Was Waiting For A Monster Son - KCK Mixes.
+Coherent: Why I'm More Bullish Than Ever Entering 2027
+https://seekingalpha.com/article/4977217-coherent-why-im-more-bullish-than-ever-entering-2027
+Pythia Research focuses on multi-bagger stocks, primarily in the technology sector. Our approach combines financial analysis, behavioral finance, psychology, ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Appetizers of Aegean Islands: Best Recipes & Restaurants
+https://www.tasteatlas.com/aegean-islands/appetizers
+Pythia · Appetizer · Pythia · Nisyros, Greece Nisyros, Greece. n/a ·. Rate It. View more. Best Appetizer Restaurants in Aegean Islands. All 9. Taverna 3.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Any Six Alarms, One Panel People Can See | Pythia CS0-RSP-06
+https://www.youtube.com/watch?v=etFrCI4gEoc
+The Pythia Remote Status Panel brings up to six dry-contact signals from any equipment onto one wall-mounted panel. Each input has its own LED and label, ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+What queens would you consider the most hottest out of ...
+https://www.reddit.com/r/dragrace/comments/1ygjkqo/what_queens_would_you_consider_the_most_hottest/
+My pick: Sum Ting Wong Oh my god. Seeing those arms and pecs.. you don’t know how much I love him and her in drag or out of drag. I’m in heat. Genuinely.
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
+Replacement for my previous Olicial Numbers. Meet the ...
+https://www.reddit.com/r/neography/comments/1ygf8j4/replacement_for_my_previous_olicial_numbers_meet/
+Paper: even when the updated value is in context, models sometimes answer with the old one. Component tests on Qwen and Pythia point to attention drift. Anyone ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Pythia Clothing Promo Code December 2026 - 20% OFF
+https://www.hotdeals.com/coupons/pythia-clothing-promo-codes
+Pythia Clothing's newest Promo Code is SHRAY, giving shoppers 10% OFF when they make purchases on pythiaclothing.com. Do Pythia Clothing Promo Codes have ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Pythia BioSciences' Post
+https://www.linkedin.com/posts/pythia-bio_validate-upregulated-genes-in-psoriasis-activity-7536340531698745344-r9pv
+Pythia BioSciences' Post ... Validate upregulated genes in psoriasis Psoriasis is a chronic skin disorder driven by hyperproliferative keratinocytes and immune ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 Assassin's Creed Odyssey – Alexios Confronts Pythia
@@ -680,84 +585,39 @@ https://www.youtube.com/watch?v=VfWCsVlAQ_Q
 ... Pythia. Elpenor delivers a serious warning to Alexios, saying that killing him is a mistake. Alexios then confronts Pythia, who calls for the guards. Watch ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-For managers, salespeople, negotiators, teachers, and ...
-https://www.instagram.com/p/DgxXEg8DsAq/
-Pythia: Practical Intuition. Free to start on the App Store. Download Pythia: https://apps.apple.com/us/app/pythia-practical-intuition/id6807536558 ...
+ລາຍຊື່ຂອງລັກສະນະສະເພາະຂອ...
+https://sealifebase.ca/PopDyn/PopCharList.php?fc=2146&genusname=Pythia&id=1203&lang=laos&speciesname=scarabaeus
+ລາຍຊື່ຂອງລັກສະນະສະເພາະຂອງປະຊາກອນສຳລັບ Pythia scarabaeus. n = 1. ເພດ, Wmax, Lmax (cm), Length type, Tmax (y) ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Dijet invariant mass of charged-particle jets in pp and p–Pb ...
-https://link.springer.com/article/10.1140/epjc/s10052-026-16419-z
-In this simulation, the PYTHIA shower model is retuned to be compatible with NLO cross sections [54]. PYTHIA was run in several bins of the transverse momentum ...
+Radio de Mantra at the Disco | Playlist ...
+https://open.spotify.com/intl-es/playlist/37i9dQZF1E4w133Aci4Ykm
+Aitara · Tāra · Gaiea Sanskrit. Jaya Nasringadev · Mantra at the Disco · Pythia · Marianne Gubri, Thea Crudi · Show Me How Good Life Can Get · Miyuki. Om Namo ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Which god/goddess have you connected with most?
-https://www.reddit.com/r/Hellenism/comments/1yghqr6/which_godgoddess_have_you_connected_with_most/
-I am sorta new to Hellenic polytheism and I’m trying to find what god or goddess I REALLY connect with. I have sort of worked with Loki and I loved ...
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
-Latent Labs launches Latent-X3, a frontier AI model for the ...
-https://finance.yahoo.com/healthcare/articles/latent-labs-launches-latent-x3-140000541.html
-Pythia Labs Launches with AI-Designed Antibodies for Hard-to-Drug Targets. Business ...
+Say Cheese! - The Stranger
+https://www.thestranger.com/touch-the-art/say-cheese/
+For Pythia Embodied (at Gallery 4Culture) that means creating a wearable computer embedded with an AI model that allows the user to interact with artificial ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Pythia I Porn Pics
-https://babesource.com/pornstars/pythia-i-11360/newest/
-Free Picture Galleries of Pornstar Pythia I. Watch Pythia I's Newest XXX Photos and Porn Scenes Here!
+Quark–gluon fraction inference under generator variation
+https://arxiv.org/abs/2612.16797v1
+In an exploratory 13 TeV Pythia-to-Herwig transfer with 64,000 generated events and provisional recoil labels, the MAE at a 50% mixture is 5.51 percentage ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-https://scirate.com/arxiv/2612.15350
-https://scirate.com/arxiv/2612.15350
-Für diese Seite sind keine Informationen verfügbar.
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
-Koala Price, KOALA Price, Live Charts, and Marketcap
-https://www.coinbase.com/price/koala-solana-33f4c4b8
-Taiko · TerraClassicUSD · Mind Network · Vow · Monero · SHPING · Pythia · Storj. Discover more assets. Pearl · BitTube · Catecoin (cate.meme) · ether.fi ...
+Material Scientist at Crosslinked - Jobs
+https://www.linkedin.com/jobs/view/material-scientist-at-crosslinked-4499656890
+Pythia Labs is focused on helping manufacturers make their machines intelligent, enabling the transition to smarter, data-driven factories. By integrating ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-KRÆ | Syndicate of Creatures
-https://syndicateofcreatures.org/workshops/samtomj1/soc4
-voices of pythia · Degrowth Festival · regenerative communities / performance and food · RAD Archive · Pythias Journals · workshops · Degrowth Festival 4 ...
+You: I can't read my teenager at all. Pythia
+https://www.instagram.com/p/DgvdZqyDMWC/
+Pythia: A feeling is a summary, not evidence. What did you actually see, in order? Talk it through with Pythia, the guide inside the app. Five conversations a ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Rocket Lab: The Market Hasn't Seen Anything Yet (Rating ...
-https://seekingalpha.com/article/4975801-rocket-lab-the-market-hasnt-seen-anything-yet-rating-upgrade
-Pythia Research focuses on multi-bagger stocks, primarily in the technology sector. Our approach combines financial analysis, behavioral finance, psychology, ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-AGDAM (IMO 9297826), Ro-Ro Cargo | Position & specs
-https://www.marinetraffic.com/de/ais/details/ships/shipid:659262/mmsi:423358100/imo:9297826/vessel:AGDAM
-What kind of ship is this? AGDAM (IMO: 9297826) is a Ro-Ro Cargo and is sailing under the flag of Azerbaijan. Her length overall (LOA) is 154.5 meters and ...
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
-Python: Greek Serpent
-https://www.draconika.com/dragons/python
-The Pythian Games, held there every four years, were said to celebrate it, and the priestess who spoke for Apollo was called the Pythia. Plutarch describes ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Pythia | Trade on Robinhood Chain
-https://www.pythiatrade.fun/portfolio
-Trade Robinhood Chain tokens with market news pinned to the candles it moved. Non-custodial, swaps signed in your wallet.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-7-8% Yields: 2 Near-Perfect Passive Income Machines For ...
-https://seekingalpha.com/article/4975750-7-8-percent-yields-2-near-perfect-passive-income-machines-for-retirement
-Pythia Research. Small-Cap Identity Play: Uncovering A Hidden Tech Stock With 85% Gross Margins · Seeking Alpha Videos · SkyWest: Fleet Shift Could Unlock ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Aristeas | Greek Mythology & Ancient History Database
-https://www.mythopouch.com/mythology/greek/aristeas
-The Pythia told them to obey the apparition, promising that doing so would be better for them. According to Herodotus, a statue bearing Aristeas's name ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Meeting My Two-Million-Year-Old Self Through the ...
-https://braidedway.org/meeting-my-two-million-year-old-self-through-the-language-of-names/
-Svenja Telle writes Pythia's Thread, a newsletter about the modern feminine quest. She works on climate solutions, is seven years into studying Jungian ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-تطبيق Pythia: Predictions for Kalshi - App Store
-https://apps.apple.com/kw/app/pythia-predictions-for-kalshi/id6776549138?l=ar&platform=vision
-Outplay the market with AI-built edges for Kalshi prediction markets. Pythia adds an advanced AI analysis layer on top of Kalshi. Instead of googling news ...
+Costco heads into Q1 earnings with surging sales and a ...
+https://seekingalpha.com/news/4680820-costco-heads-into-q1-earnings-with-surging-sales-and-a-profit-test?feed_item_type=news
+Pythia Research. Comments. Newest. If you type a company or ETF ticker symbol in capital letters we will automatically link to the symbol page. You can remove ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 We hired an animation studio to make the trailer for our ...
@@ -765,92 +625,152 @@ https://www.reddit.com/r/animation/comments/1yhfzif/we_hired_an_animation_studio
 A stylized animation depicts the Greek god Apollo and his oracle, Pythia, interacting with mortals. Hi!! If you know anything about indie games then you ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-☄️🥂 𝕻𝖞𝖙𝖍𝖎𝖆 ᴿᴬᴳᴱᑫDᵢ̄ᵥ 𝕾𝖍𝖎𝖒𝖙𝖊𝖗𝖊𝖉✈️ on ...
-https://x.com/PartyPrat/status/2131301378194858264
-Your decisions determine your friends and foes in Judas, launching in 2027. View media. Video thumbnail. 00:00. 8:13 AM · Dec 11, 2026·.
+Gravy vs Pheromone Killz Sky High Lip Sync Canada's Drag ...
+https://www.facebook.com/nadiamilan1/videos/gravy-and-pheromone-killz-just-tore-the-main-stage-to-absolute-shreds-lip-syncin/2594537557690393/
+... PYTHIA,' 'JACKIE COX,' and 'TIFFANY AND CO.' The performance is characterized by vigorous, sexualized choreography including twerking, splits, hair flips ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+delphisch – Schreibung, Definition, Bedeutung, Beispiele
+https://www.dwds.de/wb/delphisch
+Dreifuß Gott Heiligtum Hymne Inschrift Jugendspiel Orakel Orakelspruch Priesterschaft Pythia Sibylle Spruch Tempel Wagenlenker. Legende: Substantive ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Puthiya Niyamam
+https://en.wikipedia.org/wiki/Puthiya_Niyamam
+Puthiya Niyamam ( transl. New Law) is a 2016 Indian Malayalam-language action thriller film written and directed by A. K. Sajan. The film stars Mammootty ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-Train Giant Language Models Across Many GPUs (Open Source)
-https://www.youtube.com/shorts/mB3P4EHFtxk
-Training a language model with billions of parameters does not fit on one graphics card. So how do big labs spread the work across many GPUs? gpt-neox in ...
+508 AMERICAN JOURNAL OF PHILOLOGY.
+https://www.jstor.org/stable/292818?seq=1
+But he also contends that the Pythia had the death of. Croesus' son (I, 34-45) in mind when she said (I, 91, 2), in de- fending Apollo, that the god had ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+CPP 0373: treatise/handbook: rhetoric - RELiCTA
+https://relicta.org/cpp/detail.php?CPP=373
+Col. 2: ho Pythios [Apollôn] (?, R); Chamaileôn; Thalês (R); Examuas (?, R); Klearchos; Chilôn; Pythia (?, ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Mike Garton | Illustrator
+https://backstory.london/collections/illustrator-mike-garton?srsltid=AY6E9616yh40Nd9mrZ-IWT95r74cyRXV35tXKPolTs9bjzr9QuliABZS
+Arlo, Miss Pythia and the Forbidden Box. Alice Hemming. Regular price £6.99 · Arlo, Dr Bland and the Spooktacular Fair. Alice Hemming · Spot the Monkey in the ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Western Petroleum Marketers Association | WPMA
+https://www.wpma.com/
+The Western Petroleum Marketers Association (WPMA) is a regional trade association of petroleum marketers. Since 1953 WPMA has been assisting state ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-Every time a language model processes a token, each ...
-https://www.instagram.com/reel/Dgu4P-hBHWs/
-Every time a language model processes a token, each layer produces a long vector of numbers, its activations. In a large model that vector has thousands of ...
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+Amanati - Pythia / Inyoung Choreography
+https://www.youtube.com/watch?v=XWwSXpyepS4
+This content isn't available. Amanati - Pythia / Inyoung Choreography. @lkzlkz-r7n No likes No views 18 min ago. more. Subscribe. Comments. Comment.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+I was obsessed with Greek Mythology and Steven Universe ...
+https://www.reddit.com/r/IndieGaming/comments/1yhelp5/i_was_obsessed_with_greek_mythology_and_steven/
+A stylized animation depicts the Greek god Apollo and the Pythia, highlighting their divine and mortal roles. Dear community! I'm making along with other 7 ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Today in Metal: Pythia - Shadows Of A Broken Past. ...
+https://www.facebook.com/todayinrocknmetal/posts/today-in-metal-pythia-shadows-of-a-broken-past-lanzado-el-8-de-diciembre-de-2014/1772127378253976/
+Today in Metal: Pythia - Shadows Of A Broken Past. Lanzado el 8 de Diciembre de 2014. Pythia #Pythia #todayinrocknmetal. May be an image of text · Pakote ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Python: Greek Serpent
+https://www.draconika.com/dragons/python
+The Pythian Games, held there every four years, were said to celebrate it, and the priestess who spoke for Apollo was called the Pythia. Plutarch describes ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Blog
+https://nekoweb.org/explore?by=tag&page=1&q=blog&sort=lastupd
+pythia.nekoweb.org. Pythia's Domain. hexanyives.nekoweb.org. HOME - HEXANOMICON. lapinakyvyys.nekoweb.org. Site? Blog? A little of this, a little of that.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Pythia | Trade on Robinhood Chain
+https://www.pythiatrade.fun/portfolio
+Trade Robinhood Chain tokens with market news pinned to the candles it moved. Non-custodial, swaps signed in your wallet.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+She popped OFF! : r/CanadasDragRace
+https://www.reddit.com/r/CanadasDragRace/comments/1yijc1m/she_popped_off/
+Pythia On 'S***ty' Feeling Of First 'Canada's Drag Race: All Stars' Win Not Mattering And 'Global All Stars' Needing An Exorcism · r/CanadasDragRace - Pythia ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 
 ## Andere Pythias
 
-SAFARI Research Group at ETH Zurich and Carnegie ...
-https://github.com/cmu-safari
-Pythia Pythia Public. A customizable hardware prefetching framework using online reinforcement learning as described in the MICRO 2021 paper by Bera et al ...
+The Temple of Apollo, Delphi — The Voice of the Gods
+https://www.facebook.com/groups/dungeonsandai/posts/1188332713561086/
+The Pythia, a high priestess, would enter a trance—often induced by natural gases rising from beneath the temple—and deliver cryptic prophecies interpreted by ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-How to buy Pythia (PYTHIA) in Dominica
-https://www.bitget.com/amp/how-to-buy/pythia/dominica
-Step-by-step guide with videos for beginners on how to buy Pythia in Dominica with a credit card. Learn to buy PYTHIA and other crypto instantly and safely.
+The Ancient Oracle That Claimed to Predict the Future
+https://www.youtube.com/shorts/BcDLOY3dahU
+In ancient Greece, people travelled from distant lands to visit a mysterious place called Delphi. There, a priestess known as the Pythia delivered messages ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Were the Prophecies Caused by Gas (3) #Shorts
-https://www.youtube.com/shorts/9lUiYfMogzA
-The Oracle of Delphi — Were the Prophecies Caused by Gas (3) When the Pythia descended into the Editan, the inner sanctum of the temple, she was not merely ...
+Philomelus, the Ancient Greek General Who Seized Delphi ...
+https://greekreporter.com/2026/12/12/philomelus-ancient-greek-general-delphi/
+A fine the Phocians could not pay · Seizing Delphi and coercing the Pythia · Did Philomelus loot the treasury? · A fatal leap and Macedon's rise.
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Croesus stood on a pyre and called Solon's name three times. ...
-https://www.facebook.com/groups/667755173651125/posts/2631187643974525/
-The video uses stylized AI art, labels characters (Cyrus, Croesus, Persian Soldier, The Queen, The Pythia) ... BASED HERODOTUS HISTORIES DELPHI HERODOTUS 1.91 THE ...
+UPC 2026: International workshop on the physics of Ultra ...
+https://indico.cern.ch/event/1648300/timetable/
+Souvik Paul. Modeling Collectivity-Like Correlations in Photonuclear Collisions with PYTHIA. Playa del Carmen. 11:20 - 11:35. Josue Martinez Garcia. Anisotropic ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Midterm Exam Review: Topical Questions and Study ...
-https://www.studocu.com/en-us/document/emory-university/classical-mythology/midterm-exam-review-topical-questions-and-study-strategies/180944028
-the Pythia (3) ancient literary accounts. •Describe two different sources of authority behind the oracle at Delphi: you may ...
+Delphi Tour from Loutraki
+https://www.tuimusement.com/br/grecia/atenas/delphi-tour-from-loutraki-11/e_402zvr-d_58-c_66/
+Find out about Pythia, the Priestess of Delphi, and take a look inside the museum before you set off to Arachova – you'll want your camera here. Ler mais ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Physics tutorials - ROOT
-https://root.cern/doc/v632/group__tutorial__physics.html
-▻Pythia tutorials. ▻Quadratic programming package. ▻R tutorials. ▻RooStats Tutorials. ▻Spectrum tutorials. ▻TSPlot tutorials. ▻SQL tutorials. ▻TMVA ...
+MA Rashad's scientific contributions
+https://www.researchgate.net/scientific-contributions/M-A-Rashad-2377985522
+The developed framework is intended to support the implementation of a final-state parton shower in PYTHIA, following the approach of PDF2ISR for initial-state ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Adventsvorlesung mit viel Humor und guter Laune
-https://www.uni-muenster.de/FB2/aktuelles/Adventsvorlesung-2026.shtml
-In seiner Comedyshow befragte er zunächst die Pythia von Delphi zu den Zukunftsplänen der Fakultät. Die Antwort war eindeutig: Die kommende Adventsvorlesung ...
+Awkward talk-show moments involving Ellen DeGeneres ...
+https://www.tiktok.com/@923ptd52/video/7718350887202163982
+Oracle of Delphi explained: Pythia, gas, and ancient Greek trance ... Pythia delivered oracles under unique circumstances. Discover the role of ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Today in Gaming News – December 10, 2026
-https://simulationdaily.com/news/today-in-gaming-news-december-10-2026/
-In Oh Apollo, players take on the role of Pythia, a new priestess at the temple of Delphi. They can spend their time shaping the future, befriending a sassy ...
+The Temple of Apollo, Delphi — The Voice of the Gods
+https://www.facebook.com/groups/3526565077617886/posts/4683062085301507/
+For over a thousand years, this was the site of the Oracle of Delphi, where priestesses known as the Pythia delivered cryptic prophecies believed to be the ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-The Oracle of Delphi — Were the Prophecies Caused by ...
-https://www.youtube.com/watch?v=uJdv-dluVIE
-Step inside the ancient Temple of Apollo at Delphi to uncover the geological truth behind the legendary prophecies of the Pythia.
+5-Nights Greek Spotlight Small Group
+https://travel.cruisecenter.com/vacations/details/print/?clientid=166&offer_id=1712293
+This afternoon, continue to Delphi and settle in for a free evening in this storied mountain town. Accommodations: Pythia Art Meals: Breakfast Day 4 ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Muestreo de Aceptación: Cuestionario y Problemas ...
-https://www.cliffsnotes.com/study-notes/34705948
-... Pythia speak as the oracle of Apollo? Delphi The Pythia was the priestess at Apollo's sanctuary. Q3 Which Greek architectural order has scrolled c. Lone Star ...
+Topcolor assisted technicolor｜库阅学术 - 文献检索
+https://kuluer.com/paper/doi/10.1016/0370-2693(94)01660-5
+PYTHIA 6.4 physics and manual. Torbjörn Sjöstrand, S. Mrenna, Peter Z. Skands · Journal of High Energy Physics · 2006. 被引15,521. Review of Particle Physics. R ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Welcome to Delphi, GREECE, the centre of the ancient ...
-https://www.instagram.com/reel/DgzqssTCXen/
-... Pythia, the priestess whose prophecies influenced some of the most important decisions in ancient history. Today, you can walk in their footsteps and ...
+Post by Nali Caramat (@nallycaramat)
+https://www.threads.com/@nallycaramat/post/Dg13eczHTnG/post-by-nali-caramat-nallycaramat/
+destiny77777777777777777777___'s profile picture · Pythia Dodona Delphi (@destiny77777777777777777777___) · November 22, 2026 at 8:06 PM.
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Oh Apollo! Set for PC Launch on Steam January 25, 2027
-https://wisevoter.com/world/2026/12/11/oh-apollo-pc-steam-launch-january-2027
-Blue Backpack Sets January 25, 2027 Steam Launch for Oh Apollo!, a Game About Pythia at Delphi. The PC title casts players as the priestess of Apollo's ...
+Amalia Hotel Delphi — Delphi, Greece ⠀ For ancient ...
+https://www.instagram.com/p/Dg1u44jFtnV/
+For ancient Greeks, Delphi was considered to be the center of the world. Renowned kings, warriors and philosophers visited the place to see the famous Pythia, ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Ancient Pagan Roots
-https://www.facebook.com/groups/137414080218517/posts/2170498803576691/
-In ancient Greece, the sanctuary at Delphi was considered the center of the world. There, the Pythia would enter a sacred state and deliver prophecies that ...
+H. Abdolmalek's research works
+https://www.researchgate.net/scientific-contributions/H-Abdolmalek-2377970368
+The developed framework is intended to support the implementation of a final-state parton shower in PYTHIA, following the approach of PDF2ISR for initial-state ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-The Boy who Never was Afraid, Trolls, 1918 - Metal Print
-https://fineartamerica.com/featured/the-boy-who-never-was-afraid-trolls-1918-john-bauer.html?product=metal-print
-Priestess of Delphi, Pythia Metal Print by John Collier · Thor Fighting With The Giants #1 Metal Print by Marten Eskil Winge · Saint Bride Metal Print by John ...
+ГДЗ 11 класс Английский язык Афанасьева
+https://obrazavr.ru/gdz/anglijskij-yazyk-11-klass-spotlight/str-138/
+Delphi — People came to consult the Oracle. They believed that Apollo answered them through the Pythia, the high priestess at his temple. Почему так. В Дельфах ...
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+Ikaw din sis hahaha 🫶🏻
+https://www.threads.com/@jolly.hatdoggg/post/Dg1qP-6nWZD/ikaw-din-sis-hahaha/
+destiny77777777777777777777___'s profile picture · Pythia Dodona Delphi (@destiny77777777777777777777___) · November 22, 2026 at 8:06 PM.
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
 Pythia Name Meaning, Origin & Popularity
@@ -863,14 +783,39 @@ https://arxiv.org/abs/2612.15350v1
 The hadronic rescattering model in Pythia 8 describes secondary interactions between hadrons produced in a collision. Starting from a space–time picture of ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-The Oracle of Delphi
-https://www.facebook.com/groups/1973242010271665/posts/2207230890206108/
-The Oracle of Delphi Between the mortal and divine worlds, the Pythia whispers the prophecies of Apollo, unveiling mysteries that only the gods can...
+PYTHIA Some women are feared not because they ...
+https://www.facebook.com/groups/137414080218517/posts/2170435393583032/
+This post explores the ancient Greek mythology of the Pythia, a powerful spiritual figure from the "Earth's navel Delphi" sacred chasm.
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Croesus boiled a tortoise and a lamb in a bronze pot and asked ...
-https://www.facebook.com/groups/EgyptianPharaohsHistoryandReligion/posts/2975325539510108/
-Only the Oracle at Delphi (the Pythia) correctly answers, describing the exact action. ... BASED HERODOTUS HISTORIES DELPHI HERODOTUS 1.47 THE PYTHIA A LAMB THE ...
+The gas beneath the Oracle of Delphi
+https://www.facebook.com/groups/1388996845391354/posts/2026634874960878/
+The theory remains debated, and some researchers doubt enough gas could have reached the chamber. Whatever the source of the Pythia's trance, her words were ...
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+Priestess of Delphi, Pythia Poster by John Collier - Pixels
+https://pixels.com/featured/priestess-of-delphi-pythia-john-collier.html?product=poster&srsltid=AY6E9638uwErGVI0I1i_SMHD2Fsj6pvgJQ50aRYprQ8XTkQ_33tFUimm
+A mystical woman sits on a tripod, clad in red and brown robes, surrounded by rising smoke. She holds a laurel branch, symbolizing her prophetic role. Shipping.
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+SAFARI Research Group at ETH Zurich and Carnegie ...
+https://github.com/cmu-safari
+59 · Pythia Pythia Public. A customizable hardware prefetching framework using online reinforcement learning as described in the MICRO 2021 paper by Bera et al ...
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+The Oracle of Delphi – The Voice of the Ancient Gods.
+https://www.facebook.com/groups/EgyptianPharaohsHistoryandReligion/posts/2977574812618514/
+Dedicated to Apollo, it was home to the Pythia, a high priestess believed to deliver divine messages and prophecies. Kings, generals and ordinary citizens ...
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+How to buy Pythia (PYTHIA) in Dominica
+https://www.bitget.com/amp/how-to-buy/pythia/dominica
+Step-by-step guide with videos for beginners on how to buy Pythia in Dominica with a credit card. Learn to buy PYTHIA and other crypto instantly and safely.
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+Measurement of angular correlations sensitive to gluon ...
+https://journals.aps.org/prl/accepted/10.1103/jkdd-9zk3
+An observable sensitive to gluon polarization in the parton shower is measured and compared with PYTHIA 8 and HERWIG 7 model predictions, with and without ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
 TECHNE: Second Nature
@@ -878,9 +823,14 @@ https://www.onx.studio/onx-programming/techne-second-nature
 Inspired by Pythia (the Oracle of Delphi), the video game Ecco, the sound baths at the Integratron, and our remote connections to gods and spirits, this ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Observation of nuclear modification of energy- ...
-https://cds.cern.ch/record/2927839/plots
-... PYTHIA, \HERWIG, and the hybrid model. Energy-energy correlator distributions from pp collisions with n=1 n = 1 in different \ptCh and \ptjet bins compared ...
+Croesus stood on a pyre and called Solon's name three times. ...
+https://www.facebook.com/groups/667755173651125/posts/2631187643974525/
+The video uses stylized AI art, labels characters (Cyrus, Croesus, Persian Soldier, The Queen, The Pythia) ... BASED HERODOTUS HISTORIES DELPHI HERODOTUS 1.91 THE ...
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+Oracle Simulator 'Oh Apollo' out on January 25th!
+https://www.gamespress.com/en-US/Oracle-Simulator-Oh-Apollo-out-on-January-25th
+You are Pythia, the new priestess at the temple of Delphi, tasked with interpreting the cryptic (and often sassy) prophecies of the god Apollo for the citizens.
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
 Oh Apollo! hands you the Oracle of Delphi's job, where ...
@@ -888,44 +838,9 @@ https://www.martincid.com/technology-sv/gaming/oh-apollo-oracle-of-delphi-blue-b
 You play Pythia, newly installed as priestess of the temple, and your task is to take the pronouncements of the sun god, which the studio describes as cryptic ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-The Oracle of Delphi: The Priestess Whose Prophecy ...
-https://www.facebook.com/AncientRhapsody/posts/the-oracle-of-delphi-the-priestess-whose-prophecy-destroyed-a-king-oracleofdelph/122110022865560816/
-At the heart of the sanctuary was the Pythia, the priestess of Apollo. Seated above a sacred underground area, she entered a trance like state and delivered ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-Charged-particle production in pO collisions over central ...
-https://indico.global/event/15832/contributions/166454/attachments/80133/156928/LASNPA-pOmultiplicity_LucasJose.pdf
-Pythia 8/ Angantyr. Lund string fragmentation hadronisation. Color reconnection. Modeling individual nucleon-nucleon interactions. Different nuclear charge ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-The Oracle Of Delphi
-https://box.inspand.com.br/GB/studocu/the-oracle-of-delphi.pdf
-The Pythia: The Living Voice of Apollo. At the heart of the Oracle's mystique was the Pythia, the high priestess who delivered Apollo's prophecies. She was ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-Phases of Strongly Interacting Matter
-https://www.hip.fi/research/theory/qcdmatter/
-The full space-time evolution of hadronic collisions can be simulated using event genera-tors such as PYTHIA. In heavy-ion collisions, where a Quark-Gluon ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-MC@NLO matching to Pythia8 with local recoil
-https://arxiv.org/abs/2612.15090v1
-... Pythia 8.318 shower with local recoil, using its PowhegHooks to veto shower emissions harder than the POWHEG emission Bierlich and others (2022) . In POWHEG ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-Oh Apollo!
-https://bluebackpack.com/games/ohapollo
-You are Pythia, the new priestess at the temple of Delphi, tasked with interpreting the cryptic / sarcastic / bizarre prophecies of the Sun God Apollo.
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-Can You Please Add the Kindle Book? Showing 1-2 of 2
-https://www.goodreads.com/topic/show/24938311-can-you-please-add-the-kindle-book
-This is followed by Caroline Tully's The Pythia exploring the history and role of the Oracle at Delphi and Kim Huggens' Silent Priestesses which looks at ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-Can Eisenkot Really Change Netanyahu's Israel?
-https://carnegieendowment.org/podcasts/the-world-unpacked/can-eisenkot-really-change-netanyahus-israel
-It requires us to divine or somehow assess events that we can't quite yet. I think it would take the famed oracle at Delphi, Pythia, reading the best of goat ...
+Oracle Simulator 'Oh Apollo' out on January 25th!
+https://www.gamespress.com/en-GB/Oracle-Simulator-Oh-Apollo-out-on-January-25th
+You are Pythia, the new priestess at the temple of Delphi, tasked with interpreting the cryptic (and often sassy) prophecies of the god Apollo for the citizens.
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
 Greece travel guides - Ryo
@@ -933,13 +848,48 @@ https://ryo.co/en/articles/greece/
 Visiting Delphi in 2026: In the Footsteps of the Pythia. Greece. Visiting Delphi in 2026: In the Footsteps of the Pythia. on Nov 23, 2026 · Visit Athens in 3 ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
+Oh Apollo! brings its ancient Greek oracle simulator ...
+https://nichegamer.com/oh-apollo-launches-january-2027/
+puts you in the role of Pythia, the newly appointed priestess at the Temple of Apollo in Delphi. You interpret the god's cryptic and often sarcastic ...
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+The Oracle Of Delphi
+https://box.inspand.com.br/GB/studocu/the-oracle-of-delphi.pdf
+The Pythia: The Living Voice of Apollo. At the heart of the Oracle's mystique was the Pythia, the high priestess who delivered Apollo's prophecies. She was ...
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+Welcome to Delphi, GREECE, the centre of the ancient world! ...
+https://www.tiktok.com/@greekality_/video/7718014847652334870
+... Pythia, the priestess whose prophecies influenced some of the most important decisions in ancient history. Today, you can walk in their footsteps and ...
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+Oh Apollo! | Das Orakel von Delphi öffnet am 25. Jänner
+https://www.yougame.at/news.php?n=14043
+sitzt ihr als neue Priesterin Pythia genau dazwischen. Blue Backpack hat beim Women-Led Games Showcase mit einem animierten Trailer den Termin für die ...
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+10 TOP Things to Do in Delphi December 2026
+https://www.expedia.co.uk/Things-To-Do-In-Delphi.d10708.Travel-Guide-Activities
+Art Pythia Hotel. Standard Link for Art Pythia Hotel · Artemis Kallisti. Standard Link for Artemis Kallisti · Beach Resorts & in Delphi. Standard Link for Beach ...
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+High upon the slopes of Mount Parnassus, overlooking ...
+https://www.facebook.com/ANDMalcolm/posts/high-upon-the-slopes-of-mount-parnassus-overlooking-the-region-of-ancient-delphi/1804141838383831/
+The Pythia Oracle Of Delphi ~ The Ancient High Prophetess Of Greece ~ Mount Parnassus, Gulf Of Corinth [The Pythia (or Oracle of Delphi) was the priestess who ...
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+Through the fire Price (IMMORTAL)
+https://www.coinbase.com/en-in/price/through-the-fire-solana-92ede4f2
+Dogecoin · Hyperliquid · Bitcoin. Cryptocurrencies with similar market cap. Fartboy · Unizen · Pythia · Polkadot · Lisk · Locus Chain · Hedera · Render (ERC-20).
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+pythia-at-delphi
+https://pythia-at-delphi.tumblr.com/
+... perfect Wahhhh, I don't wanna. pythia-at-delphi. Jo. Woodstein is life. Posts · Archive · satanickl · satanickl. image. Cinderella in Beskar. 428 notes Dec ...
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
 Oh Apollo! verbindet griechische Mythologie mit einer ...
 https://raikukai.de/news/oh-apollo-verbindet-griechische-mythologie-mit-einer-orakelsimulation-374182/
 Als neue Priesterin im Tempel von Delphi hat Pythia alle Hände voll zu tun. Die Einwohner kommen mit ihren Anliegen zu ihr und erhoffen sich Antworten von ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-Oh Apollo! – Orakel-Simulator erscheint am 25. Januar 2027
-https://gamecheck.net/oh-apollo-news/
-schlüpft ihr in die Rolle von Pythia, der neuen Priesterin im Tempel von Delphi. Eure Aufgabe: die kryptischen und laut Studio oft ziemlich frechen ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
