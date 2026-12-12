@@ -184,5 +184,115 @@
     ],
     "visualizationScore": 76,
     "wordCount": 6350
+  },
+  {
+    "author": "Zvi",
+    "baseScore": 26,
+    "id": "vyf8mjzZnZohMHqzG",
+    "postedAt": "2026-12-12T17:40:54.085Z",
+    "section": "Personal/All",
+    "title": "Alignment: Fake It Until You Make It",
+    "topicScore": 19,
+    "url": "https://www.lesswrong.com/posts/vyf8mjzZnZohMHqzG/alignment-fake-it-until-you-make-it",
+    "visualEvidence": [
+      "figure       ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/vyf8mjzZnZohMHqzG/lsgcy0p6byo9qizvvola   ",
+      "figure       ",
+      "figure       "
+    ],
+    "visualizationScore": 94,
+    "wordCount": 12440
+  },
+  {
+    "author": "Dylan Xu",
+    "baseScore": 19,
+    "id": "X9amGuLn7mHrivfDQ",
+    "postedAt": "2026-12-12T16:58:07.686Z",
+    "section": "Frontpage",
+    "title": "Finding doom loops in agents\u2019 memory in the AI Village",
+    "topicScore": 9,
+    "url": "https://www.lesswrong.com/posts/X9amGuLn7mHrivfDQ/finding-doom-loops-in-agents-memory-in-the-ai-village",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/d80d785845daa4dd633bcd57561f874f875b38eaadc8ae1809bb396307df69e5/pqmq22ovtnzubjuybrzj  ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/X9amGuLn7mHrivfDQ/f92197fb8e50833dc6860440dfeecbb143c9d0ebdac9020dfb492eea2ad340fd/q3wr",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/ab318e7183d9dfca30b6682849fb6f21dafb159844e9975a07e739c7f0c15772/femechzozz6s8ygjfakq  ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/X9amGuLn7mHrivfDQ/caebe3dff083ebbd86d795e6a9e1f056c7673ad50a6e7e3848edaf587d7322ff/zcah",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/bcda6a73404926c84d62b7a175b9f119388c1cb973e6c624fa88d3144e49f9c8/udpid7vhacajxniz7dlu  "
+    ],
+    "visualizationScore": 40,
+    "wordCount": 2692
+  },
+  {
+    "author": "Marius Hobbhahn",
+    "baseScore": 40,
+    "id": "LFJMw7cH446fdpHpW",
+    "postedAt": "2026-12-12T14:06:06.870Z",
+    "section": "Frontpage",
+    "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+    "topicScore": 10,
+    "url": "https://www.lesswrong.com/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797084203/lexical_client_uploads/pjt6kqd9vqew6ow3hxsl.png  Scheming assessments are still nascent and there is a lot ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797084203/lexical_client_uploads/icg36dxuduxsjmmlbwvv.png  Teams We reorganized large parts of Apollo Research around",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797084203/lexical_client_uploads/cxtzvhyuu6dgquiirpr9.png  The \u201cEE suitcase\u201d Conceptual work covers how a scheming sa",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797084203/lexical_client_uploads/dozp4nrjutk5elulqx0w.png  The \u201cEE academy\u201d Scientific understanding of how to assess"
+    ],
+    "visualizationScore": 4,
+    "wordCount": 4735
+  },
+  {
+    "author": "Sid Black",
+    "baseScore": 8,
+    "id": "DFQyysDAnMuhKm4ck",
+    "postedAt": "2026-12-12T11:48:58.723Z",
+    "section": "Personal/All",
+    "title": "Base Model Reversion - Can you really recover a base model from its chat model?",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797075807/lexical_client_uploads/vbwizhnsfsabuliqzfer.png  Tl;dr Most open labs release only post-trained models, but",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797075858/lexical_client_uploads/hpkvbm6ai7vnz1gmppnq.png   Method Figure 1. Our setup. OLMo 3\u2019s base was trained in ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797075893/lexical_client_uploads/sxvdpfossp3a1ljzz5mk.png  Results Post-cutoff text . arXiv abstracts and Wikipedia a",
+      "img fig3_kl-v4.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797077402/lexical_client_uploads/oucifmjq8cevlp97bvkh.png   KL to the base also levels off within 20M t",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797075982/lexical_client_uploads/voum0p36g9uzxvlcbdsh.png  Weight-space analysis Longer training. The plateaus above "
+    ],
+    "visualizationScore": 34,
+    "wordCount": 3661
+  },
+  {
+    "author": "Stephen Elliott",
+    "baseScore": 3,
+    "id": "FxtvCTsTeADcT8XgH",
+    "postedAt": "2026-12-12T07:18:29.773Z",
+    "section": "Frontpage",
+    "title": "Analytical Lenses for Large-Scale Multi-Agent Systems",
+    "topicScore": 6,
+    "url": "https://www.lesswrong.com/posts/FxtvCTsTeADcT8XgH/analytical-lenses-for-large-scale-multi-agent-systems",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/FxtvCTsTeADcT8XgH/gdqclrtpklbsuekyn5on  I think these will be valuable to help new rese",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/FxtvCTsTeADcT8XgH/zmrzhkvvhycec64va5xd  Figure 1: The orientations and perspectives on "
+    ],
+    "visualizationScore": 6,
+    "wordCount": 3681
+  },
+  {
+    "author": "Edward (eddie) Friedman",
+    "baseScore": 2,
+    "id": "Hh22b33cSgJqcFwBK",
+    "postedAt": "2026-12-12T02:03:39.940Z",
+    "section": "Frontpage",
+    "title": "Circuit-Diff: a Factual-edit-based Intervention Method for Localizing Knowledge in Cross-Layer Transcoder Attribution Graphs ",
+    "topicScore": 11,
+    "url": "https://www.lesswrong.com/posts/Hh22b33cSgJqcFwBK/circuit-diff-a-factual-edit-based-intervention-method-for",
+    "visualEvidence": [
+      "figure      Many current circuit-tracing methods rely on Attribution Graphs produced via Cross-Layer Transcoders that approximate a model's circuit or its inner \"mental\" computatio",
+      "img core_graphic_method.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796881449/lexical_client_uploads/ttfep8w27zrtawtghfrh.png   ",
+      "figure     Figure 2: From original CLT paper [3] To address this, over the past three years in interpretability, there has been a strong push towards sparse-dictionary learning met",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796771278/lexical_client_uploads/qb8jymlr7ucpzc5drblv.png   Figure 2: From original CLT paper [3]",
+      "img dashboard_neuronpedia_gemmascope_L20_5516_french.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796842137/lexical_client_uploads/qa5a3uq2wmgdbjtf66fz.png  Each f"
+    ],
+    "visualizationScore": 43,
+    "wordCount": 4068
   }
 ]
