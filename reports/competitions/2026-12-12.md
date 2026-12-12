@@ -1,20 +1,17 @@
 # Competition Tracer — 2026-12-12
 
-Letzter Check: 2026-12-12T00:39:31+00:00 · Heute erfasst: 15 · Aus früheren Tagen zur Zustellung übernommen: 0 · Fehler: 1
+Letzter Check: 2026-12-12T23:14:12+00:00 · Heute erfasst: 25 · Aus früheren Tagen zur Zustellung übernommen: 0 · Fehler: 0
 
 Tägliche Momentaufnahme; keine vollständige Blockhistorie und keine Ausführung eingereichten Codes.
-
-**Unvollständiger Check: Fehler sind keine Entwarnung.**
 
 ## The Innovation Game
 
 Live algorithm submissions, public source branches and protocol status. Daily snapshots are not a replay of every blockchain block.
 
-- **[tig-live](<https://github.com/tig-foundation/tig-monorepo>)** (deep): unvollständig.
-  {"baseline": false, "baseline_content_uninspected": 87, "block_height": 1465979, "block_id": "cf98b43ac7d2947c0af11e53b570c24f", "coverage": "daily block snapshot; not an exhaustive block history", "depth": "deep", "pending_sources": 14, "public_branches": 778, "records": 839, "round": 146, "source_checks": 30, "source_coverage": "partial: pending branches are retained for later runs", "source_errors": 0}
-  Fehler: TIG source coverage incomplete: 14 branches pending after 30 checks (max_source_checks=30); no pending source snapshot was advanced
+- **[tig-live](<https://github.com/tig-foundation/tig-monorepo>)** (deep): ok.
+  {"baseline": false, "baseline_content_uninspected": 74, "block_height": 1467326, "block_id": "3513db21911824a8f06ff4edd305d99a", "coverage": "daily block snapshot; not an exhaustive block history", "depth": "deep", "pending_sources": 0, "public_branches": 778, "records": 841, "round": 146, "source_checks": 14, "source_coverage": "complete", "source_errors": 0}
 - **[tig-papers](<https://arxiv.org>)** (deep): ok.
-  {"baseline": false, "cutoff": "2026-12-09T00:25:27.124921Z", "pages": 1, "papers_observed": 0, "seed_papers": 0}
+  {"baseline": false, "cutoff": "2026-12-10T00:40:26.904918Z", "pages": 1, "papers_observed": 0, "seed_papers": 0}
 
 ### TIG kestrel: compile_failed
 
@@ -600,6 +597,371 @@ Stored excerpt truncated: tig-algorithms/src/vehicle_routing/murelan_v4/construc
 }
 ```
 
+### TIG tekinon: merged
+
+Typ: submission · Quelle: tig-live
+Erfasst: 2026-12-12T23:14:12+00:00
+
+[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/satisfiability/tekinon/tig-algorithms/>)
+
+Adoption: 53.56% → 47.77%
+
+```json
+{
+  "record_kind": "code",
+  "algorithm_id": "c001_a135",
+  "stage": "merged",
+  "state": {
+    "block_confirmed": 1399786,
+    "round_submitted": 139,
+    "round_pushed": 141,
+    "round_active": 143,
+    "round_merged": 144,
+    "banned": false
+  },
+  "details": {
+    "name": "tekinon",
+    "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
+    "challenge_id": "c001",
+    "algorithm_id": null,
+    "fee_paid": "10000000000000000000"
+  },
+  "adoption": 0.47768905129463857,
+  "compile_success": true,
+  "block_id": "3513db21911824a8f06ff4edd305d99a",
+  "height": 1467326,
+  "public": true
+}
+```
+
+### TIG satchel: merged
+
+Typ: submission · Quelle: tig-live
+Erfasst: 2026-12-12T23:14:12+00:00
+
+[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/knapsack/satchel/tig-algorithms/>)
+
+Adoption: 54.06% → 45.19%
+
+```json
+{
+  "record_kind": "code",
+  "algorithm_id": "c003_a154",
+  "stage": "merged",
+  "state": {
+    "block_confirmed": 1349595,
+    "round_submitted": 134,
+    "round_pushed": 136,
+    "round_active": 138,
+    "round_merged": 139,
+    "banned": false
+  },
+  "details": {
+    "name": "satchel",
+    "player_id": "0x3ce59606c2c3929d3f3b0f147b900942ae21fffe",
+    "challenge_id": "c003",
+    "algorithm_id": null,
+    "fee_paid": "10000000000000000000"
+  },
+  "adoption": 0.4519413939214667,
+  "compile_success": true,
+  "block_id": "3513db21911824a8f06ff4edd305d99a",
+  "height": 1467326,
+  "public": true
+}
+```
+
+### TIG knap_lumen: submitted
+
+Typ: submission · Quelle: tig-live
+Erfasst: 2026-12-12T23:14:12+00:00
+
+[Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
+
+Newly observed submission
+
+```json
+{
+  "record_kind": "code",
+  "algorithm_id": "c003_a168",
+  "stage": "submitted",
+  "state": {
+    "block_confirmed": 1466810,
+    "round_submitted": 146,
+    "round_pushed": 148,
+    "round_active": 150,
+    "round_merged": null,
+    "banned": false
+  },
+  "details": {
+    "name": "knap_lumen",
+    "player_id": "0xb286a5fbca8ba669b94555775b164c11afe1e178",
+    "challenge_id": "c003",
+    "algorithm_id": null,
+    "fee_paid": "10000000000000000000"
+  },
+  "adoption": null,
+  "compile_success": true,
+  "block_id": "3513db21911824a8f06ff4edd305d99a",
+  "height": 1467326,
+  "public": false
+}
+```
+
+### TIG harimox: merged
+
+Typ: submission · Quelle: tig-live
+Erfasst: 2026-12-12T23:14:12+00:00
+
+[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/energy_arbitrage/harimox/tig-algorithms/>)
+
+Adoption: 9.90% → 1.19%
+
+```json
+{
+  "record_kind": "code",
+  "algorithm_id": "c008_a057",
+  "stage": "merged",
+  "state": {
+    "block_confirmed": 1399787,
+    "round_submitted": 139,
+    "round_pushed": 141,
+    "round_active": 143,
+    "round_merged": 144,
+    "banned": false
+  },
+  "details": {
+    "name": "harimox",
+    "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
+    "challenge_id": "c008",
+    "algorithm_id": null,
+    "fee_paid": "10000000000000000000"
+  },
+  "adoption": 0.011876798777477998,
+  "compile_success": true,
+  "block_id": "3513db21911824a8f06ff4edd305d99a",
+  "height": 1467326,
+  "public": true
+}
+```
+
+### TIG etna_highcap: merged
+
+Typ: submission · Quelle: tig-live
+Erfasst: 2026-12-12T23:14:12+00:00
+
+[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/job_scheduling/etna_highcap/tig-algorithms/>)
+
+Adoption: 9.90% → 1.19%
+
+```json
+{
+  "record_kind": "code",
+  "algorithm_id": "c007_a046",
+  "stage": "merged",
+  "state": {
+    "block_confirmed": 1367872,
+    "round_submitted": 136,
+    "round_pushed": 138,
+    "round_active": 140,
+    "round_merged": 141,
+    "banned": false
+  },
+  "details": {
+    "name": "etna_highcap",
+    "player_id": "0x003551a316597a1ea553f3498d246499ef76905c",
+    "challenge_id": "c007",
+    "algorithm_id": null,
+    "fee_paid": "10000000000000000000"
+  },
+  "adoption": 0.011876798777477998,
+  "compile_success": true,
+  "block_id": "3513db21911824a8f06ff4edd305d99a",
+  "height": 1467326,
+  "public": true
+}
+```
+
+### TIG packrun: active
+
+Typ: submission · Quelle: tig-live
+Erfasst: 2026-12-12T23:14:12+00:00
+
+[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/knapsack/packrun/tig-algorithms/>)
+
+Adoption: 7.24% → 13.75%
+
+```json
+{
+  "record_kind": "code",
+  "algorithm_id": "c003_a156",
+  "stage": "active",
+  "state": {
+    "block_confirmed": 1360641,
+    "round_submitted": 135,
+    "round_pushed": 137,
+    "round_active": 139,
+    "round_merged": null,
+    "banned": false
+  },
+  "details": {
+    "name": "packrun",
+    "player_id": "0x3ce59606c2c3929d3f3b0f147b900942ae21fffe",
+    "challenge_id": "c003",
+    "algorithm_id": null,
+    "fee_paid": "10000000000000000000"
+  },
+  "adoption": 0.1374857123192039,
+  "compile_success": true,
+  "block_id": "3513db21911824a8f06ff4edd305d99a",
+  "height": 1467326,
+  "public": true
+}
+```
+
+### TIG grid_lumen: submitted
+
+Typ: submission · Quelle: tig-live
+Erfasst: 2026-12-12T23:14:12+00:00
+
+[Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
+
+Newly observed submission
+
+```json
+{
+  "record_kind": "code",
+  "algorithm_id": "c008_a074",
+  "stage": "submitted",
+  "state": {
+    "block_confirmed": 1467199,
+    "round_submitted": 146,
+    "round_pushed": 148,
+    "round_active": 150,
+    "round_merged": null,
+    "banned": false
+  },
+  "details": {
+    "name": "grid_lumen",
+    "player_id": "0xb286a5fbca8ba669b94555775b164c11afe1e178",
+    "challenge_id": "c008",
+    "algorithm_id": null,
+    "fee_paid": "10000000000000000000"
+  },
+  "adoption": null,
+  "compile_success": true,
+  "block_id": "3513db21911824a8f06ff4edd305d99a",
+  "height": 1467326,
+  "public": false
+}
+```
+
+### TIG there_v11: merged
+
+Typ: submission · Quelle: tig-live
+Erfasst: 2026-12-12T23:14:12+00:00
+
+[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/vector_search/there_v11/tig-algorithms/>)
+
+Adoption: 83.17% → 90.45%
+
+```json
+{
+  "record_kind": "code",
+  "algorithm_id": "c004_a107",
+  "stage": "merged",
+  "state": {
+    "block_confirmed": 1335714,
+    "round_submitted": 133,
+    "round_pushed": 135,
+    "round_active": 137,
+    "round_merged": 138,
+    "banned": false
+  },
+  "details": {
+    "name": "there_v11",
+    "player_id": "0x1884f0fe1208f38a1433b706790e22be9fed1f7c",
+    "challenge_id": "c004",
+    "algorithm_id": null,
+    "fee_paid": "10000000000000000000"
+  },
+  "adoption": 0.904537944237997,
+  "compile_success": true,
+  "block_id": "3513db21911824a8f06ff4edd305d99a",
+  "height": 1467326,
+  "public": true
+}
+```
+
+### TIG helix_search: merged
+
+Typ: submission · Quelle: tig-live
+Erfasst: 2026-12-12T23:14:12+00:00
+
+[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/vector_search/helix_search/tig-algorithms/>)
+
+Adoption: 9.90% → 1.19%
+
+```json
+{
+  "record_kind": "code",
+  "algorithm_id": "c004_a106",
+  "stage": "merged",
+  "state": {
+    "block_confirmed": 1328548,
+    "round_submitted": 132,
+    "round_pushed": 134,
+    "round_active": 136,
+    "round_merged": 137,
+    "banned": false
+  },
+  "details": {
+    "name": "helix_search",
+    "player_id": "0x3ce59606c2c3929d3f3b0f147b900942ae21fffe",
+    "challenge_id": "c004",
+    "algorithm_id": null,
+    "fee_paid": "10000000000000000000"
+  },
+  "adoption": 0.011876798777477998,
+  "compile_success": true,
+  "block_id": "3513db21911824a8f06ff4edd305d99a",
+  "height": 1467326,
+  "public": true
+}
+```
+
+### TIG source updated: vehicle_routing/topos_vrp
+
+Typ: source · Quelle: tig-live
+Erfasst: 2026-12-12T23:14:12+00:00
+
+[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/dbb10952cce3f004761ac70c8b5086e1be0abf88/tig-algorithms>)
+
+```text
+2 added/changed source files; 0 removed; 2 source files total.
+README metadata (author supplied):
+* **Challenge Name:** vehicle_routing
+* **Algorithm Name:** topos_vrp
+* **Identity of Submitter:** joseph
+* **Identity of Creator of Algorithmic Method:** Thibaut Vidal
+* **Unique Algorithm Identifier (UAI):** c002_a110
+Text omitted for oversized/unknown-size file: tig-algorithms/src/vehicle_routing/topos_vrp/mod.rs
+```
+
+```json
+{
+  "branch": "vehicle_routing/topos_vrp",
+  "head": "dbb10952cce3f004761ac70c8b5086e1be0abf88",
+  "previous_head": "dbb10952cce3f004761ac70c8b5086e1be0abf88",
+  "changed_files": [
+    "tig-algorithms/src/vehicle_routing/topos_vrp/README.md",
+    "tig-algorithms/src/vehicle_routing/topos_vrp/mod.rs"
+  ],
+  "removed_files": [],
+  "source_fingerprint": "92f92121f8423fb24ecb"
+}
+```
+
 ## Sakana AI — Core War / Digital Red Queen
 
 Competitive assembly-program research framework. No continuously operated public submission leaderboard has been verified.
@@ -609,7 +971,7 @@ Competitive assembly-program research framework. No continuously operated public
 - **[drq-project](<https://pub.sakana.ai/drq/>)** (standard): ok.
   {"baseline": false, "characters": 44337, "embedded_json_blocks": 0, "javascript_evaluated": false, "linked_resources": 18}
 - **[core-war-papers](<https://arxiv.org>)** (standard): ok.
-  {"baseline": false, "cutoff": "2026-12-09T00:25:30.077863Z", "pages": 1, "papers_observed": 1, "seed_papers": 1}
+  {"baseline": false, "cutoff": "2026-12-10T00:40:29.547633Z", "pages": 1, "papers_observed": 1, "seed_papers": 1}
 
 Keine neuen Ereignisse erfasst. Quellenstatus oben beachten.
 
@@ -622,7 +984,7 @@ The official repository currently marks Sudoku-Bench discontinued; watch for sta
 - **[sudoku-project](<https://pub.sakana.ai/sudoku/>)** (light): ok.
   {"baseline": false, "characters": 8635, "embedded_json_blocks": 0, "javascript_evaluated": false, "linked_resources": 26}
 - **[sudoku-papers](<https://arxiv.org>)** (light): ok.
-  {"baseline": false, "cutoff": "2026-12-09T00:25:35.290816Z", "pages": 1, "papers_observed": 2, "seed_papers": 1}
+  {"baseline": false, "cutoff": "2026-12-10T00:40:34.887367Z", "pages": 1, "papers_observed": 1, "seed_papers": 1}
 
 Keine neuen Ereignisse erfasst. Quellenstatus oben beachten.
 
@@ -635,7 +997,7 @@ Related research, including Google's Paradigms of Intelligence team; these publi
 - **[google-computational-life-code](<https://github.com/paradigms-of-intelligence/cubff>)** (light): ok.
   {"baseline": false, "changes": 0, "commit": "f212e849027c98fcf4b242eccfb5fed435223e23", "depth": "light", "diffs_attempted": 0, "diffs_omitted_by_limit": 0, "files": 60}
 - **[assembly-alife-papers](<https://arxiv.org>)** (light): ok.
-  {"baseline": false, "cutoff": "2026-12-09T00:25:44.143089Z", "pages": 1, "papers_observed": 4, "seed_papers": 4}
+  {"baseline": false, "cutoff": "2026-12-10T00:40:43.875069Z", "pages": 1, "papers_observed": 4, "seed_papers": 4}
 
 Keine neuen Ereignisse erfasst. Quellenstatus oben beachten.
 
