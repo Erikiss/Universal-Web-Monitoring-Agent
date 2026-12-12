@@ -288,6 +288,15 @@
       "title": "Reflections of Human Mathematical Cognition in NLP ...",
       "url": "https://arxiv.org/abs/2612.13889"
     },
+    "https://arxiv.org/abs/2612.14880v1": {
+      "delivered_at": "2026-12-12T22:45:54+00:00",
+      "first_seen_at": "2026-12-12T22:45:07+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "On the standard benchmarks it outperforms Pythia-410m except on HellaSwag and falls below the three Qwen models on all of them; compared with Salamandra-2B it ...",
+      "title": "1Introduction",
+      "url": "https://arxiv.org/abs/2612.14880v1"
+    },
     "https://arxiv.org/abs/2612.16593": {
       "delivered_at": "2026-12-11T23:58:05+00:00",
       "first_seen_at": "2026-12-11T23:57:16+00:00",
@@ -774,6 +783,15 @@
       "title": "Research and publications - ManPla.net",
       "url": "https://manpla.net/en/papers"
     },
+    "https://manpla.net/papers": {
+      "delivered_at": "2026-12-12T22:45:54+00:00",
+      "first_seen_at": "2026-12-12T22:45:07+00:00",
+      "google_date": "vor 23 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Las lecturas confirmatorias se fijaron antes de sus medidas. La versión 1.0 (Pythia-410M y un ViT-B/16 afinado) es la del contraste de 44 imágenes de 5.000.",
+      "title": "Investigación y publicaciones – ManPla.net",
+      "url": "https://manpla.net/papers"
+    },
     "https://medium.com/ai-mindset/can-ai-model-weights-reveal-which-gpus-created-them-acec3206fdaf": {
       "delivered_at": "2026-11-17T16:30:33+00:00",
       "first_seen_at": "2026-11-17T16:30:06+00:00",
@@ -909,6 +927,15 @@
       "title": "mradermacher/pythia-410m-i1-GGUF - Pirate Face",
       "url": "https://pirateface.co/mradermacher/pythia-410m-i1-GGUF"
     },
+    "https://pirateface.co/zh/EleutherAI/pythia-1b-deduped": {
+      "delivered_at": "2026-12-12T22:45:54+00:00",
+      "first_seen_at": "2026-12-12T22:45:07+00:00",
+      "google_date": "vor 18 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "通过磁力链接下载EleutherAI/pythia-1b-deduped：3.9 GiB safetensors，apache-2.0 许可证。当前3 个做种者。",
+      "title": "EleutherAI/pythia-1b-deduped 磁力下载· Pirate Face",
+      "url": "https://pirateface.co/zh/EleutherAI/pythia-1b-deduped"
+    },
     "https://repocloud.io/categories/ai/?page=4": {
       "delivered_at": "2026-12-05T15:57:22+00:00",
       "first_seen_at": "2026-12-05T15:56:59+00:00",
@@ -962,6 +989,24 @@
       "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
       "title": "World Monitor",
       "url": "https://repocloud.io/details/World%20Monitor/"
+    },
+    "https://repocloud.io/details/gods-eye-view/": {
+      "delivered_at": "2026-12-12T22:45:54+00:00",
+      "first_seen_at": "2026-12-12T22:45:07+00:00",
+      "google_date": "vor 42 Minuten",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
+      "title": "God's Eye View on RepoCloud, Live Spatial Intelligence ...",
+      "url": "https://repocloud.io/details/gods-eye-view/"
+    },
+    "https://repocloud.io/details/social-analyzer/": {
+      "delivered_at": "2026-12-12T22:45:54+00:00",
+      "first_seen_at": "2026-12-12T22:45:07+00:00",
+      "google_date": "vor 20 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
+      "title": "Social Analyzer - OSINT Profile Discovery",
+      "url": "https://repocloud.io/details/social-analyzer/"
     },
     "https://research-ideas.org/idea?id=1128": {
       "delivered_at": "2026-12-09T21:46:08+00:00",
@@ -1773,6 +1818,15 @@
       "title": "Why do people blame the underlying tech when their real ...",
       "url": "https://www.reddit.com/r/antiai/comments/1y86j37/why_do_people_blame_the_underlying_tech_when/"
     },
+    "https://www.researchgate.net/figure/Global-network-wide-element-wise-max-th-th-L-error-and-exact-argmax-locations_tbl1_419056884": {
+      "delivered_at": "2026-12-12T22:45:54+00:00",
+      "first_seen_at": "2026-12-12T22:45:07+00:00",
+      "google_date": "vor 14 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... pythia-14m (Attack Seed 1 vs. Attack Seed 2). from publication: Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia",
+      "title": "Global network-wide element-wise max | ˆ θ − θ| (L ∞ error ...",
+      "url": "https://www.researchgate.net/figure/Global-network-wide-element-wise-max-th-th-L-error-and-exact-argmax-locations_tbl1_419056884"
+    },
     "https://www.researchgate.net/figure/Joint-emergence-of-massive-activations-region-migration-and-adversarial-robustness_fig1_418353524": {
       "delivered_at": "2026-11-30T19:45:23+00:00",
       "first_seen_at": "2026-11-30T19:44:56+00:00",
@@ -2041,56 +2095,7 @@
     "Überlappung/Nachholen: 4 Tage: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten"
   ],
   "last_success_at": "2026-12-10T23:35:11+00:00",
-  "pending": {
-    "https://arxiv.org/abs/2612.14880v1": {
-      "first_seen_at": "2026-12-12T22:45:07+00:00",
-      "google_date": "vor 3 Tagen",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "On the standard benchmarks it outperforms Pythia-410m except on HellaSwag and falls below the three Qwen models on all of them; compared with Salamandra-2B it ...",
-      "title": "1Introduction",
-      "url": "https://arxiv.org/abs/2612.14880v1"
-    },
-    "https://manpla.net/papers": {
-      "first_seen_at": "2026-12-12T22:45:07+00:00",
-      "google_date": "vor 23 Stunden",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "Las lecturas confirmatorias se fijaron antes de sus medidas. La versión 1.0 (Pythia-410M y un ViT-B/16 afinado) es la del contraste de 44 imágenes de 5.000.",
-      "title": "Investigación y publicaciones – ManPla.net",
-      "url": "https://manpla.net/papers"
-    },
-    "https://pirateface.co/zh/EleutherAI/pythia-1b-deduped": {
-      "first_seen_at": "2026-12-12T22:45:07+00:00",
-      "google_date": "vor 18 Stunden",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "通过磁力链接下载EleutherAI/pythia-1b-deduped：3.9 GiB safetensors，apache-2.0 许可证。当前3 个做种者。",
-      "title": "EleutherAI/pythia-1b-deduped 磁力下载· Pirate Face",
-      "url": "https://pirateface.co/zh/EleutherAI/pythia-1b-deduped"
-    },
-    "https://repocloud.io/details/gods-eye-view/": {
-      "first_seen_at": "2026-12-12T22:45:07+00:00",
-      "google_date": "vor 42 Minuten",
-      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
-      "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
-      "title": "God's Eye View on RepoCloud, Live Spatial Intelligence ...",
-      "url": "https://repocloud.io/details/gods-eye-view/"
-    },
-    "https://repocloud.io/details/social-analyzer/": {
-      "first_seen_at": "2026-12-12T22:45:07+00:00",
-      "google_date": "vor 20 Stunden",
-      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
-      "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
-      "title": "Social Analyzer - OSINT Profile Discovery",
-      "url": "https://repocloud.io/details/social-analyzer/"
-    },
-    "https://www.researchgate.net/figure/Global-network-wide-element-wise-max-th-th-L-error-and-exact-argmax-locations_tbl1_419056884": {
-      "first_seen_at": "2026-12-12T22:45:07+00:00",
-      "google_date": "vor 14 Stunden",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "... pythia-14m (Attack Seed 1 vs. Attack Seed 2). from publication: Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia",
-      "title": "Global network-wide element-wise max | ˆ θ − θ| (L ∞ error ...",
-      "url": "https://www.researchgate.net/figure/Global-network-wide-element-wise-max-th-th-L-error-and-exact-argmax-locations_tbl1_419056884"
-    }
-  },
+  "pending": {},
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
