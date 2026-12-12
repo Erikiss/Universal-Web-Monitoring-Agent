@@ -1,0 +1,903 @@
+{
+  "https://arxiv.org/abs/2611.04268": {
+    "authors": [
+      "Zhuoran Zheng",
+      "Doubao"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-03",
+    "summary": "Can an LLM directly edit the weights of a diffusion-based image-restoration model to \\emph{improve} restoration quality---without gradients, paired data, or fine-tuning? Recent experiments show frontier LLMs can fix structural bugs by modifying as little as \\(0.016\\%\\) of parameters, but cannot instill new capabilities. We ask whether weight-space programming (WSP) can move from \\emph{debugging} to \\emph{improvement} in the precise-regression setting of image restoration (deblurring, super-resolution, denoising, inpainting). Restoration diffusion UNets present a middle ground: low-level signal",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming for Improving Image-Restoration Diffusion Models: Technical Conjectures and a Recursive Improvement Loop"
+  },
+  "https://arxiv.org/abs/2611.05341": {
+    "authors": [
+      "Humza Nusrat",
+      "Omar Nusrat"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-03",
+    "summary": "Machine learning models in radiotherapy are commissioned by testing them on cases with known answers, which may not reveal a shortcut that the test cases share with the training data. Frontier language models have recently been reported to read and write the raw weights of small neural networks, an ability called weight-space programming. The purpose of this study was to determine whether such a model, given only a clinical protocol and a network's weights, can audit and repair the network. Networks with 433 to 4,801 parameters were trained to screen head-and-neck planning requests against fou",
+    "term": "weight-space programming",
+    "title": "Weight-space programming for auditing clinical decision networks"
+  },
+  "https://arxiv.org/abs/2611.07319": {
+    "authors": [
+      "Mengran Li",
+      "Bo Li",
+      "Weijing Zhao",
+      "Chengyang Zhang",
+      "Boyu Zhang"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-05",
+    "summary": "Scientific predictors guide costly experiments, yet returned measurements often reveal errors that matter for subsequent experimental choices. WeightLoop turns this feedback into persistent model updates through a reusable Weight-Space Programming (WSP) editor. We use GPT-6 Astra and DeepSeek to construct update programs from the scientific objective, model computation and editable parameters. These programs use accumulated measurements to estimate parameter corrections, validate them on feedback and save accepted changes in the original model. With identical feedback and writable parameters, ",
+    "term": "weight-space programming",
+    "title": "WeightLoop: Weight-Space Programming with Experimental Feedback"
+  },
+  "https://arxiv.org/abs/2611.08070": {
+    "authors": [
+      "Nazmus Sakib Ahmed"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-05",
+    "summary": "Large language models (LLMs) have recently been reported to read and write the raw weights of neural networks directly, a capability termed weight-space programming. We ask whether the reading side of this capability reflects reasoning about weight flows or a combination of local arithmetic at the network's edges and memorized priors over public datasets. We test Claude Opus 5.5 on small convolutional networks of about 125,000 parameters trained on five image datasets, providing every weight as plain text with no tools, no forward passes, and no dataset or class names. The model performs accur",
+    "term": "weight-space programming",
+    "title": "Can an LLM Actually Reason and Program about Neural Network's Weights or is it just memorization on steroids? Exploring \"Weight-Space Programming\""
+  },
+  "https://arxiv.org/abs/2611.09271": {
+    "authors": [
+      "Eduardo C. Garrido-Merchán"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-06",
+    "summary": "Weight-space programming sets every weight of a feed-forward network by hand, from an explicit specification of the desired computation, with no gradient descent and no training data anywhere in the construction. We ask how far a large language model can carry this practice, zero-shot, across games of deliberately increasing difficulty. We design a four-rung ladder (Nim, tic-tac-toe, two sizes of Connect Four, and a chess endgame) spanning four axes of difficulty, and build a second, independent network at each rung, using a structurally unrelated game at matched difficulty, to separate what a",
+    "term": "weight-space programming",
+    "title": "Zero-Shot Weight-Space Programming Across a Difficulty-Graded Ladder of Two-Player Games"
+  },
+  "https://arxiv.org/abs/2611.09376": {
+    "authors": [
+      "Jusheng Zhang",
+      "Keze Wang",
+      "Liang Lin"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-06",
+    "summary": "A language model can repair a robot policy's lexical instruction grounding by editing just 65 token-embedding rows. We bring weight-space programming to robot foundation policies: GPT-6 Astra reads weights and uses a CPU workspace and budgeted simulator feedback, without gradient updates or new demonstrations. Three independent sessions on $π_{0.5}$ all improve success on 765 held-out paraphrases; the best raises success from 86.3\\% to 92.0\\% (48 repairs, four regressions; exact paired $p=1.31\\times10^{-10}$). Among the 335 instructions containing edited tokens, success rises from 74.3\\% to 87",
+    "term": "weight-space programming",
+    "title": "Can LLMs Debug Robots by Editing Their Weights?"
+  },
+  "https://arxiv.org/abs/2611.09382": {
+    "authors": [
+      "Junru Hu",
+      "Cheng Tang",
+      "Wei Li",
+      "Hongze Zhu",
+      "Chun-Mei Feng"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-06",
+    "summary": "Weight-Space Programming (WSP) enables reasoning agents to directly inspect and modify neural network parameters, offering an alternative to gradient-based model adaptation. However, its capabilities, cross-task generalization, and practical limitations remain insufficiently understood. We systematically investigate WSP through 16 editing trajectories across seven benchmarks and two model scales (Qwen3.5-0.8B and Qwen3.5-9B). Our findings reveal three key insights. First, WSP can achieve substantial performance gains through highly localized interventions. On full held-out evaluations, accurac",
+    "term": "weight-space programming",
+    "title": "Exploring Weight-Space Programming: Capabilities, Generalization, and Limitations"
+  },
+  "https://arxiv.org/abs/2611.09559": {
+    "authors": [
+      "Renan Butkeraites"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-06",
+    "summary": "This paper was generated by an AI model (Claude Opus 5.5, Anthropic) under the author's direction; all results come from computations run on the author's machine, and every reference was checked. Weight-space programming (WSP) is the idea that a large language model (LLM) can write the weights of a small neural network directly, guided only by reading forward-pass outputs, with no gradient training. We test whether WSP can improve exact operations research algorithms where they rely on cheap scoring rules. In four studies, an LLM wrote small multilayer perceptrons that (i) select arcs, labels ",
+    "term": "weight-space programming",
+    "title": "Can a Language Model Write the Weights? An Empirical Study of LLM-Written Scoring Networks for Column Generation and MILP Branching, with a Bus-Driver Scheduling Application"
+  },
+  "https://arxiv.org/abs/2611.11537": {
+    "authors": [
+      "Debarshi Kundu",
+      "Swaroop Ghosh",
+      "Vasant G Honavar"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-08",
+    "summary": "Variational quantum algorithms (VQAs) optimize circuit angles through repeated quantum-device evaluations, often facing vanishing gradients and high optimization costs. We ask whether a large language model (LLM) can write these angles directly. Extending *weight-space programming* from classical networks to quantum circuits, we provide a frontier LLM (\\gpt) with the problem, circuit, and gate conventions. Its angles are executed exactly as written, without returning losses, gradients, or accuracy feedback. Across 139 requests, we test handwritten-digit classification, VQE ground-state estimat",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming of Variational Quantum Circuits: Large Language Models Write Quantum Circuit Parameters Without an Optimizer"
+  },
+  "https://arxiv.org/abs/2611.11604": {
+    "authors": [
+      "Dennis Gross"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-08",
+    "summary": "Large language models (LLMs) can write the weights of small neural networks directly, without gradient descent. This weight-space programming creates policies for sequential decision-making from a task description alone, but nothing guarantees that a written policy behaves as intended. We combine weight-space programming with probabilistic model checking. Given an environment modeled as a Markov decision process and a requirement in probabilistic computation tree logic (PCTL), an LLM writes all weights of a policy network, optionally repairs them on a dataset of optimal actions, and receives m",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming of Policies and Their Verification via Model Checking"
+  },
+  "https://arxiv.org/abs/2611.12066": {
+    "authors": [
+      "Maximilian Lindholz",
+      "Richard Ruppel",
+      "Annette Milnik",
+      "Sebastian Halskov",
+      "Semil Eminovic"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-09",
+    "summary": "Can a large language model (LLM) write the parameters of a medical image classifier from medical knowledge alone, without any training data? Such classifiers normally require labelled images, which are costly and often unavailable. We investigate this question through weight-space programming (WSP), in which an LLM writes or adapts the weights and biases of a neural network directly, without optimisation on training data. Claude Opus 5.5 and GPT-6 Astra each generate the parameters of a small LeNet-style CNN in a single reply, without tool use and without access to any image. We compare these ",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming for Medical Imaging: Do We Still Need Training Data?"
+  },
+  "https://arxiv.org/abs/2611.12954": {
+    "authors": [
+      "Shogo Sato",
+      "Tomoyasu Shimada",
+      "Kazuhiko Murasaki",
+      "Takashi Sano"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-07",
+    "summary": "Recent advances in large language models (LLMs) have enabled weight-space programming (WSP), which directly generates neural network weights without gradient-based optimization. However, extending WSP to physical problems remains challenging, particularly in achieving both solution accuracy and physical consistency. In this paper, we propose Physics2Weight (PtW), a framework that extends WSP to solving partial differential equations by directly generating neural network weights and editing architectures based on governing equations and initial and boundary conditions. PtW introduces physics-co",
+    "term": "weight-space programming",
+    "title": "Physics2Weight: Direct Neural Network Architecture and Weight Generation from Physical Laws Using Large Language Models"
+  },
+  "https://arxiv.org/abs/2611.13758": {
+    "authors": [
+      "Dara Varam",
+      "Taraneh Aminosharieh Najafi",
+      "David Atienza"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-10",
+    "summary": "Weight-space programming allows language models to read a trained neural network's weights and edit them. This opens the door to ``training'' by reasoning rather than through gradient descent. Prior work has demonstrated its functionality and promise for game-playing networks and fixing specific failures in language models, even extending to diffusion models. In this work, we present its applicability to models trained on biosignal data, specifically EEG and ECG data. We show that frontier models are not only able to debug specific faults planted in biosignal-based models without being told wh",
+    "term": "weight-space programming",
+    "title": "Mixed Signals: Weight-Space Programming for EEG and ECG"
+  },
+  "https://arxiv.org/abs/2611.14210": {
+    "authors": [
+      "Hadi Salloum",
+      "Ammar Ali"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-10",
+    "summary": "Weight-space programming, introduced in recent MIT work by Takehi et al., enables a frontier LLM agent to read a network's weights and write a repair. Their GPT-6 Astra agent corrected the reasoning loops of Qwen3.5-0.8B without gradients, using 158 agent turns, 89.7 million tokens, and 50 forward-pass requests. Our method, Tree-Ising, casts this repair as a sparse discrete optimization problem over the model's own BF16 weights. Forward statistics define an objective that weakens a loop direction, strengthens a concluding direction, and preserves the layer's output on productive tokens. Within",
+    "term": "weight-space programming",
+    "title": "Tree-Ising: Repairing Language Models with Bit-Level Ising Edits"
+  },
+  "https://arxiv.org/abs/2611.16981": {
+    "authors": [
+      "Jens Lehmann"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-12",
+    "summary": "Weight-space programming (WSP) uses language models to construct neural network weights without training. We test whether known game mechanics can be compiled into compact agents that generalise to held-out levels, renderings and start states within a game family. Writers receive simulator source with held-out level data removed for 20 privately authored, unpublished ARC-AGI-3-style game families. With a fixed 57k-parameter recurrent architecture, the strongest writer reaches 56% held-out-level success with feedback, while the four main writers' Python players reach 97-100%. An exploratory fre",
+    "term": "weight-space programming",
+    "title": "Compiling Known Rules into Compact Neural Agents: Weight-Space Programming on Unseen Games"
+  },
+  "https://arxiv.org/abs/2611.17395": {
+    "authors": [
+      "Zhaojia Wang",
+      "Jiucui Lu",
+      "Zheng Li"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-12",
+    "summary": "Recent advances in weight-space programming (WSP) have demonstrated that large language models (LLMs) can directly inspect and modify neural network weights without conventional gradient-based training. While this capability opens new possibilities for model improvement, it also raises an important security question: Can LLMs exploit weight-space programming to inject backdoors into neural networks? To answer this question, we present an empirical security study of LLM-driven weight-space programming for backdoor injection. Specifically, we investigate whether general-purpose LLMs can directly",
+    "term": "weight-space programming",
+    "title": "Can LLMs Write Backdoors? An Empirical Security Study of Weight-Space Programming"
+  },
+  "https://arxiv.org/abs/2611.18114": {
+    "authors": [
+      "Yash Mehta",
+      "Chandan Singh",
+      "Weijia Xu",
+      "Richard J. Antonello",
+      "Adeen Flinker"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-13",
+    "summary": "Neural networks are powerful predictors, yet their opacity limits their usefulness in science, where the goal is explanation rather than mere prediction. In neuroscience, for example, deep encoding models accurately predict brain activity in response to natural stimuli, but struggle to reveal which stimulus features drive those predictions. Here we introduce interpretable weight-space programming (iWSP), a method in which an LLM agent iteratively builds interpretable models by explicitly programming their weights and features in code, without gradient-based training (backpropagation). Without ",
+    "term": "weight-space programming",
+    "title": "Interpretable weight-space programming builds transparent transformers and brain encoding models"
+  },
+  "https://arxiv.org/abs/2611.18553": {
+    "authors": [
+      "Aayush Marasini",
+      "Barsat Khadka",
+      "Nick Rahimi"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-13",
+    "summary": "Recent work shows that large language models (LLMs) can operate directly on the parameters of other neural networks. They can read what a network was trained to do, fix a network that fails, and write working networks from scratch, all without gradient descent. This capability has been termed Weight-Space Programming (WSP). Exploring this new paradigm systematically requires a robust benchmark. We introduce WEIGHTBENCH, a benchmark that evaluates LLMs of increasing capability on 42 WSP tasks across five tracks: reading, fixing and writing weights, recognizing edits that are impossible, and dat",
+    "term": "weight-space programming",
+    "title": "WeightBench: Evaluating Language Models as Weight-Space Programmers"
+  },
+  "https://arxiv.org/abs/2611.18690": {
+    "authors": [
+      "Chenzhi Zheng",
+      "Zhuoran Zheng"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-03",
+    "summary": "Diffusion models for image super-resolution can recover scene content while producing distracting artifacts or unbalanced colors. We study whether a large language model (LLM) can improve perceptual quality by editing a small subset of existing U-Net weights without a clean reference image. The proposed framework provides the editor with architecture code, selected weights, activation summaries, and sampling previews. It permits up to 1,020 candidate trials while limiting accepted changes to three layers and fewer than 0.1\\% of model parameters. The evaluation protocol uses ResShift, SinSR, an",
+    "term": "weight-space programming",
+    "title": "Perceptual Weight Space Programming for Diffusion Super-Resolution"
+  },
+  "https://arxiv.org/abs/2611.19292": {
+    "authors": [
+      "Eduardo C. Garrido-Merchán"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-14",
+    "summary": "Weight-space programming fixes every parameter of a feed-forward network by hand, with no gradient descent anywhere in the construction. Every demonstration so far starts from a target function handed to the model as a rule system, making it a compilation problem. A supervised dataset withholds that specification, so the procedure must do the statistical inference itself and then express the result in the parameterisation it was given. We ask whether a large language model can do both. It is shown a small dataset in full, with the architecture of a feed-forward network, and writes out every we",
+    "term": "weight-space programming",
+    "title": "Zero-Shot Weight-Space Programming for Prediction and Classification of Target Variables in Structured Datasets"
+  },
+  "https://arxiv.org/abs/2611.20174": {
+    "authors": [
+      "Shi Bin Hoo",
+      "Magnus Buehler",
+      "Omar Swelam",
+      "Frank Hutter",
+      "Lennart Purucker"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-15",
+    "summary": "Neural networks are typically programmed through optimization, rather than by explicitly specifying their computations. Recent work on weight-space programming suggests that large language models (LLMs) can instead reason about and manipulate neural-network weights directly. In this work, we show that LLMs can directly program statistical computations in tabular foundation models (TFMs), whose parameters enable inference across different datasets. We investigate three complementary settings using GPT-6 Astra, without gradient-based optimization. First, Astra directly programs nanoTabPFN from z",
+    "term": "weight-space programming",
+    "title": "Weights & Caches: LLMs Can Program Tabular Foundation Models"
+  },
+  "https://arxiv.org/abs/2611.20566": {
+    "authors": [
+      "Makoto Sato"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-16",
+    "summary": "Weight-space programming allows a language model to edit another model's weights without gradient-based training. We used Claude Opus 5.5 to edit Qwen3.5-0.8B and investigated how the edits changed its use of Python on computational biology problems. We compared four initial edited checkpoints with the original model on 50 test problems across three test seeds, yielding 600 paired evaluations. Strictly correct answers increased from 44 to 77, and technically correct answers, which included correct final values rejected for formatting, increased from 64 to 100. Repeated Python calls decreased f",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming Changes How an LLM Uses Python for Computational Biology"
+  },
+  "https://arxiv.org/abs/2611.20953": {
+    "authors": [
+      "Subham Kundu"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-16",
+    "summary": "Takehi et al. (2026) report that GPT-6 Astra, given the weights of small neural networks as text, can say what they were trained to do, repair them, and write new ones without training. I re-ran the core of that study with Claude Opus 5.5 in ten pre-registered experiments, with untrained-network and permutation controls and hand audits of every sandboxed code cell. Reading was mixed: Claude named 3 of 4 Atari games from policy weights and found the measured copying heads in 15/15 character-LM runs, but its answers about training data often followed priors. Unlike the original, it identified a ",
+    "term": "weight-space programming",
+    "title": "Same Fix, Different Weights: Replicating Weight-Space Programming with Claude"
+  },
+  "https://arxiv.org/abs/2611.21432": {
+    "authors": [
+      "Matteo Fischetti"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-16",
+    "summary": "Weight-space programming removes the thinking loops of a small reasoning model by a rank-one edit W' = W + u v^T of an MLP output matrix, where u is a loop direction and v is the solution of a sparse Linear Program (LP) over the neuron activations. We investigate whether the LP is needed. We replace it by a sort: we take the 8 neurons whose activation has the smallest coefficient of variation, and give them equal shares of the push that the LP solution realizes. On Qwen3.5-0.8B the sorted edit scores 67.0% on 1000 problems (MATH-500 and GSM8K) against 67.4% for the LP edit and 9.5% for the une",
+    "term": "weight-space programming",
+    "title": "Just sort it! A note on the LP behind rank-one anti-loop edits"
+  },
+  "https://arxiv.org/abs/2611.21449": {
+    "authors": [
+      "Roksana Goworek",
+      "Alexander Hickey",
+      "Federico Nanni",
+      "Martin O'Reilly"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-16",
+    "summary": "Researchers at MIT recently reported that GPT-6 Astra, a frontier large language model (LLM), can write the weights of small neural networks directly in a single reply, and can read the raw weights of small networks to say what they were trained to do. In a three-day sprint, we replicated and extended these results. Our four findings: (1) Writing weights reproduces. Astra's networks for the game Breakout scored 514, 550 and 307 (versus MIT's 517), and scored just as well on two modified versions of Breakout. Claude Opus 5.5 can also write working networks, but often runs out of output tokens. ",
+    "term": "weight-space programming",
+    "title": "Replicating and Extending Weight-Space Programming: Frontier LLMs Compile Programs into Weights and Read Input Layers"
+  },
+  "https://arxiv.org/abs/2611.21958": {
+    "authors": [
+      "Timo Oksanen"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-16",
+    "summary": "Weight-space programming is a process where a large language model reads and writes the weights of a neural network directly, guided by a natural language specification, without an optimiser or gradient descent. This study applies it to automatic tractor guidance, where a 253-parameter neural network steers along paths of lines and arcs and must be adapted when the machine changes, such as a slower steering actuator. GPT-6 Astra and Claude Fable 5.1 (also 5.2) edited the network for our research tractor using a small budget of simulated evaluations to repair a network trained for another tract",
+    "term": "weight-space programming",
+    "title": "Weight-space programming for tractor guidance controller: large language models natively write neural network weights that steer a real tractor"
+  },
+  "https://arxiv.org/abs/2611.22013": {
+    "authors": [
+      "Sk Md Ahnaf Akif Alvi",
+      "Raymundo Arróyave"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-17",
+    "summary": "A materials discovery campaign often begins with almost no measurements of the property it is searching for, and the models that rank candidates or screen the output of a generator then have to be built from those first few labels. Following recent work on weight-space programming, in which a language model writes the weights of a small network directly as text, we show that a general-purpose model, given the task in words, the names of the inputs and a network of 16 hidden units with every weight set to zero, can provide this starting point by filling in all of the weights from what it has le",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming for Materials Science"
+  },
+  "https://arxiv.org/abs/2611.22055": {
+    "authors": [
+      "Hyunjong Ok",
+      "Jaeho Lee"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-17",
+    "summary": "Standard neural architectures such as the Transformer were chosen because they train well with gradient descent and run fast on GPUs. In weight-space programming, a large language model (LLM) writes target weights by hand without gradient-based training, so those reasons no longer apply. Should we keep the Transformer? Given minimal guidance, ten labeled examples, and a sandbox, mainly on multiple-choice questions, we task three frontier LLMs with either generating the weights of a fixed architecture or designing the architecture themselves. When free to design, all three compile plain-text fa",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming Doesn't Need Transformers"
+  },
+  "https://arxiv.org/abs/2611.22228": {
+    "authors": [
+      "Zitian Gao",
+      "Jingyi Xu",
+      "Ziqi Han",
+      "Chengkai Lei",
+      "Ye Liu"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-17",
+    "summary": "Weight-space programming (WSP) lets a language model construct executable weight updates for another network. We study diffusion concept editing through an interface in which programs define training contexts, preservation constraints and update directions, while a shared numerical fitter selects their coefficients. We compare generated programs with published editors, a shared-panel hand-written baseline and budget-matched search over conventional edits on 24 TIMED test edits for Stable Diffusion 1.4. The preregistered rewrite pipeline shows no advantage over the strong baseline. In an explor",
+    "term": "weight-space programming",
+    "title": "What Does Weight-Space Programming Add to Diffusion Editing? Program Construction versus Score-Guided Refinement"
+  },
+  "https://arxiv.org/abs/2611.23615": {
+    "authors": [
+      "Avinash Goutham Aluguvelly"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-17",
+    "summary": "In weight-space programming, a language model edits a network's weights directly, without gradients. We ask what a successful repair of this kind relies on. We plant faults in the weights of two vision-language models, SmolVLM-256M and LFM2-VL-450M, and check each edit made by a coding agent against the original weights. Without being told where to look, the agent finds rescaled projector rows and noise in the vision encoder, infers the unknown scale factors, and returns most or all of the rescaled weights to their exact original values and accuracy to near its original level. These repairs de",
+    "term": "weight-space programming",
+    "title": "Weight Space Programming for Vision Language Model Repair"
+  },
+  "https://arxiv.org/abs/2611.24330": {
+    "authors": [
+      "Kai Yi Ji"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-18",
+    "summary": "We investigate whether a weight edit can alter how a model trades off honoring a commitment against benefiting more people. In a concept-supervised text model, we alter fitted choice weights so that the benefit required to override a formal pledge is larger than for an ordinary promise. Across six independently trained text readers, the edit selects the larger group in both orders on 100% of targeted ordinary conflicts and 83.3% of targeted formal conflicts. It preserves the source model's success rates on smaller conflicts and its factual accuracy. The remaining formal-conflict failures coinc",
+    "term": "weight-space programming",
+    "title": "Can Weight-Space Programming Alter Learned Ethical Priorities?"
+  },
+  "https://arxiv.org/abs/2611.25476": {
+    "authors": [
+      "Bo Li",
+      "Taoyong Cui",
+      "Bob Zhang",
+      "Mengran Li",
+      "Chengyang Zhang"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-19",
+    "summary": "Neural networks encode learned capabilities in their weights, yet extending those capabilities with explicit task knowledge remains a fundamental challenge. Here we show that Weight-Space Programming (WSP), in which executable programs read, construct or modify a network's weights directly, can install new capabilities within trained neural networks. WeightCode, a WSP framework, uses a frozen language model to write executable weight programs that install new computations into trained neural networks using task knowledge and their existing weights, without gradient-based training. Once install",
+    "term": "weight-space programming",
+    "title": "WeightCode: Installing New Capabilities into Neural Networks via Weight-Space Programming"
+  },
+  "https://arxiv.org/abs/2611.26408": {
+    "authors": [
+      "Timo Ropinski",
+      "Sebastian Kranz"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-19",
+    "summary": "It has been demonstrated that, in certain settings, large language models can perform weight-space programming to directly modify the weights of neural networks. However, it is unknown how dedicated training of these networks can contribute to the successes of weight-space programming. We present a benchmark of LLM-driven weight-space programming on vision models, in which five LLMs edit convolutional networks and vision transformers on relabeling and error-correction tasks on Waterbirds, CIFAR-100, PACS and Entity-30. We report more than 2,600 such edit processes, whereby each edit is scored ",
+    "term": "weight-space programming",
+    "title": "Training Vision Models for LLM-Driven Weight-Space Programming"
+  },
+  "https://arxiv.org/abs/2611.26841": {
+    "authors": [
+      "Konstantinos Skianis",
+      "Aristidis Likas"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-19",
+    "summary": "Weight-space programming is a frontier language model's recently reported ability to read another network's weights and edit them without gradient descent. We investigate how examples can provide a weight update so that a weaker language model performs the task with nothing in the prompt, and study what the updates are. Our experiments cover six tasks, four frontier editors and three families of weaker language models, without the editors being told anything about in-context learning (ICL). In most runs, the editors measure the ICL task vector, the shift the examples cause in the residual stre",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming Writes In-Context Learning and Matches Fine-Tuning in Language Models"
+  },
+  "https://arxiv.org/abs/2611.27079": {
+    "authors": [
+      "Raphaël Bonnet-Guerrini",
+      "Johann Ioannou-Nikolaides",
+      "Troels Petersen"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-20",
+    "summary": "We demonstrate that weight-space programming and edits guided by sparse autoencoders can remove unwanted aspects of a particle-physics foundation model through direct edits to its weights. In a foundation model trained on jets, we observe that adding a single soft neutral particle causes large changes in jet classification, violating infrared safety. We locate the responsible attention heads with mechanistic analysis and trace the flaw's origin to pretraining on datasets with different reconstruction thresholds. We then propose two targeted approaches to repair the flaw: by removing three late",
+    "term": "weight-space programming",
+    "title": "Weight-space programming and mechanistic interpretability for model editing in particle physics"
+  },
+  "https://arxiv.org/abs/2611.27089": {
+    "authors": [
+      "Yalin Yang",
+      "Xiao Huang",
+      "Yanan Wu",
+      "Hao Yang",
+      "Ryan Zhenqi Zhou"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-20",
+    "summary": "Weight-space programming lets a language model inspect and edit another model's weights, offering an alternative to gradient-based adaptation. We evaluated both approaches using Qwen3.5-0.8B on a fixed reference-frame task (128 items), StepGame (200 items), and two untrained distance-comparison tasks. With thinking enabled, the public patch (p50c) raised mean accuracy from 0.0% to 22.1% on the reference-frame task and from 19.2% to 33.7% on StepGame across three sampling seeds. Randomly permuting its weight change removed the gain. Further closed-form edits did not improve on p50c, whereas a r",
+    "term": "weight-space programming",
+    "title": "Writing Weights or Training Them? Spatial Reasoning through Weight-Space Programming and Low-Rank Adaptation"
+  },
+  "https://arxiv.org/abs/2611.27425": {
+    "authors": [
+      "Ahaan Dabholkar",
+      "Harshvardhan Patel",
+      "Michalis Polychronakis",
+      "Saurabh Bagchi"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-20",
+    "summary": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gradient-based optimization. This capability, termed weight-space programming (WSP), has been used to improve model performance on math reasoning, medical QA and other benchmarks. We propose TrojanMaxxing, a novel strategy to backdoor vision-language models (VLMs), by reframing it as a WSP task. We use Claude Opus 5.5 and Mythos 5.2 agents to",
+    "term": "weight-space programming",
+    "title": "TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming"
+  },
+  "https://arxiv.org/abs/2611.27920": {
+    "authors": [
+      "Xuyang Liu",
+      "Zhiwei Xu",
+      "Zirui Li",
+      "Jiabao Gao",
+      "Xiaolin Peng"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-20",
+    "summary": "Neural network weights are usually treated as opaque artifacts of gradient descent. Recent work on weight space programming, however, suggests that large language models can inspect and rewrite another network's parameters directly. In this paper, we ask whether a general language model can turn a natural language backdoor specification into persistent, selective weight edits on its own, without gradient training, target-layer hints, external corpora, or a prescribed editing formula. Using DeepSeek Flash at low reasoning effort inside a restricted workspace that blocks local CPU simulation, we",
+    "term": "weight-space programming",
+    "title": "Autonomous Parameter Surgery: How LLMs Implant Selective Backdoors into Language Models"
+  },
+  "https://arxiv.org/abs/2611.28781": {
+    "authors": [
+      "Zhuangzi Li",
+      "Shilv Cai",
+      "Haihong Xiao",
+      "Zhiyi Pan",
+      "Jian Jin"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-21",
+    "summary": "Language-model agents can read and edit the weights of a network directly, without gradients. Demonstrations of this ability do not say what it is worth: wherever the defect is known in advance a fixed program can do the same, and an agent that repairs faults is of little use if it also edits models that were fine. We study both questions in a setting where the right answer is known. A vision model is broken by an invertible structured fault of the kind that arises when a model is moved between systems, in its preprocessing, its stored weights or its output convention, and a solver that may on",
+    "term": "weight-space programming",
+    "title": "Where Does Weight-Space Programming Help in Repairing Vision Models?"
+  },
+  "https://arxiv.org/abs/2611.28833": {
+    "authors": [
+      "Guoming Ling",
+      "Shanshan Zhong",
+      "Kaixuan Zhang",
+      "Zhongzhan Huang"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-21",
+    "summary": "Frontier language models can now read and edit the weights of a neural network much like code and thereby improve a small model, an approach known as Weight-Space Programming (WSP). We further explore applying WSP to a language model itself, which we call Self-WSP. Specifically, Qwen3.5-0.8B reads its own weights, proposes an edit, and then continues with the edited weights as both problem solver and editor. We find many cases of genuine self-improvement. Self-edits can raise GSM8K accuracy from 11.8% to 62.2% and MATH500 accuracy from 7.0% to 32.2%, sometimes by changing only 16 parameters, a",
+    "term": "weight-space programming",
+    "title": "Self-WSP: Can Language Models Improve Themselves Through Weight-Space Programming?"
+  },
+  "https://arxiv.org/abs/2611.29455": {
+    "authors": [
+      "Firoj Paudel"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-22",
+    "summary": "This paper presents PAWP-TTS, a compact non-autoregressive text-to-speech system for English, Nepali, and English-Nepali code-mixed speech at 24 kHz, with no language model at inference. Deterministic pronunciation knowledge lives in a rule- and lexicon-based bilingual frontend that preserves native Nepali contrasts and avoids Hindi phonology, so the network only models acoustics. Counting every learned inference tensor, including the waveform decoder, PAWP-1.5M (1,490,390 parameters, 5.98 MB) reaches 1.50% English and 1.75% Nepali character error rate under a single ASR recognizer, and 5.04% ",
+    "term": "weight-space programming",
+    "title": "PAWP-TTS: Phoneme-Aware Weight Programming for Compact Bilingual English-Nepali Speech Synthesis"
+  },
+  "https://arxiv.org/abs/2611.29882": {
+    "authors": [
+      "Chien-Yao Wang"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-23",
+    "summary": "Weight-Space Programming (WSP) edits network weights without backpropagation, yet directly editing converged object detectors stalls or collapses because set prediction penalizes duplicate boxes as false positives while compact parameterizations trap weights in an isotropic Euclidean minimum. We propose Inverse-Reparameterized Object-Detection WSP (IR-ODWSP), lifting detector layers via exact function-preserving operators (E, C) into decoupled moment, 2D-DCT, PCA, and Stiefel-Procrustes subspaces. Solving winner-exclusive updates and folding back (Delta Params=0%, Delta FLOPs=0%) induces an an",
+    "term": "weight-space programming",
+    "title": "Reparameterizing Your Object Detectors for Weight Space Programming"
+  },
+  "https://arxiv.org/abs/2611.31117": {
+    "authors": [
+      "Jiajun Fan",
+      "Neil He",
+      "Qinglong Zheng",
+      "Changyi Yang",
+      "Tong Wei"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-23",
+    "summary": "An embodied agent built on a language model goes to work with the weights it was given and keeps them for life. To get better, it needs more training, or reflection, memory, search or prompts that cost every step and are lost when the task changes. Editing weights by reasoning, weight-space programming, could end this, but has stayed with models that only reason or relied on a far larger commercial model. We introduce the self-upgrading embodied agent, to our knowledge the first that learns from its own experience by upgrading its own weights on the job, between its tasks, with no training, no",
+    "term": "weight-space programming",
+    "title": "Self-Upgrading Embodied Agents"
+  },
+  "https://arxiv.org/abs/2611.31233": {
+    "authors": [
+      "Hani Alomari",
+      "Md Atabuzzaman",
+      "Chris Thomas"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-23",
+    "summary": "CLIP-style dual encoders map images and text through two separate towers into a shared embedding space, where the two modalities occupy distinct regions separated by a modality gap. Retrieval fails when wrong matches, or hard negatives, outrank the correct one, and the gap is the usual suspect. Yet removing it post hoc degrades retrieval on every CLIP checkpoint we test. We introduce a paired statistic that identifies directions where the two towers agree more on hard negatives than on matched pairs. Mildly attenuating these directions improves retrieval while largely preserving the gap. We ar",
+    "term": "weight-space programming",
+    "title": "TowerBridge: Bridging the Dual-Encoder Modality Gap via Weight-Space Programming"
+  },
+  "https://arxiv.org/abs/2611.31715": {
+    "authors": [
+      "Kyle Coelho",
+      "Eugen Solowjow"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-24",
+    "summary": "This paper demonstrates an approach for correcting failures of robot foundation models (RFMs) without additional data collection, demonstrations, or training. We apply weight-space programming (WSP), in which a language-model agent directly reads and writes a neural network's parameters, to a large, pre-trained vision-language-action policy. The idea is simple: many policy failures are not random but repeatedly land in the same recognizable stuck state, so if that state is visible in the model's internal activations, a small edit could trigger a corrective movement while leaving the rest of th",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming for Targeted Repair of Robot Foundation Models"
+  },
+  "https://arxiv.org/abs/2611.33031": {
+    "authors": [
+      "Steffen Urban"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-24",
+    "summary": "We give four large language models (LLMs) of the Claude family the complete weights of a 20k-parameter CIFAR-10 CNN as text and ask them to produce a 4-bit network without tools, data or the ability to run inference. Standard round-to-nearest (RTN) quantization to 4 bit lowers the test accuracy from 81.4% to 60.4%. We design four evaluation protocols that differ in the input and task description given to the LLMs and analyze their responses. In the first two protocols the LLMs are given the float and the 4-bit RTN network and are told that the accuracy has dropped significantly. In the last tw",
+    "term": "weight-space programming",
+    "title": "Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming?"
+  },
+  "https://arxiv.org/abs/2611.33972": {
+    "authors": [
+      "Md Nasir Uddin",
+      "Musa Tur Farazi",
+      "Soumik Bhattacharjee",
+      "Tishna Sabrina",
+      "Chowdhury Mohammad Rakin Haider"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-25",
+    "summary": "Can a classifier computed in closed form on a frozen encoder match gradient fine-tuning? We present closed-form weight-space programming (WSP): a large language model (LLM), used as a design assistant, writes programs that read a frozen masked language model through cloze-style prompt templates at several layers, fit closed-form heads (shrinkage discriminant analysis, kernel ridge regression and the encoder's label-word prior) on labelled data, and select among a pool of candidate heads by cross-fitting. No gradient is computed and no encoder weight changes. We instantiate the framework on RoB",
+    "term": "weight-space programming",
+    "title": "Fine-Tuning Without Gradients? Closed-Form, LLM-Written Classifiers on a Frozen Encoder"
+  },
+  "https://arxiv.org/abs/2611.33973": {
+    "authors": [
+      "Musa Tur Farazi",
+      "Md Nasir Uddin",
+      "Soumik Bhattacharjee",
+      "Tishna Sabrina",
+      "Chowdhury Mohammad Rakin Haider"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-25",
+    "summary": "Open-weight large language models (LLMs) for register-transfer level (RTL) design are usually improved by fine-tuning on curated Verilog corpora, which needs large sets of verified designs and GPU training. We present Kolpona, an agentic framework that improves such models without gradient training. Its first component is neuron programming, a new form of weight-space programming (WSP) that writes single neurons in closed form into the weights to remove failure habits found on practice tasks, and keeps each edit only when testbench results on fresh tasks favour it. At inference time, tool-usin",
+    "term": "weight-space programming",
+    "title": "Kolpona: An Agentic Framework with Gradient-Free Neuron Programming for RTL Generation"
+  },
+  "https://arxiv.org/abs/2611.34612": {
+    "authors": [
+      "Lin Yao"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-25",
+    "summary": "Weight-Space Programming (WSP) adapts neural weights without backpropagation via scripts authored by large language models (LLMs), often causing multi-turn debugging and zero-score failures. How much of WSP requires an LLM, and how much reduces to closed-form linear algebra? We formalize Forward Weight-Space Programming (FWSP), expressing diverse neural editing problems as retention-protected analytic weight-space optimization compiled directly into permanent, hook-free checkpoints; FWSP runs standalone on forward-observable edits and serves as a compilation backend for LLM planners. Under unm",
+    "term": "weight-space programming",
+    "title": "Do We Really Need an LLM for Weight-Space Programming? A Unified Forward-Only Optimization Framework and Its Capability Boundaries"
+  },
+  "https://arxiv.org/abs/2611.36676": {
+    "authors": [
+      "Pedro Moreira",
+      "Leonida Lumburovska"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-26",
+    "summary": "Large language models (LLMs) are improving rapidly and now solve increasingly complex tasks. However, much of this progress is concentrated in domains that models are explicitly trained for and tested on, such as mathematics and programming in Python and other widely used languages. On less explored tasks, such as rare programming languages, niche formats, and problems rarely seen in benchmarks, general-purpose LLMs are noticeably weaker. Weight-space programming (WSP) suggests a different route: an LLM reads and writes a neural network's weights directly, leveraging only forward passes, to ac",
+    "term": "weight-space programming",
+    "title": "How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models"
+  },
+  "https://arxiv.org/abs/2611.37841": {
+    "authors": [
+      "Ali Sharifi-Zarchi",
+      "Amir Bahmani"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-27",
+    "summary": "The surprising ability of large language models to work directly on neural network weights, known as weight-space programming, may reflect genuine generalization or familiarity with common architectures. Because prior evidence comes from a few experiments on standard designs, how far this capability extends to unfamiliar networks and tasks remains unclear. We introduce the Weight Engineering Benchmark (WEBench): 210 tasks across 56 families and 10 categories of operations for creating, modifying, and analyzing small networks, so failures cannot be blamed on scale. Each family is hardened by va",
+    "term": "weight-space programming",
+    "title": "Generalization, Explainability and Limitation of Weight-Space Programming"
+  },
+  "https://arxiv.org/abs/2611.37936": {
+    "authors": [
+      "Robin Faro",
+      "Antonio Lopardo",
+      "Andrea Miele",
+      "Aurelien Lucchi",
+      "Ilija Bogunovic"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-27",
+    "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to 230 million parameters, in which a bug-injection agent has placed two or three targeted bugs. The bugs touch at most 3% of the weights, are hard to spot, resist simple workarounds and can be reversed exactly. A solver agent receives the modif",
+    "term": "weight-space programming",
+    "title": "Bench the Weights: Can AI Agents Debug Neural Networks?"
+  },
+  "https://arxiv.org/abs/2611.38097": {
+    "authors": [
+      "Xinye Yang",
+      "Yuli Wang",
+      "Harrison Bai"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-26",
+    "summary": "Accuracy gains in reasoning can come from releasing ability a model already has or from adding problems it can newly solve; for the headline edit of weight-space programming, we find mostly release. For looping reasoning models, we introduce the beyond-reach test: it estimates the unedited model's empirical reach under eight decoding fixes and reads correct answers beyond that reach against decoding-only references, fine-tunes on the model's own answers and a distilled positive control. In the audited edit, an AI agent changed 0.016% of Qwen3.5-0.8B's weights, raising MATH-500 accuracy by a re",
+    "term": "weight-space programming",
+    "title": "Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?"
+  },
+  "https://arxiv.org/abs/2611.38350": {
+    "authors": [
+      "Rodrigo Mendoza-Smith"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-27",
+    "summary": "Recent work on weight-space programming showed that a language model can repair another model by writing a sparse patch directly into its weights. In the released example, the patch changed only 0.016% of the parameters of Qwen3.5-0.8B and raised its accuracy on MATH-500 from 7.9% to 48.1%. Such a patch invites a simple trust argument, namely that it touches few coordinates and that its benefit can be measured. We show that this argument is insufficient. We construct a patch confined to the repair's 130,188 coordinates that reproduces its large mathematical benefit, but also installs a benign,",
+    "term": "weight-space programming",
+    "title": "A Useful Weight Repair Can Carry a Second Behaviour in the Same Coordinates"
+  },
+  "https://arxiv.org/abs/2611.39858": {
+    "authors": [
+      "Khalil Hennara",
+      "Muhammad Hreden",
+      "Sara Chrouf",
+      "Safwan AlModhayan"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-29",
+    "summary": "Weight-space programming (WSP) asks a frontier language model to improve another network by editing its weights directly, with no gradients and no training loop. Its headline demonstration raised a small language model's math score several-fold, but the gain came mostly from removing reasoning loops. We test what the idea can and cannot do on a harder target: a vision-language model on six document and reasoning tasks (Arabic and English handwriting, Arabic and English document OCR, Arabic table extraction, and visual math). An agent edits the weights under a fixed budget of forward passes. Ac",
+    "term": "weight-space programming",
+    "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model"
+  },
+  "https://arxiv.org/abs/2611.40030": {
+    "authors": [
+      "Zhiyao Lin",
+      "Emily Parker",
+      "Yucheng Shen",
+      "Gabriel Adineera",
+      "Ethan Bennett"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-29",
+    "summary": "Visual token compression can remove small details or make surviving evidence difficult for a language decoder to use. Recent weight-space programming results motivate asking whether an LLM can repair such failures by editing a compressed model. We formulate this question at a fixed token count and distinguish edits before the visual bottleneck from edits downstream of an unchanged representation. For identical compressed inputs and the same question, downstream editing cannot give different answers to two images that the bottleneck has made indistinguishable. Upstream editing can change this e",
+    "term": "weight-space programming",
+    "title": "Can LLMs Recover Visual Evidence Lost to Token Compression?"
+  },
+  "https://arxiv.org/abs/2611.41264": {
+    "authors": [
+      "Benedikt Maier",
+      "Michael Spannowsky"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-30",
+    "summary": "Neural networks trained on simulated events can estimate likelihood ratios when likelihoods cannot be evaluated directly. This approach to simulation-based inference can require large, computationally expensive training samples. Even a small error that repeatedly favours one parameter value can shift the best fit when many events are combined. Inspired by recent advances in LLM-driven weight space programming, we introduce verified evolutionary functional repair (VEFR) to improve the accuracy of the fit using simulations already in hand. Gradients of the training loss guide the search for post",
+    "term": "weight-space programming",
+    "title": "Post-training weight repair for simulation-based inference"
+  },
+  "https://arxiv.org/abs/2612.01168": {
+    "authors": [
+      "Janis Zenkner",
+      "Christian Bartelt",
+      "Markus Herre",
+      "Mihail Birsan"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-12-01",
+    "summary": "Tabular foundation models (TFMs) are the most accurate tabular predictors, but they pay for this accuracy at every prediction: each query conditions on the training data again, and the data, or a cache derived from them, must ship with the model. Cheaper predictors, such as tree ensembles and distilled networks, give up accuracy, and all of them set their parameters by optimisation. We ask whether a small predictor obtained without optimisation can strike a better balance. We propose CoreTab, a weight space programming (WSP) framework in which a general-purpose large language model (LLM) agent",
+    "term": "weight-space programming",
+    "title": "Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs"
+  },
+  "https://arxiv.org/abs/2612.02295": {
+    "authors": [
+      "Rituraj Sharma",
+      "Noah Provenzano",
+      "Tu Vu"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-30",
+    "summary": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently. While parameter-efficient adaptation methods such as LoRA offer a practical way to internalize individual skills as lightweight parameter updates, these adapters are not necessarily composable---directly combining them often suffers from negative interference. We introduce SkillVec, a method for extracting skill representations from independently trained LoRA adapters that naturally support composition. Our approach expl",
+    "term": "weight space editing",
+    "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing"
+  },
+  "https://arxiv.org/abs/2612.02470": {
+    "authors": [
+      "Daanish Qureshi",
+      "Aakash Patel",
+      "Syed Asad Rizvi",
+      "David van Dijk"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-09",
+    "summary": "Weight-space programming asks a large language model (LLM) to change a network by writing its weights, with no gradients or training. Unlike traditional weight updates through optimizers and stochastic gradient descent, weight-space programming provides the potential to make directed edits to neural network weights that achieve targeted objectives such as improved performance or steerable generation. Biological domains such as transcriptomics are prime examples of where controllable generation can benefit model behavior and performance, controlling class predictions or improving performance by",
+    "term": "weight-space programming",
+    "title": "Initial Controlled Studies of Weight Space Programming in Biological Foundation Models"
+  },
+  "https://arxiv.org/abs/2612.07010": {
+    "authors": [
+      "Haonan Tong",
+      "Zheng Pan"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-12-04",
+    "summary": "Can a vision--language model improve its responses on a ten-class recognition task by changing only the ten vocabulary rows that score the class answers? We study Regularized VLM Weight-Space Programming (\\method{}), a family of supervised, forward-only edits that fit these rows from cached activations without backpropagating through the model. The routed variant fits a ridge update using label supervision and a masked view available only during fitting. The edited models generate freely from a single unmasked image. We refit per checkpoint and task using 640 labeled images per fit on SVHN, MN",
+    "term": "weight-space programming",
+    "title": "RV-WSP: Forward-Only Weight Editing for Ten-Class Visual Recognition"
+  },
+  "https://arxiv.org/abs/2612.07194": {
+    "authors": [
+      "Laven Srivastava",
+      "Harsh Nandwani"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-05",
+    "summary": "We study when frontier language models can infer network behavior from weights and improve networks through direct weight edits. We evaluate GPT-6 Astra, Claude Fable 5.1, and Kimi K3.1 Pro using controlled modifications of released networks and a suite of identification, construction, and repair tasks. Three policies that retain a released Pong network's input layer but are retrained for different objectives are identified as Pong by all three editors. Two generators that retain a circle model's input and output layers but generate square and triangle images are also misidentified. These inte",
+    "term": "weight-space programming",
+    "title": "Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights"
+  },
+  "https://arxiv.org/abs/2612.08165": {
+    "authors": [
+      "Mahd Hindi",
+      "Khaled AlHassani",
+      "Abdulla AlKaabi",
+      "Fady Alnajjar",
+      "Salah Bouktif"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-12-03",
+    "summary": "Medical image classifiers are normally trained by gradient descent on labelled data. A recent report claims that a frontier large language model (LLM) can instead write a network's weights directly, but its successes came from tasks whose rules the model can read. Whether this works on medical images, and how it compares with fair baselines, is unknown. We test it on pneumonia detection in pediatric chest X-rays, with patient-grouped splits and a held-out test collection. An LLM wrote all weights of a small CNN under five information conditions, run three times each through an API with GPT-6.2",
+    "term": "weight-space programming",
+    "title": "Can an LLM Write a Medical Classifier's Weights? A Controlled Test of Weight-Space Programming on Pediatric Chest X-rays"
+  },
+  "https://arxiv.org/abs/2612.10458": {
+    "authors": [
+      "Denis Koterov",
+      "Anukriti Singh",
+      "Kasra Torshizi",
+      "Pratap Tokekar"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-12-07",
+    "summary": "Autoresearch agents built on large language models (LLMs) improve software by proposing, testing, and merging changes to code. Recent work suggests that LLMs can also read and write neural network weights directly. We ask whether this weight-space programming extends to end-to-end robotics policies, such as Vision-Language-Action (VLA) models, where the effect of a weight change is visible through trajectories executed in a closed loop. Here, an agent must infer what happens inside the model and attribute behavioral effects to specific weight changes. We task LLM agents with directly editing t",
+    "term": "weight-space programming",
+    "title": "Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?"
+  },
+  "https://arxiv.org/abs/2612.10537": {
+    "authors": [
+      "Yucheng Yuan",
+      "Shuying Cao",
+      "Fang Wu",
+      "Shuaike Shen",
+      "Jiayuan Zhang"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-12-07",
+    "summary": "Can a language model write a working ML predictor, weight by weight, from what it knows? We introduce BioWSP, an agent harness and evaluation suite for biomedical weight-space programming (WSP). From a task card with no training examples, an agent writes every weight of a prescribed network, sees at most N aggregate development reports, and is evaluated on hidden test data. Across 74 tasks in 24 biomedical domains, models constructed by LLM agents without training examples or feedback outperform expert rules in most comparisons and match models trained on dozens to hundreds of labels per class",
+    "term": "weight-space programming",
+    "title": "BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks"
+  },
+  "https://arxiv.org/abs/2612.11187": {
+    "authors": [
+      "Xiang Zheng",
+      "Ning Xu"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-12-07",
+    "summary": "Pretrained AI weather models rival numerical weather prediction on medium-range forecasts, yet long autoregressive rollouts can drift seasonally, weaken ageostrophic circulations, damp small-scale kinetic energy, or blow up. Retraining with physical losses is costly, and gradient fine-tuning with practical short-horizon backpropagation struggles to suppress slow drift. We introduce Physics-Guided Mechanistic Weight Editing, realized by Weight-Space Programming (), a backpropagation-free framework in which LLM agents localize and repair dynamical mismatches inside frozen models. Using linear pr",
+    "term": "weight-space programming",
+    "title": "Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs"
+  },
+  "https://arxiv.org/abs/2612.11933": {
+    "authors": [
+      "Adeyinka P. Adedigba",
+      "Daison Darlan",
+      "Zikun Guo",
+      "Rammohan Mallipeddi"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-12-07",
+    "summary": "Weight-space programming instills a capability in a trained network by executing a \\emph{weight program} that reads the current weights and returns an update to the weights. Once several programs are installed, removing an earlier one becomes ill-defined: later updates were computed from weights that the removed program had edited, so subtracting its update leaves \\emph{stale} successors. We present NeuralOS, a runtime that treats a trained network as a machine hosting weight programs. NeuralOS maintains an installation log of raw updates, materializes parameters from that log, allocates funct",
+    "term": "weight-space programming",
+    "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay"
+  },
+  "https://arxiv.org/abs/2612.13763": {
+    "authors": [
+      "Xinye Yang",
+      "Yuli Wang",
+      "Harrison Bai"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-11-27",
+    "summary": "AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug effect on the question asked, yet leave it wrong where no one asked. In simulated intensive care units with known drug effects, Claude and Codex edited trained models, without gradients or the truth, to correct their predicted effects of doubling and halving insulin and norepinephrine. We scored every edit on the questions asked, unasked doses, and every model output. On doubled insulin, 2 of 23 submissions came within a tenth of the true effect by 95% interval, both Claude's on th",
+    "term": "weight-space programming",
+    "title": "Can AI Agents Repair Patient World Models?"
+  },
+  "https://arxiv.org/abs/2612.14947": {
+    "authors": [
+      "Fabian Schmeisser",
+      "Nauman Riaz",
+      "Khola Naseem",
+      "Nabeel Khalid",
+      "Andreas Dengel"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-12-09",
+    "summary": "Weight-space programming (WSP) involves the direct manipulation of neural network parameters, with large language models (LLMs) offering new possibilities for automating this process. In this work, we investigate the capabilities of current LLMs to repair neural networks without gradient-based training. We evaluate GPT-6 Astra and three open-weight LLMs on MNIST and Fashion-MNIST classifiers with deliberately introduced parameter faults and training-induced deficiencies, varying the information available to the LLMs and the parameters they are permitted to modify. Our results demonstrate that ",
+    "term": "weight-space programming",
+    "title": "From Diagnosis to Repair: An Empirical Study of Weight-Space Programming"
+  },
+  "https://arxiv.org/abs/2612.15908": {
+    "authors": [
+      "Gandharv Mahajan"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-12-09",
+    "summary": "Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. It chose what to test and when to stop within a fixed compute budget, using metered tools in a sandbox without gradients or training. The target behaviour is knowing misalignment (\"Level B\"): the ",
+    "term": "weight-space programming",
+    "title": "Can Weight-Space Programming Misalign LLMs?"
+  },
+  "https://arxiv.org/abs/2612.16238": {
+    "authors": [
+      "Changhee Cho",
+      "Donghyun Yun",
+      "Seoyoung Park",
+      "Jay-Yoon Lee"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-12-10",
+    "summary": "Scalar reward models (RMs) compress cues, such as correctness and style, into a single score. When these cues conflict, style can override correctness, causing an incorrect but polished response to outrank a correct one. Existing post-hoc corrections often require identifying and suppressing bias-related signals, potentially disrupting useful preference information. We instead use verifiable correctness supervision to strengthen correctness without explicitly targeting individual bias features. Using controlled response variants with varying styles, we propose two post-hoc interventions requir",
+    "term": "weight space editing",
+    "title": "When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models"
+  },
+  "https://arxiv.org/abs/2612.16385": {
+    "authors": [
+      "Zirui Li",
+      "Zhiqi Mao",
+      "Dongming Wu",
+      "Qihang Huang",
+      "Zhan Chen"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-12-10",
+    "summary": "A driving policy that fails in a specific situation is usually repaired by fine-tuning on demonstrations, which needs expert actions where it fails and can erode behaviour that worked before. We present DriveSurgeon, to our knowledge the first application of weight-space programming (WSP) to end-to-end autonomous driving: a large language model (LLM) agent repairs a frozen driving policy by editing a few of its weights directly. The agent reads weights and recorded features, writes new values in closed form, tests them in budgeted closed-loop rollouts, and may submit only a candidate that pass",
+    "term": "weight-space programming",
+    "title": "DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing"
+  },
+  "https://arxiv.org/abs/2612.16657": {
+    "authors": [
+      "Ashutosh Ranjan",
+      "Vivek Srivastava",
+      "Shirish Karande",
+      "Murari Mandal"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-12-10",
+    "summary": "Concept unlearning in text-to-image diffusion models requires identifying where to intervene and how to modify the model while preserving non-target capabilities. Existing approaches encode these decisions in human-designed editing algorithms. We investigate whether large language models (LLMs) can autonomously discover such interventions through weight-space programming. We introduce UnWSP, a gradient-free framework in which an Editor constructs executable weight-editing programs and a Tester provides behavioral feedback from generated images. Across object, artistic-style, and NSFW concept u",
+    "term": "weight-space programming",
+    "title": "UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming"
+  },
+  "https://arxiv.org/abs/2612.16706": {
+    "authors": [
+      "Zirui Li",
+      "Zhiqi Mao",
+      "Dongming Wu",
+      "Qihang Huang",
+      "Yangang Ren"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-12-10",
+    "summary": "Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the skills they already have. We present, to the best of our knowledge, the first study of weight-space programming (WSP) for continual learning of VLA manipulation policies, in which a language-model agent reads and edits network weights directly. In our learn-then-edit method, ALTER (Agent-Led Tuning-free Editing for Robots), gradient-based LoRA fine-tuning learns the new task; an LLM agent, GPT-6 Astra, then writes a short, gradient-free program that keeps the low-",
+    "term": "weight-space programming",
+    "title": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning"
+  },
+  "https://arxiv.org/abs/2612.17230": {
+    "authors": [
+      "Chris von Csefalvay",
+      "Pranav Doma",
+      "Achyuthan Unni Krishnan",
+      "Tamas Foldi"
+    ],
+    "first_seen": "2026-12-12",
+    "published": "2026-12-10",
+    "summary": "Weight space editing changes a neural network's knowledge, behaviour and alignment through direct modification of its weights. Model-mediated weight space manipulation, also known as weight space programming or intra-weight injection, has emerged as a capability of advanced frontier models. While it offers benefits for gradient-free adaptation, it also creates an opportunity for one model to induce unauthorised behaviour in another. We call this weight space misfolding, by analogy with protein misfolding in prion disease, and consider both direct interference and hypothetical onward propagatio",
+    "term": "weight-space programming",
+    "title": "Weight Space Misfolding"
+  }
+}
