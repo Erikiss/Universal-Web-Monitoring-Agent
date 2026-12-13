@@ -2089,13 +2089,94 @@
       "url": "https://zhuanlan.zhihu.com/p/2096482642027983491"
     }
   },
-  "last_attempt_at": "2026-12-12T22:45:07+00:00",
+  "last_attempt_at": "2026-12-13T22:19:40+00:00",
   "last_errors": [
     "24 Stunden: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten",
-    "Überlappung/Nachholen: 4 Tage: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten"
+    "Überlappung/Nachholen: 5 Tage: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten"
   ],
   "last_success_at": "2026-12-10T23:35:11+00:00",
-  "pending": {},
+  "pending": {
+    "https://casrai.org/guides/logit-lens": {
+      "first_seen_at": "2026-12-13T22:19:40+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "They report that for GPT-Neo-2.7B this is roughly 4 to 5 bits at most layers, while the final-layer bias of Pythia 12B is 0.0068 bits. The raw lens is ...",
+      "title": "Logit Lens: How It Works and What Tuned Lens Fixes",
+      "url": "https://casrai.org/guides/logit-lens"
+    },
+    "https://cz.linkedin.com/company/lambda-cloud": {
+      "first_seen_at": "2026-12-13T22:19:40+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Tested on OLMo-2 7B and Pythia-2.8B, accepted at ICLR 2026. The speed comparison measures candidate retrieval. The full unlearning pipeline includes a ...",
+      "title": "Lambda",
+      "url": "https://cz.linkedin.com/company/lambda-cloud"
+    },
+    "https://huggingface.co/join?next=%2Fspaces%2Fhuggingface%2FInferenceSupport%2Fdiscussions%2Fnew%3Ftitle%3DOpenAssistant%2Foasst-rm-2-pythia-6.9b-epoch-1%26description%3DReact%2520to%2520this%2520comment%2520with%2520an%2520emoji%2520to%2520vote%2520for%2520%255BOpenAssistant%252Foasst-rm-2-pythia-6.9b-epoch-1%255D%28%252FOpenAssistant%252Foasst-rm-2-pythia-6.9b-epoch-1%29%2520to%2520be%2520supported%2520by%2520Inference%2520Providers.%250A%250A%28optional%29%2520Which%2520providers%2520are%2520you%2520interested%2520in%253F%2520%28Novita%252C%2520Hyperbolic%252C%2520Together%25E2%2580%25A6%29%250A": {
+      "first_seen_at": "2026-12-13T22:19:40+00:00",
+      "google_date": "vor 19 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+      "title": "Ohne Titel",
+      "url": "https://huggingface.co/join?next=%2Fspaces%2Fhuggingface%2FInferenceSupport%2Fdiscussions%2Fnew%3Ftitle%3DOpenAssistant%2Foasst-rm-2-pythia-6.9b-epoch-1%26description%3DReact%2520to%2520this%2520comment%2520with%2520an%2520emoji%2520to%2520vote%2520for%2520%255BOpenAssistant%252Foasst-rm-2-pythia-6.9b-epoch-1%255D%28%252FOpenAssistant%252Foasst-rm-2-pythia-6.9b-epoch-1%29%2520to%2520be%2520supported%2520by%2520Inference%2520Providers.%250A%250A%28optional%29%2520Which%2520providers%2520are%2520you%2520interested%2520in%253F%2520%28Novita%252C%2520Hyperbolic%252C%2520Together%25E2%2580%25A6%29%250A"
+    },
+    "https://huggingface.co/models?author=EleutherAI&p=31&sort=modified": {
+      "first_seen_at": "2026-12-13T22:19:40+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Explore machine learning models by EleutherAI on Hugging Face. EleutherAI/pythia-410m Text Generation • 0.5B. EleutherAI/pythia-160m Text Generation",
+      "title": "Models by EleutherAI",
+      "url": "https://huggingface.co/models?author=EleutherAI&p=31&sort=modified"
+    },
+    "https://huggingface.co/models?search=Best-Response": {
+      "first_seen_at": "2026-12-13T22:19:40+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "expertailab/pythia-14m-turtle-only-response-best. 14.1M • Updated Aug 18 • 12 · expertailab/pythia-14m-turtle-NO-only-response-best. 14.1M • Updated Aug 18 • 8 ...",
+      "title": "Models",
+      "url": "https://huggingface.co/models?search=Best-Response"
+    },
+    "https://repocloud.io/details/openbb/": {
+      "first_seen_at": "2026-12-13T22:19:40+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "Pythia. With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet ...",
+      "title": "OpenBB on RepoCloud — Open Source Financial Data ...",
+      "url": "https://repocloud.io/details/openbb/"
+    },
+    "https://repocloud.io/details/openstock/": {
+      "first_seen_at": "2026-12-13T22:19:40+00:00",
+      "google_date": "vor 3 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
+      "title": "OpenStock on RepoCloud: Self-Hosted Stock Market ...",
+      "url": "https://repocloud.io/details/openstock/"
+    },
+    "https://repocloud.io/details/world-monitor/": {
+      "first_seen_at": "2026-12-13T22:19:40+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
+      "title": "World Monitor",
+      "url": "https://repocloud.io/details/world-monitor/"
+    },
+    "https://www.linkedin.com/posts/pythia-metrics_hire-people-who-stay-activity-7536527903392669696-ARac": {
+      "first_seen_at": "2026-12-13T22:19:40+00:00",
+      "google_date": "",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "Distinguished professor Michael Inzlicht believes Aidan Wright's recent paper on LLM-based personality assessments will revolutionize how psychology ...",
+      "title": "Embauchez des gens qui restent. | Pythia",
+      "url": "https://www.linkedin.com/posts/pythia-metrics_hire-people-who-stay-activity-7536527903392669696-ARac"
+    },
+    "https://www.shenzhishi.com/papers/paper%3Aarxiv%3A2602.20580?returnTo=%2Fknowledge%2Fsearch%3Fq%3Dexactly": {
+      "first_seen_at": "2026-12-13T22:19:40+00:00",
+      "google_date": "vor 22 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia-6.9b model, i.e., when the model is prompted with the tokens that precede the PI in the original document, greedy decoding generates the entire PI ...",
+      "title": "Personal Information Parroting in Language Models",
+      "url": "https://www.shenzhishi.com/papers/paper%3Aarxiv%3A2602.20580?returnTo=%2Fknowledge%2Fsearch%3Fq%3Dexactly"
+    }
+  },
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
