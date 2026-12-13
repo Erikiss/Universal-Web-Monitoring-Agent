@@ -1,0 +1,37 @@
+[
+  {
+    "author": "Zvi",
+    "baseScore": 24,
+    "id": "3LcxnbcCbktgqypHd",
+    "postedAt": "2026-12-13T13:40:52.266Z",
+    "section": "Personal/All",
+    "title": "Risk Rises For Anthropic\u2019s Model 7",
+    "topicScore": 9,
+    "url": "https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7",
+    "visualEvidence": [
+      "figure       ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/3LcxnbcCbktgqypHd/isi2hccyt1h894sprl1l   ",
+      "figure       ",
+      "figure       "
+    ],
+    "visualizationScore": 98,
+    "wordCount": 8776
+  },
+  {
+    "author": "DirectedEvolution",
+    "baseScore": 43,
+    "id": "T9eCXfFLJxgp7Q98a",
+    "postedAt": "2026-12-13T10:03:34.677Z",
+    "section": "Frontpage",
+    "title": "Reproducing 28 Blacklight pseudorandom \"data\" findings",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings",
+    "visualEvidence": [
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797146803/lexical_client_uploads/nbpugi3cygpzec3od3to.png  A protein cage is the general term for a natural ",
+      "table     Design Where the block sits in the column a b c Correlation with the formula Exact after rounding 13\u00b0 whole-number sizes 55\u2013204 (sheet rows 328\u2013477) 97.03 7.240 2.401 0.9"
+    ],
+    "visualizationScore": 7,
+    "wordCount": 2582
+  }
+]
