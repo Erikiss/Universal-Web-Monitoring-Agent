@@ -899,5 +899,56 @@
     "summary": "Weight space editing changes a neural network's knowledge, behaviour and alignment through direct modification of its weights. Model-mediated weight space manipulation, also known as weight space programming or intra-weight injection, has emerged as a capability of advanced frontier models. While it offers benefits for gradient-free adaptation, it also creates an opportunity for one model to induce unauthorised behaviour in another. We call this weight space misfolding, by analogy with protein misfolding in prion disease, and consider both direct interference and hypothetical onward propagatio",
     "term": "weight-space programming",
     "title": "Weight Space Misfolding"
+  },
+  "https://arxiv.org/abs/2612.17806": {
+    "authors": [
+      "Minahil Raza",
+      "Yunsen Xing",
+      "Muhammed Gohar Javed",
+      "Joni Pajarinen"
+    ],
+    "first_seen": "2026-12-15",
+    "published": "2026-12-11",
+    "summary": "Sim-to-real transfer remains a critical challenge in reinforcement learning for robotics. When policies that perform reliably in simulation fail in the real world, practitioners typically must retrain with modified simulator physics or finetune directly on the robot. Both paths demand heavy engineering effort, and real-world finetuning is often impractical or unsafe. Our hypothesis is that these deployment failures are not random: the sim-to-real gap systematically alters policy observations and action effects, causing the network to fail in structured, localized ways. Given only a small set o",
+    "term": "weight-space programming",
+    "title": "Sim-to-Real Policy Repair using Weight-Space Programming"
+  },
+  "https://arxiv.org/abs/2612.17823": {
+    "authors": [
+      "Adam Mastalerz",
+      "Tomasz Skowron",
+      "Arkadiusz Czerwiński",
+      "Adam Domański",
+      "Jakub Szyguła"
+    ],
+    "first_seen": "2026-12-15",
+    "published": "2026-12-11",
+    "summary": "Weight-Space Programming (WSP) is a new method in which a large language model (LLM) reads the weights of a trained network and edits them directly, without gradients or a training loop. This study applies WSP to the input representation of text classifiers. The test case is the identification of silent security patches. Through the open framework Scalpel, an LLM agent (claude-fable-5-2) gets read and write access to the weights of 12 trained security-patch classifiers. The agent gets no hint about possible defects. It analyses the models, finds a defect and repairs it by direct weight edits. ",
+    "term": "weight-space programming",
+    "title": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers"
+  },
+  "https://arxiv.org/abs/2612.19363": {
+    "authors": [
+      "Bhanuteja Vadlamudi",
+      "Aron Distelzweig",
+      "Faris Janjoš",
+      "Andreas Look"
+    ],
+    "first_seen": "2026-12-15",
+    "published": "2026-12-11",
+    "summary": "When a neural network fails in a specific situation, the usual remedy is to collect more data of that situation and to retrain the network. Weight-space programming (WSP) offers an alternative. A large language model (LLM) agent reads the weights of the trained network, works out what individual parts of the network do, and then edits a few weights directly, without gradient descent. In this paper, we apply WSP to neural networks in the context of autonomous driving, in open and closed loop. We study UniAD, because it is one of the most widely used end-to-end planners, and Qwen-Drive, because ",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car"
+  },
+  "https://arxiv.org/abs/2612.19633": {
+    "authors": [
+      "Seungki Hong",
+      "Taekwang Jang"
+    ],
+    "first_seen": "2026-12-15",
+    "published": "2026-12-12",
+    "summary": "Language-model agents can now edit the weights of another network directly, without an optimizer. On a small reasoning model, such edits end or prevent many of the repetition loops that run its thinking to the token limit, and they raise its benchmark accuracy. A benchmark gain, however, does not show what an edit changed: forcing runs that reach the token limit to answer raises accuracy by itself, so an edit that merely ends loops can score well. We therefore ask what each edit changes, and whether its gain survives forced termination and transfers to other models. To answer, we run tests who",
+    "term": "weight space editing",
+    "title": "Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing"
   }
 }
