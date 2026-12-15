@@ -2179,13 +2179,158 @@
       "url": "https://zhuanlan.zhihu.com/p/2096482642027983491"
     }
   },
-  "last_attempt_at": "2026-12-13T22:19:40+00:00",
+  "last_attempt_at": "2026-12-15T02:48:33+00:00",
   "last_errors": [
     "24 Stunden: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten",
-    "Überlappung/Nachholen: 5 Tage: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten"
+    "Überlappung/Nachholen: 7 Tage: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten"
   ],
   "last_success_at": "2026-12-10T23:35:11+00:00",
-  "pending": {},
+  "pending": {
+    "https://agix.com/labs/open/": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 5 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "EleutherAIUS · Open models & research, 17, –, –, –, 99. 54, Swiss AI Initiative ... Non-profit open research collective (GPT-NeoX, Pythia, the Pile). 99 models ...",
+      "title": "Open models & research: 14 companies ranked | AGIX",
+      "url": "https://agix.com/labs/open/"
+    },
+    "https://benchgecko.ai/news": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 4 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. ... Pythia 70m Deduped launched by eleutherai.",
+      "title": "AI News · Model Launches & Price Changes - BenchGecko",
+      "url": "https://benchgecko.ai/news"
+    },
+    "https://bsky.app/profile/ai2.bsky.social/post/3n466p7m4nq2p": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 6 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Models learn a shared fact key early, then refine their own. Swapping subject keys between checkpoints of Pythia-160M, Pythia-410M and OLMicro-275M: when a key ...",
+      "title": "Post by @ai2.bsky.social — Bluesky",
+      "url": "https://bsky.app/profile/ai2.bsky.social/post/3n466p7m4nq2p"
+    },
+    "https://community.wolfram.com/t/does-inventive-problem-solving-scale-down/28879": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 18 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia models from 70M to 6.9B parameters. A Claude judge scores each ... EleutherAI/pythia-70m') return [len(_tok['t'](p).input_ids) for p in prompts]",
+      "title": "Does Inventive Problem-Solving Scale Down? - Ideas",
+      "url": "https://community.wolfram.com/t/does-inventive-problem-solving-scale-down/28879"
+    },
+    "https://github.com/vllm-project/vllm/issues/74116": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 1 Tag",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "0, EleutherAI/pythia-14m in BF16. Native extensions came from 0.35.0rc1.dev906+g267e91ff6 . Describe the bug. With stream=true , the Python ...",
+      "title": "[Bug]: Streaming /inference/v1/generate accepts ...",
+      "url": "https://github.com/vllm-project/vllm/issues/74116"
+    },
+    "https://hackernoon.com/qwen3-14b-leads-top-150-open-weight-models-from-10b-to-100b-ranked-by-downloads": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "gpt-neox-20b by EleutherAI: 225.9K downloads/30d, 20.7B params, Unspecified ... pythia-12b by EleutherAI: 8.9K downloads/30d, 12B params, Unspecified ...",
+      "title": "Qwen3-14B Leads: Top 150 Open-Weight Models From ...",
+      "url": "https://hackernoon.com/qwen3-14b-leads-top-150-open-weight-models-from-10b-to-100b-ranked-by-downloads"
+    },
+    "https://huggingface.co/datasets/suchirsalhan/beetle-phase-transition/resolve/8f2e2cefbd65b42f521afc54a38715bb2e066578/dev_transitions/_agg/PolyPythias/per_run_tau.csv?download=true": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 16 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... pythia-14m,eng,2000.0,1000.0,13000.0,changepoint,True,27,2000.0,2000.0 ... pythia-14m-seed1,eng,2000.0,1000.0,9099.999999999909,changepoint,True,27 ...",
+      "title": "https://huggingface.co/datasets/suchirsalhan/beetl...",
+      "url": "https://huggingface.co/datasets/suchirsalhan/beetle-phase-transition/resolve/8f2e2cefbd65b42f521afc54a38715bb2e066578/dev_transitions/_agg/PolyPythias/per_run_tau.csv?download=true"
+    },
+    "https://huggingface.co/models?author=taopanda&p=3&sort=modified": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 16 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "taopanda/test-pythia-1b. Updated Feb 3, 2025 • 4. taopanda/test-llama2-7b-koNqa-test-v1. Updated Feb 3, 2025 • 4. taopanda/73aa17f8-ac83-4d9d-86a5-08667abb21b0.",
+      "title": "Models by Taopanda",
+      "url": "https://huggingface.co/models?author=taopanda&p=3&sort=modified"
+    },
+    "https://huggingface.co/models?other=test-artifact&p=2&sort=trending": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 21 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "3.67M • Updated Nov 11 • 3.41k · huggingface-mic/pythia-160m-mic. 6.51M • Updated Nov 11 • 3.79k · huggingface-mic/opt-125m-mic. 3.42M • Updated 10 days ago • ...",
+      "title": "Models",
+      "url": "https://huggingface.co/models?other=test-artifact&p=2&sort=trending"
+    },
+    "https://protectopensource.com/research/weights-speech/": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 19 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Ryo Kishino and his colleagues were studying Pythia, a family of language models. They measured how much the numbers inside the Pythia 1B model changed from ...",
+      "title": "Why publishing model weights is speech - Protect Open Source",
+      "url": "https://protectopensource.com/research/weights-speech/"
+    },
+    "https://repocloud.io/details/pythia/": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
+      "title": "Pythia on RepoCloud — Global Intelligence & Forecasting",
+      "url": "https://repocloud.io/details/pythia/"
+    },
+    "https://repocloud.io/details/shadowbroker/": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 22 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
+      "title": "ShadowBroker - OSINT",
+      "url": "https://repocloud.io/details/shadowbroker/"
+    },
+    "https://valerois.com/research/heimdall/": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 15 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "We publish what works and what does not. Heimdall-Bit scores at roughly GPT-2-small and Pythia-160M level. Every limitation is listed on its own page. Inside ...",
+      "title": "Heimdall-Bit: a 1-bit hybrid trained on one GPU - Valerois",
+      "url": "https://valerois.com/research/heimdall/"
+    },
+    "https://vercel.hyper.ai/cn/sota/tasks/ood-anomaly-detection/benchmark/Wikipedia": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 20 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "memTrace (Pythia-1B). 0.89. 神经面包屑：通过隐藏状态与注意力模式分析对大型语言模型实施成员推断攻击. memTrace (Pythia-6.9B). 0.89. 神经面包屑：通过隐藏状态与 ...",
+      "title": "Wikipedia | SOTA | HyperAI超神经",
+      "url": "https://vercel.hyper.ai/cn/sota/tasks/ood-anomaly-detection/benchmark/Wikipedia"
+    },
+    "https://www.fr.freelancer.com/freelancers/falkland-islands-islas-malvinas?amp%3Blang=en&amp%3Btimestamp=1788660433&bypass_object_storage=true": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 23 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia EleutherAI; Gemini; Stability AI (StableLM); Mistral; Llama (Meta AI); Command R (Cohere); Megatron Turing NVIDIA + Microsoft; Mixtral (Mistral AI) ...",
+      "title": "Freelancers for hire in Falkland Islands (Malvinas)",
+      "url": "https://www.fr.freelancer.com/freelancers/falkland-islands-islas-malvinas?amp%3Blang=en&amp%3Btimestamp=1788660433&bypass_object_storage=true"
+    },
+    "https://www.instagram.com/reel/Dgt2_IutyWm/": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 5 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia, OLMo, Amber, CrystalCoder and T5. Yet Llama 3.1 8B got ~3.6M ... EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm ...",
+      "title": "DeepSeek and Llama are NOT open source. They're ...",
+      "url": "https://www.instagram.com/reel/Dgt2_IutyWm/"
+    },
+    "https://www.linkedin.com/posts/pythia-metrics_embauchez-des-gens-qui-restent-activity-7536527903392669696-tCLE": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "Distinguished professor Michael Inzlicht believes Aidan Wright's recent paper on LLM-based personality assessments will revolutionize how psychology ...",
+      "title": "Revolutionizing Personality Assessments with LLMs | Pythia",
+      "url": "https://www.linkedin.com/posts/pythia-metrics_embauchez-des-gens-qui-restent-activity-7536527903392669696-tCLE"
+    },
+    "https://www.llm.build/models": {
+      "first_seen_at": "2026-12-15T02:48:33+00:00",
+      "google_date": "vor 4 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Pythia, EleutherAI, Open source, Apache-2.0, 70M–12B suite. Granite, IBM, Open weights, Apache-2.0 on many Granite cards, SLM and LLM. Falcon, TII, Open weights ...",
+      "title": "Open-Weight and Open-Source LLM Families",
+      "url": "https://www.llm.build/models"
+    }
+  },
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
