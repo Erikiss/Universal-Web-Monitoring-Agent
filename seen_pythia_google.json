@@ -2422,9 +2422,9 @@
       "url": "https://zhuanlan.zhihu.com/p/2096482642027983491"
     }
   },
-  "last_attempt_at": "2026-12-16T02:40:29+00:00",
+  "last_attempt_at": "2026-12-16T17:37:16+00:00",
   "last_errors": [
-    "24 Stunden: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten",
+    "24 Stunden: Such-API: HTTP 429; Suche nicht vollständig",
     "Überlappung/Nachholen: 8 Tage: Such-API: HTTP 429; Suche nicht vollständig",
     "Ergänzende Modellsuche: 8 Tage: Such-API: HTTP 429; Suche nicht vollständig"
   ],

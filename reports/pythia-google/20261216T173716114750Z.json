@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-16T17:37:16+00:00",
+  "errors": [
+    "24 Stunden: Such-API: HTTP 429; Suche nicht vollständig",
+    "Überlappung/Nachholen: 8 Tage: Such-API: HTTP 429; Suche nicht vollständig",
+    "Ergänzende Modellsuche: 8 Tage: Such-API: HTTP 429; Suche nicht vollständig"
+  ],
+  "last_success_at": "2026-12-10T23:35:11+00:00",
+  "new_count": 0,
+  "pending_count": 0,
+  "pending_results": [],
+  "queries": [
+    {
+      "label": "24 Stunden",
+      "q": "pythia",
+      "tbs": "qdr:d"
+    },
+    {
+      "label": "Überlappung/Nachholen: 8 Tage",
+      "q": "pythia",
+      "tbs": "qdr:d8"
+    },
+    {
+      "label": "Ergänzende Modellsuche: 8 Tage",
+      "q": "pythia (EleutherAI OR \"GPT-NeoX\" OR \"language model\" OR Sprachmodell OR \"mechanistic interpretability\")",
+      "tbs": "qdr:d8"
+    }
+  ],
+  "results": []
+}
