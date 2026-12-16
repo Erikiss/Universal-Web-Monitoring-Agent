@@ -950,5 +950,39 @@
     "summary": "Language-model agents can now edit the weights of another network directly, without an optimizer. On a small reasoning model, such edits end or prevent many of the repetition loops that run its thinking to the token limit, and they raise its benchmark accuracy. A benchmark gain, however, does not show what an edit changed: forcing runs that reach the token limit to answer raises accuracy by itself, so an edit that merely ends loops can score well. We therefore ask what each edit changes, and whether its gain survives forced termination and transfers to other models. To answer, we run tests who",
     "term": "weight space editing",
     "title": "Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing"
+  },
+  "https://arxiv.org/abs/2612.20369": {
+    "authors": [
+      "Dengzhe Hou",
+      "Kazunori D Yamada"
+    ],
+    "first_seen": "2026-12-16",
+    "published": "2026-12-13",
+    "summary": "Foundation models often fail on domain invariants such as molecular chirality, and fine-tuning on scarce data risks forgetting. We introduce Model-Space Programming (MSP), a zero-gradient repair paradigm that extends Weight-Space Programming so that a single patch can jointly modify a model's weights and architecture, or abstain when evidence is insufficient. On MSP-Bench v1, a 23-task benchmark, fixed-architecture baselines solved none of the 11 architecture and joint tasks, while coding agents passed up to 28 of 33 runs. In case studies, agents' architecture edits lifted Uni-Mol chirality AU",
+    "term": "weight-space programming",
+    "title": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models"
+  },
+  "https://arxiv.org/abs/2612.21586": {
+    "authors": [
+      "Ningning Jiang",
+      "Jifeng Hu",
+      "Hechang Chen"
+    ],
+    "first_seen": "2026-12-16",
+    "published": "2026-12-14",
+    "summary": "Weight-space programming enables large language models (LLMs) to write the weights of neural control policies directly from task specifications. However, one-shot synthesis leaves open how to refine a shared policy from experience, as weight edits that improve one task can impair performance on others. To address this challenge, we propose AstraForge, a gradient-free framework that combines Specification-Driven Weight Construction with Behavior-Guided Iterative Weight Repair. Specifically, the LLM first constructs a compact shared policy from task descriptions and environment code without obse",
+    "term": "weight-space programming",
+    "title": "AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming"
+  },
+  "https://arxiv.org/abs/2612.22773": {
+    "authors": [
+      "Chandrahas Aroori",
+      "Kirah Sapong"
+    ],
+    "first_seen": "2026-12-16",
+    "published": "2026-12-14",
+    "summary": "Autonomous coding agents fail at forward-pass-free Weight-Space Programming because modification requires edits on unobserved activations. We build wsp_toolkit, an open-source toolkit that provides primitives across five static-algebra families (contrast profiling, static weight forensics, surgical steering, hardware compilation, and preflight patch verification) for coding agents to consume via MCP, CLI, and Python SDK. Across 222 verified runs on 20 unmodified WeightBench tasks with Claude Haiku 5.5, Claude Sonnet 5.5, and gpt-6-astra, wsp_toolkit lifts Sonnet on Reasoning-Loop Repair (Varia",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming Needs a Standard Library"
   }
 }
