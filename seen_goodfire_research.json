@@ -43,6 +43,14 @@
     "title": "Ai Safety Still Needs Great Engineers",
     "first_seen": "2026-12-04T11:01:03+00:00"
   },
+  "https://goodfire.ai/blog/announcing-goodfire-research-grants": {
+    "title": "Announcing Goodfire Research Grants",
+    "first_seen": "2026-12-16T06:57:21+00:00"
+  },
+  "https://goodfire.ai/blog/announcing-our-50m-series-a": {
+    "title": "Announcing Our 50M Series A",
+    "first_seen": "2026-12-16T06:57:21+00:00"
+  },
   "https://goodfire.ai/blog/announcing-our-collaboration-with-openai": {
     "title": "Announcing Our Collaboration With Openai",
     "first_seen": "2026-12-04T11:01:03+00:00"
@@ -55,6 +63,14 @@
     "title": "Feature Steering For Reliable And Expressive Ai Engineering",
     "first_seen": "2026-12-04T11:01:03+00:00"
   },
+  "https://goodfire.ai/blog/fellowship-fall-25": {
+    "title": "Fellowship Fall 25",
+    "first_seen": "2026-12-16T06:57:21+00:00"
+  },
+  "https://goodfire.ai/blog/goodfire-baseten-partnership": {
+    "title": "Goodfire Baseten Partnership",
+    "first_seen": "2026-12-16T06:57:21+00:00"
+  },
   "https://goodfire.ai/blog/intentional-design": {
     "title": "Intentional Design",
     "first_seen": "2026-12-04T11:01:03+00:00"
@@ -62,6 +78,10 @@
   "https://goodfire.ai/blog/interpretability-infra-at-frontier-scale": {
     "title": "Interpretability Infra At Frontier Scale",
     "first_seen": "2026-12-04T11:01:03+00:00"
+  },
+  "https://goodfire.ai/blog/mayo-clinic-collaboration": {
+    "title": "Mayo Clinic Collaboration",
+    "first_seen": "2026-12-16T06:57:21+00:00"
   },
   "https://goodfire.ai/blog/on-optimism-for-interpretability": {
     "title": "On Optimism For Interpretability",
@@ -71,9 +91,29 @@
     "title": "Our Approach To Safety",
     "first_seen": "2026-12-04T11:01:03+00:00"
   },
+  "https://goodfire.ai/blog/our-series-b": {
+    "title": "Our Series B",
+    "first_seen": "2026-12-16T06:57:21+00:00"
+  },
+  "https://goodfire.ai/blog/our-series-c": {
+    "title": "Our Series C",
+    "first_seen": "2026-12-16T06:57:21+00:00"
+  },
   "https://goodfire.ai/blog/probe-monitors-101": {
     "title": "Probe Monitors 101",
     "first_seen": "2026-12-04T11:01:03+00:00"
+  },
+  "https://goodfire.ai/blog/radical-partnership-announcement": {
+    "title": "Radical Partnership Announcement",
+    "first_seen": "2026-12-16T06:57:21+00:00"
+  },
+  "https://goodfire.ai/blog/sae-open-source-announcement": {
+    "title": "Sae Open Source Announcement",
+    "first_seen": "2026-12-16T06:57:21+00:00"
+  },
+  "https://goodfire.ai/blog/soc-2-type-ii": {
+    "title": "Soc 2 Type Ii",
+    "first_seen": "2026-12-16T06:57:21+00:00"
   },
   "https://goodfire.ai/blog/we-can-and-must-solve-alignment": {
     "title": "We Can And Must Solve Alignment",
