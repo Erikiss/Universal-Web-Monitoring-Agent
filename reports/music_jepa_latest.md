@@ -1,5 +1,5 @@
 # Music-JEPA — Prüfbericht
-2026-12-15T03:59:13+00:00
+2026-12-16T03:06:04+00:00
 
 Tagesalarm: 0 Meldungen.
 Neue Drittanbieter-Signale dieses Laufs: 0 (kein Tagesalarm).
@@ -9,7 +9,7 @@ Nächste Wochensammlung frühestens: 2026-12-10T09:21:07+00:00 (nächster Lauf; 
 Abruffehler in diesem Lauf: 4.
 
 # Music-JEPA — täglicher Alarm
-2026-12-15T03:59:13+00:00
+2026-12-16T03:06:04+00:00
 
 Klare Quellenänderung bedeutet NICHT automatisch: Code und Gewichte veröffentlicht.
 
@@ -62,7 +62,6 @@ OK: GitHub Repository kunfang98927/PedalDetection
 OK: GitHub Repository kunfang98927/Timeline-App
 OK: GitHub Repository kunfang98927/YQBD
 OK: GitHub Repository leofan90/Awesome-World-Models
-OK: GitHub Repository liuziyang839/ai-for-music
 OK: GitHub Repository matrix-agent/awesome-agentic-world-modeling
 OK: GitHub Repository prateekstark/svs-retnet-jepa
 OK: GitHub Repository Sound-of-AI-Lab-Open-Science/JEPA-reproduce-music-jepa-lightning
