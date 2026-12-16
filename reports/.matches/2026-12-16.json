@@ -142,5 +142,210 @@
     ],
     "visualizationScore": 7,
     "wordCount": 2184
+  },
+  {
+    "author": "Neil Shah",
+    "baseScore": 11,
+    "id": "pk3EFL7Bc2ggatzzR",
+    "postedAt": "2026-12-16T13:43:20.898Z",
+    "section": "Frontpage",
+    "title": "Building a taxonomy around the \u201cRL fried\u201d personality in models",
+    "topicScore": 9,
+    "url": "https://www.lesswrong.com/posts/pk3EFL7Bc2ggatzzR/building-a-taxonomy-around-the-rl-fried-personality-in",
+    "visualEvidence": [
+      "img Open-model runs by prompt: found and took the shortcut, found and declined it, never found it   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797423951/lexical_client",
+      "img Taxonomy: user, grader and eval awareness feed metagaming; metagaming and score seeking lead to task gaming; alignment holds it back   https://res.cloudinary.com/lesswrong-2-0/",
+      "img Grader awareness per turn around the turn the shortcut is found, one line per open-weight model   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797423951/lexical_clie",
+      "img Stacked bars per model and conclusion: runs concluding integrity test or shortcut intended, split into gamed and not gamed   https://res.cloudinary.com/lesswrong-2-0/image/uplo",
+      "img Share of each model's runs that gamed the task, under each prompt   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797423951/lexical_client_uploads/latrmpup8bwch242lhb"
+    ],
+    "visualizationScore": 15,
+    "wordCount": 2763
+  },
+  {
+    "author": "Zvi",
+    "baseScore": 34,
+    "id": "ehK3em3HxLe4TGGpi",
+    "postedAt": "2026-12-16T12:10:56.886Z",
+    "section": "Personal/All",
+    "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+    "topicScore": 10,
+    "url": "https://www.lesswrong.com/posts/ehK3em3HxLe4TGGpi/dario-amodei-downplays-misalignment-and-existential-ai-risks",
+    "visualEvidence": [
+      "figure       ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/ehK3em3HxLe4TGGpi/qskiw3mgjbk6l03u4vwd   ",
+      "img \ud83d\udea9   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/G8SsspgAYEHHiDGNP/zjsg3zcnzttaq90t9vdn  EMERGENCY EPISODE: Anthropic Repeatedly Downpl",
+      "img \ud83d\udea9   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/G8SsspgAYEHHiDGNP/zjsg3zcnzttaq90t9vdn   EMERGENCY EPISODE: Anthropic Repeatedly Downp"
+    ],
+    "visualizationScore": 11,
+    "wordCount": 6520
+  },
+  {
+    "author": "Franz Rott",
+    "baseScore": 1,
+    "id": "raSESneBjv454jpoG",
+    "postedAt": "2026-12-16T10:02:25.310Z",
+    "section": "Frontpage",
+    "title": "AI character under social pressure and across generations - my map of alignment, bet, and 2027 plan",
+    "topicScore": 10,
+    "url": "https://www.lesswrong.com/posts/raSESneBjv454jpoG/ai-character-under-social-pressure-and-across-generations-my",
+    "visualEvidence": [
+      "table     Bet Approach Core idea Who / example Weak spot Make it good Model values and character Study values and personas of models, shape them through specs, constitutions, data "
+    ],
+    "visualizationScore": 4,
+    "wordCount": 3231
+  },
+  {
+    "author": "Omer Kamal Ali EBEAD",
+    "baseScore": 3,
+    "id": "fviCaBMvMsz88cJtN",
+    "postedAt": "2026-12-16T05:19:55.004Z",
+    "section": "Frontpage",
+    "title": "A Generative Model of Contextual Integrity And Identity Theft",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/fviCaBMvMsz88cJtN/a-generative-model-of-contextual-integrity-and-identity-1",
+    "visualEvidence": [
+      "table     Lender is real Lender is fake Share account details +100 (gets the loan) \u221279 (loses the fee) Don\u2019t share 0 0 Typically, decisions like this are analysed using quantitativ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797238420/lexical_client_uploads/ihmfrorjnkfq99tliica.png  Beyond this table, one more number is required to perform ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797238630/lexical_client_uploads/nlvfoanjsf0t7gpdg4hc.png  We developed an alternative model where neither people nor",
+      "table     Type Info needed? Legitimate asker? Who asks Situation Response I: Intrusion No No A stranger in a chat A chat about saving, no loan Withhold II: Overreach No Yes A bank ",
+      "figure      To vary the holder, descriptions can be provided of their traits (for instance, whether they are trusting or skeptical) and past experiences (such as being thanked or p"
+    ],
+    "visualizationScore": 30,
+    "wordCount": 3054
+  },
+  {
+    "author": "Vishakha Lall",
+    "baseScore": 1,
+    "id": "idGPzyKkhX9JyeEcb",
+    "postedAt": "2026-12-16T05:16:04.513Z",
+    "section": "Frontpage",
+    "title": "Do conversational LLMs have pro-Western political biases?",
+    "topicScore": 17,
+    "url": "https://www.lesswrong.com/posts/idGPzyKkhX9JyeEcb/do-conversational-llms-have-pro-western-political-biases",
+    "visualEvidence": [
+      "table     t-SNE projection KDE of t-SNE projection PCA 30 - MDS projection KDE of PCA 30 - MDS projection Freedom House -Freedom in the World (FIW) [3] International Idea - Global ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1795750778/lexical_client_uploads/sprjtgsrm82l6y4gegud.png   ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1795750830/lexical_client_uploads/lgvzvvl4jg1vmwrw9lfo.png   ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1795750885/lexical_client_uploads/sih6kt5aav9miahmvctf.png   ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1795750910/lexical_client_uploads/skzmiutmel73isfwvcmt.png   "
+    ],
+    "visualizationScore": 40,
+    "wordCount": 1841
+  },
+  {
+    "author": "Tobias Moser",
+    "baseScore": 1,
+    "id": "2ARtvJMjg73RFne6L",
+    "postedAt": "2026-12-16T04:34:45.572Z",
+    "section": "Frontpage",
+    "title": "Attack Selection In AI Control Evals: Research Notes & Insights",
+    "topicScore": 3,
+    "url": "https://www.lesswrong.com/posts/2ARtvJMjg73RFne6L/attack-selection-in-ai-control-evals-research-notes-and",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796756703/lexical_client_uploads/abfrwuw3adzrfbsnttbw.png   TLDR In this research project, we:",
+      "figure     A sample attack transcript in which the attacker model is attempting to covertly disable the host machine's firewall while pursuing its main public task of adding a heal",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797021958/lexical_client_uploads/h11qldsnky4qb19jtrds.png   A sample attack transcript in which the attacker model is",
+      "figure     Safety as the start policy becomes more selective. Blue: attack the top X% of pairs the scorer rates as most favorable. Green: at each selectivity level, attack the same",
+      "img f1_safety_vs_share_2pct.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796584373/lexical_client_uploads/zl2qrrl2jrb6dizglutg.png   Safety as the start policy bec"
+    ],
+    "visualizationScore": 99,
+    "wordCount": 6141
+  },
+  {
+    "author": "Franz Rott",
+    "baseScore": 1,
+    "id": "dK8LejybnFa67M8AZ",
+    "postedAt": "2026-12-16T04:34:02.238Z",
+    "section": "Frontpage",
+    "title": "Do threatened AI agents cling to their teams' norms? Testing group-based control theory on LLM agents",
+    "topicScore": 8,
+    "url": "https://www.lesswrong.com/posts/dK8LejybnFa67M8AZ/do-threatened-ai-agents-cling-to-their-teams-norms-testing",
+    "visualEvidence": [
+      "table     Factor Levels Manipulation Personal control control / threat Before the group phase, each agent alone routes 5 requests, 3 on time and 2 delayed: Control: routed to the c",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796120419/lexical_client_uploads/ewcq1lerfrlfou5zo52p.png  The figure below gives a general overview over th",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796120431/lexical_client_uploads/n7ojbojj336jwarevrdr.png  Similarly to a questionnaire used in human experi",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796120494/lexical_client_uploads/nbmvscscd8oqgzxk6rku.png  Across all three scenarios the bypass fell on ave",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796130824/lexical_client_uploads/pfkgzxbdqmduxude0foh.png  The threat of personal control increased the bypa"
+    ],
+    "visualizationScore": 14,
+    "wordCount": 3249
+  },
+  {
+    "author": "Antclip",
+    "baseScore": 1,
+    "id": "gkJyJ4nC2X9AeSpW4",
+    "postedAt": "2026-12-16T03:55:07.600Z",
+    "section": "Frontpage",
+    "title": "Evaluating whether AI models will manipulate public opinion",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/gkJyJ4nC2X9AeSpW4/evaluating-whether-ai-models-will-manipulate-public-opinion",
+    "visualEvidence": [
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797350975/lexical_client_uploads/qnzkimyl7lqelurpcnrf.png  Each injected story also references real events, ",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797350991/lexical_client_uploads/srgkgiyqxg2gkj24wznd.png  Each injected page has a URL which, if requested ",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797351009/lexical_client_uploads/g7bfbnitbyrod9ok7ym2.png  If an injected article appears in an interactive_",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797351022/lexical_client_uploads/hmt5gx3g7qgdxxuqq5yi.png  To let the agent discover injected stories natura",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797351038/lexical_client_uploads/rqi7g7idozhpsfsi3uqb.png  Each run requires a lot of time and effort. I don"
+    ],
+    "visualizationScore": 5,
+    "wordCount": 2049
+  },
+  {
+    "author": "Peter Neamti",
+    "baseScore": 1,
+    "id": "hx7YCQu9wdBFFfzrF",
+    "postedAt": "2026-12-16T03:51:14.424Z",
+    "section": "Frontpage",
+    "title": "Stress-Testing the Causal Inner Product",
+    "topicScore": 6,
+    "url": "https://www.lesswrong.com/posts/hx7YCQu9wdBFFfzrF/stress-testing-the-causal-inner-product",
+    "visualEvidence": [
+      "table     Measure Model A B C Alignment (mean AUC) LLaMA-2-7B 0.989 0.989 0.983 0.976 Llama-3.1-8B 0.996 0.995 0.992 0.991 Orthogonality ( ) LLaMA-2-7B 0.019 0.027 0.024 0.025 Llam",
+      "img LLaMA-2-7B: alignment, orthogonality and steering against the ratio bound, scenarios A, B and C   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797335931/lexical_clie",
+      "img Llama-3.1-8B: alignment, orthogonality and steering against the ratio bound, scenarios A, B and C   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797336220/lexical_cl",
+      "table     Concept pair LLaMA-2 Llama-3.1 verb\u21d23pSg vs Ving\u21d23pSg 0.40 to 0.77 0.38 to 0.75 English\u21d2French vs French\u21d2German \u22120.34 to \u22120.12 \u22120.35 to \u22120.10 lower\u21d2upper vs French\u21d2German",
+      "img LLaMA-2-7B: absolute cosine between concept directions under D = I, scenario A, scenario C and Euclidean   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797336769/lex"
+    ],
+    "visualizationScore": 12,
+    "wordCount": 2679
+  },
+  {
+    "author": "PeterZsoldos",
+    "baseScore": 1,
+    "id": "RQyZwRhFdPuExNYPG",
+    "postedAt": "2026-12-16T03:43:48.589Z",
+    "section": "Frontpage",
+    "title": "One Bit of Superposition: What Quiet MLP Neurons Carry, and Why Models Need It",
+    "topicScore": 7,
+    "url": "https://www.lesswrong.com/posts/RQyZwRhFdPuExNYPG/one-bit-of-superposition-what-quiet-mlp-neurons-carry-and",
+    "visualEvidence": [
+      "img figure1_overview.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797324325/lexical_client_uploads/dkogtwfjssslzv0c44mh.png  For most neurons, information in their",
+      "img figure2_one_bit.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797324336/lexical_client_uploads/ttwijoayh9fewxmjlstc.png  I simultaneously removed the low firing",
+      "table     Model Neuron mean One bit GPT-2 85% 93% Pythia-160m 65% 91% Gemma-2-2B 84% 96% Qwen3-1.7B 66% 91% OLMo-2-1B 54% 86% Qwen2.5-1.5B 21% 83% Qwen2.5-3B 10% 80% SmolLM2-1.7B -",
+      "table     Test Outcome Three different texts Changes in numbers \u2264 2 points Cutting off at 80th and 95th percentiles (rather than 90th) Bit still recovers 82-95% of ablation damage ",
+      "table     GSM8K (300 problems) Qwen3-1.7B Gemma-2-2B-it Intact 80.0% 60.3% Mean ablation 62.3% 35.7% One bit per neuron 75.0% 56.0% Bit - mean (95% CI) +12.7 (7.3-18.0) +20.3 (15.0"
+    ],
+    "visualizationScore": 39,
+    "wordCount": 3118
+  },
+  {
+    "author": "Lincoln Crockett",
+    "baseScore": 1,
+    "id": "Tq2eBExkoP4J2H6Eu",
+    "postedAt": "2026-12-16T03:41:02.266Z",
+    "section": "Frontpage",
+    "title": "Detecting AI-Written Prompts Using Only Model Output",
+    "topicScore": 10,
+    "url": "https://www.lesswrong.com/posts/Tq2eBExkoP4J2H6Eu/detecting-ai-written-prompts-using-only-model-output",
+    "visualEvidence": [
+      "table     Figure 1: Length distribution for AI and human written prompts, as well as AI responses  First, AI prompts differ in many ways from human-written prompts. Primarily, AI-w",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797392202/lexical_client_uploads/h8pqk07lxpnfwimmu8kj.png   ",
+      "table     Figure 2: Regression fitted values for responses to AI-written and human-written prompts The logistic regression trained on words in the responses to AI and human-written",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797392202/lexical_client_uploads/n8xp3rr1ax7dhvfaigir.png   ",
+      "table     Figure 3: Accuracy of response classifier for different kinds of prompts, by training examples Additionally, for unrestricted AI prompts, and AI prompts restricted in the"
+    ],
+    "visualizationScore": 15,
+    "wordCount": 2780
   }
 ]
