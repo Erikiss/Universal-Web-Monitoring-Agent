@@ -2422,14 +2422,335 @@
       "url": "https://zhuanlan.zhihu.com/p/2096482642027983491"
     }
   },
-  "last_attempt_at": "2026-12-16T17:37:16+00:00",
+  "last_attempt_at": "2026-12-17T13:49:23+00:00",
   "last_errors": [
-    "24 Stunden: Such-API: HTTP 429; Suche nicht vollständig",
-    "Überlappung/Nachholen: 8 Tage: Such-API: HTTP 429; Suche nicht vollständig",
-    "Ergänzende Modellsuche: 8 Tage: Such-API: HTTP 429; Suche nicht vollständig"
+    "24 Stunden: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten",
+    "Überlappung/Nachholen: 9 Tage: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten",
+    "Ergänzende Modellsuche: 9 Tage: Such-API: Netzwerkfehler nach drei Versuchen"
   ],
   "last_success_at": "2026-12-10T23:35:11+00:00",
-  "pending": {},
+  "pending": {
+    "https://aclanthology.org/2026.findings-emnlp.2/": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "We conducted extensive experiments on the Pythia family of LLMs (different model parameter sizes) across six datasets. Results show that GI-MIA consistently ...",
+      "title": "GI-MIA: Group-Invariant Membership Inference Attacks ...",
+      "url": "https://aclanthology.org/2026.findings-emnlp.2/"
+    },
+    "https://arxiv.org/abs/2612.26569v1": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 5 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "Our exploratory four-dataset evaluation of CoDeC also shows weaker, inconsistent separation outside Pythia under strong domain and membership confounds.",
+      "title": "Memorization Diagnostics for Code LLMs Should Be ...",
+      "url": "https://arxiv.org/abs/2612.26569v1"
+    },
+    "https://atomgit.com/hf_mirrors/princeton-nlp/Sheared-LLaMA-2.7B.git": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Pythia-1.4B, 300B, 48.9. Sheared-LLaMA-1.3B, 50B, 51.0. 3B. Model, # Pre ... Bibtex. @article{xia2023sheared, title={Sheared llama: Accelerating language model ...",
+      "title": "hf-models/Sheared-LLaMA-2.7B",
+      "url": "https://atomgit.com/hf_mirrors/princeton-nlp/Sheared-LLaMA-2.7B.git"
+    },
+    "https://azumo.com/artificial-intelligence/ai-insights/top-open-source-llms": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "... language model. What makes it special is how smart it is about resource ... Pythia – The Transparent Research-First Model. Open source LLM Pythia. Pythia ...",
+      "title": "10 Best Open Source LLMs You Can Fine-Tune in 2026",
+      "url": "https://azumo.com/artificial-intelligence/ai-insights/top-open-source-llms"
+    },
+    "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "For Pythia, we define Rosetta Neurons using OPT–Pythia matches. For ... mechanistic interpretability remains largely a qualitative science, more ...",
+      "title": "Scaling Laws for Rosetta Neurons: Universality ...",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+    },
+    "https://charbelmalo.online/portfolio/nebulai": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "I built Nebul.AI to explore language model weights in a browser and test how ... I tracked “help” and “harm” at four checkpoints in one Pythia-70M training run.",
+      "title": "Nebul.AI | Charbel Malo",
+      "url": "https://charbelmalo.online/portfolio/nebulai"
+    },
+    "https://community.wolfram.com/t/does-inventive-problem-solving-scale-down-testing-business-triz-prompts-on-pythia-language-models-with-an-llm-judge/28879": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "Does inventive problem-solving scale down? Testing Business TRIZ prompts on Pythia language models with an LLM judge.",
+      "title": "Does inventive problem-solving scale down? Testing ...",
+      "url": "https://community.wolfram.com/t/does-inventive-problem-solving-scale-down-testing-business-triz-prompts-on-pythia-language-models-with-an-llm-judge/28879"
+    },
+    "https://datarootlabs.com/blog/ai-ancient-texts": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 13 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "The best language model, Claude 3.5 Sonnet, had a CER of 71.17%. ... Ithaca itself follows Pythia, a restoration model its authors published in 2019.",
+      "title": "AI and Ancient Texts: Who Does the Reading",
+      "url": "https://datarootlabs.com/blog/ai-ancient-texts"
+    },
+    "https://dev.to/jrvr16f84/open-neural-bus-portable-hot-swappable-expert-cartridges-nmod-across-frozen-transformers-a9n": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 8 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "5-0.5B → Pythia-1.4B (GPT-NeoX): 100% / 100% / 66.7% (carried-prefix run; PPL 30.84 ); Qwen2.5-0.5B → Granite-3.3-2B (IBM tokenizer): 100% / 100% / 100 ...",
+      "title": "Portable, Hot-Swappable Expert Cartridges (.nmod) Across ...",
+      "url": "https://dev.to/jrvr16f84/open-neural-bus-portable-hot-swappable-expert-cartridges-nmod-across-frozen-transformers-a9n"
+    },
+    "https://dev.to/mohamed_bal/relay-or-counterweight-what-attention-head-ablation-actually-measures-5hfe": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 19 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Pythia: later blocks can oppose ablation without dropout ; Pythia-160M, Indirect object identification (IOI), 10, +0.06 ; Pythia-410M, Induction, 10, −0.73.",
+      "title": "Relay or Counterweight? What Attention-Head Ablation ...",
+      "url": "https://dev.to/mohamed_bal/relay-or-counterweight-what-attention-head-ablation-actually-measures-5hfe"
+    },
+    "https://docs.aws.amazon.com/sagemaker/latest/dg/autopilot-llms-finetuning-models.html": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "09.12.2026",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Dolly 12B is a 12 billion parameter instruction-following large language model based on pythia-12b . It is trained on the instruction/response fine tuning ...",
+      "title": "Supported large language models for fine-tuning",
+      "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/autopilot-llms-finetuning-models.html"
+    },
+    "https://docs.cloud.google.com/gemini/platform/models/open-models/use-vllm?hl=es-419": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 6 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "MosaicML, MPT (7B, 30B) y variantes (Instruct, Chat), MPT-7B-StoryWriter-65k ; OpenAI, GPT-2, GPT-3, GPT-4, GPT-NeoX ; Together AI, RedPajama, Pythia ; Stability ...",
+      "title": "Entrega de vLLM para modelos de lenguaje de solo texto y ...",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/open-models/use-vllm?hl=es-419"
+    },
+    "https://explainx.ai/blog/rosetta-neurons-scaling-law-berkeley-neurips-shared-neurons-shrinking-fraction-december-2026": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 3 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "It does not describe an OpenAI product, and the models studied are open ones such as Pythia, OPT, GPT-2 and Qwen-2.5. ... language model, then segment with SAM.",
+      "title": "Rosetta Neurons Scaling Law: Why Shared Neurons Shrink",
+      "url": "https://explainx.ai/blog/rosetta-neurons-scaling-law-berkeley-neurips-shared-neurons-shrinking-fraction-december-2026"
+    },
+    "https://huggingface.co/collections/jin0x/transformers": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 7 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Transformers. updated 5 days ago. Upvote. -. Sort: Collection. EleutherAI/pythia-6.9b. Text Generation • 7B • Updated Mar 10, 2025 • 19.5k • 69 · Upvote. -.",
+      "title": "Transformers - a jin0x Collection",
+      "url": "https://huggingface.co/collections/jin0x/transformers"
+    },
+    "https://huggingface.co/join?next=%2Frickpazzi%2Fpythia-160m-sd-500-c4-3b": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 14 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+      "title": "Ohne Titel",
+      "url": "https://huggingface.co/join?next=%2Frickpazzi%2Fpythia-160m-sd-500-c4-3b"
+    },
+    "https://huggingface.co/papers?q=TinyLLaVA-1.4B": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 17 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "On ARC-Easy and ARC-Challenge, Arkios exceeds three comparably sized open models (Pythia-1.4B, TinyLlama-1.1B, OLMo-1B) despite an order of magnitude fewer ...",
+      "title": "Daily Papers",
+      "url": "https://huggingface.co/papers?q=TinyLLaVA-1.4B"
+    },
+    "https://hype.replicate.dev/": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 7 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM ... 357. thedatumorg/pythia ⭐ 12. A unified time-series forecasting library in ...",
+      "title": "Hype - ML/AI News",
+      "url": "https://hype.replicate.dev/"
+    },
+    "https://lifeofresearch.com/preprints/377/files/417/an-empty-prompt-is-not-a-baseline.pdf": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 7 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "Pythia, minor prompt changes extra data extracted over 20%. More et al ... Analysing The Impact of. Sequence Composition on Language Model Pre-Training.",
+      "title": "An Empty Prompt Is Not a Baseline: What Isolated-Prefix",
+      "url": "https://lifeofresearch.com/preprints/377/files/417/an-empty-prompt-is-not-a-baseline.pdf"
+    },
+    "https://lilithai.dev/radar/scaling-laws-for-rosetta-neurons-universality-superposition-and-speciali?lang=en": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "The language experiments included Pythia, GPT-2, OPT and Qwen-2.5 ... That is a sobering result for mechanistic interpretability. Scaling appears ...",
+      "title": "Shared neurons grow more slowly than models. Most of the ...",
+      "url": "https://lilithai.dev/radar/scaling-laws-for-rosetta-neurons-universality-superposition-and-speciali?lang=en"
+    },
+    "https://llmmodels.org/models/changes/": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "pythia-14m-seed6 (EleutherAI, Jan 2024, open); pythia-160m-seed6 (EleutherAI, Jan 2024, open); pythia-160m-seed9 (EleutherAI, Jan 2024, open); pythia-160m ...",
+      "title": "AI model change log: prices, retirements and new models",
+      "url": "https://llmmodels.org/models/changes/"
+    },
+    "https://neurips.cc/virtual/2026/poster/148508": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 8 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "In Pythia-410M specialists for math (GSM8K), multitask knowledge (MMLU), and biomedical QA (PubMedQA), single-patch localization ranks first on every domain ...",
+      "title": "Specialist Mediators: Causal Localization of Dense Fine ...",
+      "url": "https://neurips.cc/virtual/2026/poster/148508"
+    },
+    "https://neurips.cc/virtual/2026/poster/151787": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 8 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "Controls for Comparing Language Model Training Dynamics. Hak Hyun Kim ⋅ Yash ... Across five controlled tasks and 29 Pythia/PolyPythias training runs ...",
+      "title": "Internal Before Behaviour? Controls for Comparing ...",
+      "url": "https://neurips.cc/virtual/2026/poster/151787"
+    },
+    "https://opencsg.com/models/stillerman/expert-eli5?tab=summary": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 1 Tag",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "expert-eli5模型是在EleutherAI/pythia-1b-deduped的基础上进行微调的版本，但其具体数据集、模型描述、用途和限制、训练和评估数据等详细信息尚待补充。",
+      "title": "expert-eli5 - 开源模型- stillerman",
+      "url": "https://opencsg.com/models/stillerman/expert-eli5?tab=summary"
+    },
+    "https://opencsg.com/models/stillerman/expert-uspto-perplexity-investigation?tab=summary": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "expert-uspto-perplexity-investigation模型是基于EleutherAI/pythia-1b-deduped的微调版本，核心功能是文本生成。该模型采用Adam优化器，并使用了线性学习率调度策略 ...",
+      "title": "expert-uspto-perplexity-investigation - 开源模型- stillerman",
+      "url": "https://opencsg.com/models/stillerman/expert-uspto-perplexity-investigation?tab=summary"
+    },
+    "https://qingkeai.online/blog/from-MUDDFormer-to-LoomFormer": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 21 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia-12B。而当我们停下来审视最终架构时，发现之前堆上去的各种复杂设计和丑陋补丁全被剃光了，只剩下一套简洁、对称和统一的结构，才恍惚有种“蓦然回首，那人却在 ...",
+      "title": "从MUDDFormer 到LoomFormer：探寻动态残差流架构的下 ...",
+      "url": "https://qingkeai.online/blog/from-MUDDFormer-to-LoomFormer"
+    },
+    "https://seekingalpha.com/article/4976341-agentic-ai-to-drive-hybrid-ai-adoption": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 8 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "AI Agent Machine Learning Large Language Model Prompt Futuristic Technology ... Pythia Research. AstraZeneca: The Ideal Defensive Growth Stock For A Jittery ...",
+      "title": "Agentic AI To Drive Hybrid AI Adoption",
+      "url": "https://seekingalpha.com/article/4976341-agentic-ai-to-drive-hybrid-ai-adoption"
+    },
+    "https://www.arxivdaily.com/papers/2612.22864": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "... Pythia 多规模随机种子的1-back ... A Unifying Perspective on Language Model Representations: From Filler-Role Structure to Mechanistic Interpretability.",
+      "title": "可解释性（命题式与机制式）需要行为｜arXiv 2612.22864",
+      "url": "https://www.arxivdaily.com/papers/2612.22864"
+    },
+    "https://www.evalsuites.com/compare/lm-evaluation-harness-vs-inspect-ai": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 5 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Compare EleutherAI lm-evaluation-harness and UK AISI Inspect AI: YAML log ... pythia-160m,dtype=auto \\ --tasks hellaswag \\ --limit 20 # 2) UK AISI ...",
+      "title": "lm-evaluation-harness vs Inspect AI | Eval Suites",
+      "url": "https://www.evalsuites.com/compare/lm-evaluation-harness-vs-inspect-ai"
+    },
+    "https://www.facebook.com/groups/378057906227995/posts/2092572514776517/": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "PYTHIA is a suite of large language models developed by EleutherAI, designed for research in natural language processing. Named after the Oracle of...",
+      "title": "PYTHIA large language models for natural ...",
+      "url": "https://www.facebook.com/groups/378057906227995/posts/2092572514776517/"
+    },
+    "https://www.facebook.com/groups/944464287095621/posts/1750482789827096/": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "https://github.com/EleutherAI/gpt-neox GPT4ALL gpt4all: a chatbot trained ... https://github.com/EleutherAI/polyglot Pythia Interpreting Autoregressive ...",
+      "title": "🎀58k 2023 model repo be following OREG PAPERS",
+      "url": "https://www.facebook.com/groups/944464287095621/posts/1750482789827096/"
+    },
+    "https://www.instagram.com/reel/Dg77v_AO-Zu/": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm machinelearning deepseek llama chatgpt gemini claude genai aiexplained ...",
+      "title": "As AI becomes part of everyday life, a debate over how AI ...",
+      "url": "https://www.instagram.com/reel/Dg77v_AO-Zu/"
+    },
+    "https://www.instagram.com/reel/DgsfaievtJv/": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 1 Woche",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... EleutherAI Pythia README. #AI #OpenSource #OpenWeights #OpenSourceAI #LLM AItools smallbusiness. pelican_ai · Video by Kai | AI for Creators on November 19 ...",
+      "title": "In an open model situationship",
+      "url": "https://www.instagram.com/reel/DgsfaievtJv/"
+    },
+    "https://www.instagram.com/reel/DgyhvSUCz3B/": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 6 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm machinelearning deepseek llama chatgpt gemini claude genai aiexplained ...",
+      "title": "Open weights isn't the same as open source. A lot of AI models ...",
+      "url": "https://www.instagram.com/reel/DgyhvSUCz3B/"
+    },
+    "https://www.linkedin.com/posts/prem-natarajan-ai_aimodels-opensourceai-aiadoption-activity-7538958667610566656-_bvy": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia (EleutherAI), LLM360 K2. Choose it when: you need research, audits or full transparency. 3. Open API: you rent the model Your ...",
+      "title": "#aimodels #opensourceai #aiadoption | Prem N.",
+      "url": "https://www.linkedin.com/posts/prem-natarajan-ai_aimodels-opensourceai-aiadoption-activity-7538958667610566656-_bvy"
+    },
+    "https://www.reddit.com/r/LocalLLM/comments/1ymn2to/i_built_a_zerotext_liegroup_so64_episodic_memory/": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... EleutherAI/pythia-410m`, `IBM Granite-4.0-350M` Hybrid Mamba-2 SSM ... - `Pythia-410M (GPT-NeoX d=1024) -> SmolLM2-360M (Llama d=960)`: **8/8 (100 ...",
+      "title": "I built a zero-text Lie-group (SO(64)) episodic memory on ...",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1ymn2to/i_built_a_zerotext_liegroup_so64_episodic_memory/"
+    },
+    "https://www.tr.freelancer.com/freelancers/falkland-islands-islas-malvinas?bypass_object_storage=true": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 24 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia EleutherAI; Gemini; Stability AI (StableLM); Mistral; Llama (Meta AI); Command R (Cohere); Megatron Turing NVIDIA + Microsoft; Mixtral (Mistral AI) ...",
+      "title": "Freelancers in Falkland Islands (Malvinas) For Hire",
+      "url": "https://www.tr.freelancer.com/freelancers/falkland-islands-islas-malvinas?bypass_object_storage=true"
+    },
+    "https://www.typingmind.com/lb/skills/davila7-pyvene-interventions": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 1 Tag",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "... mechanistic-interpretability-pyvene .claude/skills/pyvene-interventions ... Pythia; Mistral / Mixtral; OPT; BLIP (vision-language); ESM (protein models); Mamba ...",
+      "title": "Pyvene Interventions (Auteur: davila7) — KI-Skill fir all LLM",
+      "url": "https://www.typingmind.com/lb/skills/davila7-pyvene-interventions"
+    },
+    "https://www.youtube.com/@AI-Home-channel": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "LLaDA: A Language Model That Doesn't Write Left to Right | Open Models ... Pythia: 16 AI Models Built to Be Studied, Not Used | Open Models, Explained ...",
+      "title": "AI Home",
+      "url": "https://www.youtube.com/@AI-Home-channel"
+    },
+    "https://www.youtube.com/watch?v=9RUxNWviahM": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "vor 1 Woche",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "A bank wants its own language model, and the board asks: do we train one from scratch ... Pythia-70M run - An interview answer: choose model size and data ...",
+      "title": "Scaling Laws, Chinchilla & Mixture of Experts",
+      "url": "https://www.youtube.com/watch?v=9RUxNWviahM"
+    },
+    "https://x.com/Mayhem4Markets/status/2131394952449954068": {
+      "first_seen_at": "2026-12-17T13:49:23+00:00",
+      "google_date": "",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "A modern language model is a set of billions of numerical parameters. In ... The open-model projects, from BLOOM to Pythia to OLMo, exist because scientists need ...",
+      "title": "Open Models Are Free Speech",
+      "url": "https://x.com/Mayhem4Markets/status/2131394952449954068"
+    }
+  },
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
