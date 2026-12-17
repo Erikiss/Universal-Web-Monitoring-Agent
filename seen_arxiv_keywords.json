@@ -997,5 +997,29 @@
     "summary": "Kolmogorov-Arnold Networks (KANs) learn a univariate function on every edge, and where their training ends depends strongly on where it starts. Rigas et al.\\ showed this dependence and improved training by choosing the scale of the initial weights, which they linked to a well-conditioned neural tangent kernel (NTK). A scale, however, carries no information about the target, so every random start must still find the univariate pieces the target is made of. We instead initialize KANs by weight-space programming (WSP): a large language model (LLM) sees 40 samples of the target and writes all KAN ",
     "term": "weight-space programming",
     "title": "Initializing Kolmogorov-Arnold Networks by Weight-Space Programming"
+  },
+  "https://arxiv.org/abs/2612.25872": {
+    "authors": [
+      "Kuiye Ding",
+      "Zhen Huang",
+      "Han Chen",
+      "Ying Zhang",
+      "Lu Qin"
+    ],
+    "first_seen": "2026-12-17",
+    "published": "2026-12-16",
+    "summary": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a matched protocol across language models and four reasoning benchmarks, introducing the Format-Content Split (FCS) to disentangle recovering unparsed correct answers from genuine content improvements. Experiments show that WSP functions as a format and termination repair rather than a substitute for GR",
+    "term": "weight-space programming",
+    "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?"
+  },
+  "https://arxiv.org/abs/2612.26234": {
+    "authors": [
+      "Luis Sobrecueva Menendez"
+    ],
+    "first_seen": "2026-12-17",
+    "published": "2026-12-16",
+    "summary": "In weight-space programming (WSP), a large language model (LLM) writes the weights of a small neural network by hand, without gradient descent. On tabular data, recent work finds that such networks are competitive with fitted learners, but it evaluates them on public benchmarks that the LLM may have memorised, so it cannot tell domain knowledge from recognition of the dataset. We test WSP on 9 binary classification tasks built from data recorded after the model's training cutoff (July-November 2026), each in a named version and in a blind version with scrambled, anonymous columns, plus a negat",
+    "term": "weight-space programming",
+    "title": "Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data"
   }
 }
