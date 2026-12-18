@@ -155,6 +155,10 @@
     "title": "Can SAEs Capture Neural Geometry?",
     "first_seen": "2026-07-28T18:51:09+00:00"
   },
+  "https://goodfire.ai/research/concept-invariance-radiology": {
+    "title": "Concept Invariance Radiology",
+    "first_seen": "2026-12-18T18:50:46+00:00"
+  },
   "https://goodfire.ai/research/covariance-pooling": {
     "title": "Covariance-based Sequence Pooling",
     "first_seen": "2026-07-28T18:51:09+00:00"
