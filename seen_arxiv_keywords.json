@@ -1021,5 +1021,53 @@
     "summary": "In weight-space programming (WSP), a large language model (LLM) writes the weights of a small neural network by hand, without gradient descent. On tabular data, recent work finds that such networks are competitive with fitted learners, but it evaluates them on public benchmarks that the LLM may have memorised, so it cannot tell domain knowledge from recognition of the dataset. We test WSP on 9 binary classification tasks built from data recorded after the model's training cutoff (July-November 2026), each in a named version and in a blind version with scrambled, anonymous columns, plus a negat",
     "term": "weight-space programming",
     "title": "Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data"
+  },
+  "https://arxiv.org/abs/2612.27474": {
+    "authors": [
+      "Martin Krüger",
+      "David Exler",
+      "Markus Reischl",
+      "Mark Schutera"
+    ],
+    "first_seen": "2026-12-18",
+    "published": "2026-12-16",
+    "summary": "Recent research has added another skill to the list of Large Language Model (LLM) capabilities: Weight-space programming (WSP). WSP describes the act of an LLM directly reading, editing, and writing the weights of neural networks. This new paradigm opens new options in the field of deep learning. While frontier models have demonstrated WSP capabilities across multiple applications, a broad assessment of open-weight models on WSP is still missing. Our experiments entail network understanding, repairing, and writing tasks and cover 14 open-weight models with sizes between 30B and 550B parameters",
+    "term": "weight-space programming",
+    "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs"
+  },
+  "https://arxiv.org/abs/2612.28354": {
+    "authors": [
+      "Civitarese Gabriele"
+    ],
+    "first_seen": "2026-12-18",
+    "published": "2026-12-17",
+    "summary": "Self-supervised learning and sensor foundation models mitigate label scarcity in sensor-based Human Activity Recognition (HAR) by learning representations from unlabeled sensor datasets. Recently, Weight-Space Programming (WSP) emerged as an alternative to construct neural networks by translating domain knowledge into numerical weights through a large language model (LLM). In this paper, we investigate whether LLMs can program neural HAR encoders using domain knowledge about inertial sensing and movement. We conduct an investigation across seven neural architectures, six wearable HAR datasets,",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition"
+  },
+  "https://arxiv.org/abs/2612.29121": {
+    "authors": [
+      "Lorenzo Calisti",
+      "Leonardo Bigelli",
+      "Emanuele Lattanzi"
+    ],
+    "first_seen": "2026-12-18",
+    "published": "2026-12-17",
+    "summary": "Weight-Space Programming (WSP) is a recent development in which general-purpose Large Language Models (LLMs) directly write the parameters of neural networks instead of learning them through gradient-based optimization. This work presents an empirical investigation of WSP for wearable Human Activity Recognition (HAR). Three Claude models (Haiku, Sonnet and Opus) are instructed to assign the weights and biases of a fixed, zero-initialized one-dimensional convolutional neural network on four public datasets, following a progressive protocol in which the available information increases from domai",
+    "term": "weight-space programming",
+    "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs"
+  },
+  "https://arxiv.org/abs/2612.29333": {
+    "authors": [
+      "Ziqian Wang",
+      "Haoyang Wu",
+      "Fan Yang",
+      "Dmitry Berenson"
+    ],
+    "first_seen": "2026-12-18",
+    "published": "2026-12-17",
+    "summary": "Can a vision-language model (VLM) use its knowledge of a task to control a dexterous hand without being queried at every control step? We introduce WISP (Weight-space Iterative Synthesis of Policies), in which a VLM designs a small neural network and writes its weights from scratch. During each rollout, the network controls the hand using joint and tactile feedback. Between rollouts, the VLM reviews camera images and sensor traces to revise the policy without gradients, demonstrations, rewards, or success labels. In simulation, WISP used at most 32 rollouts per task and achieved success rates ",
+    "term": "weight-space programming",
+    "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming"
   }
 }
