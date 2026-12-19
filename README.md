@@ -7,6 +7,7 @@ This repository runs scheduled GitHub Actions jobs that monitor research sources
 - **arXiv AI Top Papers** (weekly): ranks the last 7 days of AI-related arXiv submissions by reference count and by citation-weighted references.
 - **Lab Publications filter** (temporarily disabled): matched arXiv papers against a list of lab names.
 - **Pythia Google watch**: daily Google web search for the EleutherAI Pythia models, with a 24-hour search, overlapping outage catch-up, relevance filtering and a persistent outbox. All queued hits are bundled into one Pushover-mail digest per run, with a link to the full report. Requires the additional `SERPAPI_API_KEY` search secret. [Setup and coverage](PYTHIA_GOOGLE_WATCH.md).
+- **RSI web watch**: daily Google web search for recursive self-improvement, automated AI research and intelligence-explosion forecasts, above all at frontier AI companies, plus blog posts on the topic. Hits are tagged by company, blog, paper and forecast and bundled into one Pushover-mail digest per run. Uses the same `SERPAPI_API_KEY`. [Setup and coverage](RSI_WATCH.md).
 - **Competition Tracer**: extensible daily tracking of TIG algorithm submissions, Sakana Core War / Digital Red Queen, Sudoku-Bench status and related assembly/evolution papers, including Google's Paradigms of Intelligence research. Per-source depth, cumulative reports and one daily email digest use the existing SMTP/Pushover route. [Sources, setup and coverage](COMPETITION_TRACER.md).
 
 ## Conventions
