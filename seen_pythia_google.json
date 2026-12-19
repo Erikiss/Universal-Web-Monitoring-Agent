@@ -3070,14 +3070,27 @@
       "url": "https://zhuanlan.zhihu.com/p/2096482642027983491"
     }
   },
-  "last_attempt_at": "2026-12-18T13:25:50+00:00",
-  "last_errors": [
-    "24 Stunden: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten",
-    "Überlappung/Nachholen: 10 Tage: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten",
-    "Ergänzende Modellsuche: 10 Tage: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten"
-  ],
-  "last_success_at": "2026-12-10T23:35:11+00:00",
-  "pending": {},
+  "last_attempt_at": "2026-12-19T12:48:25+00:00",
+  "last_errors": [],
+  "last_success_at": "2026-12-19T12:48:25+00:00",
+  "pending": {
+    "https://www.kaggle.com/models/keras/pythia/keras/pythia_14m_en/1": {
+      "first_seen_at": "2026-12-19T12:48:25+00:00",
+      "google_date": "vor 22 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Open GPT-NeoX language models from EleutherAI trained on the Pile, for language-model research and text generation.",
+      "title": "Keras | Pythia",
+      "url": "https://www.kaggle.com/models/keras/pythia/keras/pythia_14m_en/1"
+    },
+    "https://www.legalpythia.com/pricing": {
+      "first_seen_at": "2026-12-19T12:48:25+00:00",
+      "google_date": "vor 6 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "Legal-Pythia ... Pythia's legal expertise and AI code with Ambrosys's mantik MLOps platform. The initial shared language model was deployed within one week.",
+      "title": "SaaS Development & AI Pricing, Fixed Prices",
+      "url": "https://www.legalpythia.com/pricing"
+    }
+  },
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
