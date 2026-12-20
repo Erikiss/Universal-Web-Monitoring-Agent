@@ -31,7 +31,7 @@
     "GitHub Metadaten smikoo1000-svg/Fnf": "FetchError: HTTP 404: https://api.github.com/repos/smikoo1000-svg/Fnf",
     "Hugging Face Modell standardmodelbio/SMB-v1-1.7B-Structure": "FetchError: HTTP 401: https://huggingface.co/api/models/standardmodelbio/SMB-v1-1.7B-Structure"
   },
-  "last_checked": "2026-12-19T13:30:11+00:00",
+  "last_checked": "2026-12-20T13:41:43+00:00",
   "observations": {
     "arxiv": {
       "links": [],
@@ -1697,6 +1697,14 @@
       ],
       "related": true,
       "stamp": "e4ce86116c5d43381cf29753ff8a59192a8362908ed7f1245ec2ecfbb3dabae4"
+    },
+    "Softjey/Mysiv_nosql_2": {
+      "exact_paper": false,
+      "links": [
+        "https://huggingface.co/allenai/specter2_base"
+      ],
+      "related": true,
+      "stamp": "2b85e2322cdbe5449246f4ff403bf844a4ab0ee3374c5c7aa0a2d1855baf7d88"
     },
     "Sound-of-AI-Lab-Open-Science/JEPA-reproduce-music-jepa-lightning": {
       "exact_paper": false,
