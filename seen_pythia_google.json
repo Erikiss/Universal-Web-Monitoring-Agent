@@ -1,5 +1,14 @@
 {
   "delivered": {
+    "https://aclanthology.org/2026.emnlp-main.2190/": {
+      "delivered_at": "2026-12-20T12:55:05+00:00",
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Public-data and Pythia-410M pilots instead evaluate recovery of the quotient estimand induced by chosen nuisance supports, not an externally validated semantic ...",
+      "title": "A Sample-Complexity Theory of Polysemantic Contrast Pairs",
+      "url": "https://aclanthology.org/2026.emnlp-main.2190/"
+    },
     "https://aclanthology.org/2026.emnlp-main.732/": {
       "delivered_at": "2026-10-24T11:40:20+00:00",
       "first_seen_at": "2026-10-24T11:40:00+00:00",
@@ -882,6 +891,15 @@
       "title": "Commits · EleutherAI/pythia-2.8b",
       "url": "https://huggingface.co/EleutherAI/pythia-2.8b/commits/68a7388c2529be5516b6474d26915464e8e39053"
     },
+    "https://huggingface.co/EleutherAI/pythia-70m-seed8/delete/main/config.json": {
+      "delivered_at": "2026-12-20T12:55:05+00:00",
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 16 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "We're on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "The AI community building the future.",
+      "url": "https://huggingface.co/EleutherAI/pythia-70m-seed8/delete/main/config.json"
+    },
     "https://huggingface.co/EleutherAI/sae-pythia-70m-32k/blame/main/layers.3/sae.safetensors": {
       "delivered_at": "2026-12-07T20:15:44+00:00",
       "first_seen_at": "2026-12-07T20:15:04+00:00",
@@ -909,6 +927,15 @@
       "title": "Ppear/pythia-6.9b-grpo at 70e676d",
       "url": "https://huggingface.co/Ppear/pythia-6.9b-grpo/tree/70e676d752b69049e5ab722b4bdc2d7c92ebe861"
     },
+    "https://huggingface.co/XiangPan/pythia-410m-42-123/blame/4b8d0e884a0341f604ef84b472b1888d18cc8b52/checkpoint-5300/latest": {
+      "delivered_at": "2026-12-20T12:55:05+00:00",
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 22 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+      "title": "Ohne Titel",
+      "url": "https://huggingface.co/XiangPan/pythia-410m-42-123/blame/4b8d0e884a0341f604ef84b472b1888d18cc8b52/checkpoint-5300/latest"
+    },
     "https://huggingface.co/arrahman786/NexVora-TinyMind-14M": {
       "delivered_at": "2026-12-11T23:58:05+00:00",
       "first_seen_at": "2026-12-11T23:57:16+00:00",
@@ -926,6 +953,15 @@
       "snippet": "Transformers. updated 5 days ago. Upvote. -. Sort: Collection. EleutherAI/pythia-6.9b. Text Generation • 7B • Updated Mar 10, 2025 • 19.5k • 69 · Upvote. -.",
       "title": "Transformers - a jin0x Collection",
       "url": "https://huggingface.co/collections/jin0x/transformers"
+    },
+    "https://huggingface.co/dark-harold/models": {
+      "delivered_at": "2026-12-20T12:55:05+00:00",
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "dark-harold/bwsk-pythia-70m. Text Generation • Updated Mar 4 · dark-harold/bwsk-pythia-410m. Text Generation • Updated Mar 4 · dark-harold/ ...",
+      "title": "dark-harold (dark-harold) – Models",
+      "url": "https://huggingface.co/dark-harold/models"
     },
     "https://huggingface.co/datasets/suchirsalhan/beetle-phase-transition/resolve/8f2e2cefbd65b42f521afc54a38715bb2e066578/dev_transitions/_agg/PolyPythias/per_run_tau.csv?download=true": {
       "delivered_at": "2026-12-15T02:49:51+00:00",
@@ -1070,6 +1106,15 @@
       "snippet": "... language model (LLM) agent memory systems fail to preserve it. Existing ... We show that StreamingLLM can enable Llama-2, MPT, Falcon, and Pythia to ...",
       "title": "Daily Papers",
       "url": "https://huggingface.co/papers?q=dialogue+streams"
+    },
+    "https://huggingface.co/qing-yao/ppt-pythia-1b-iid500-current_ce-seed208-stage2/commit/84ef7f1c7aad7d4979b7be703418e541d3b0d955.diff?file=checkpoint-24000%2Ftokenizer.json": {
+      "delivered_at": "2026-12-20T12:55:05+00:00",
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 16 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+      "title": "Ohne Titel",
+      "url": "https://huggingface.co/qing-yao/ppt-pythia-1b-iid500-current_ce-seed208-stage2/commit/84ef7f1c7aad7d4979b7be703418e541d3b0d955.diff?file=checkpoint-24000%2Ftokenizer.json"
     },
     "https://huggingface.co/sashaboguraev/pythia-160m-ppt-music_steps500-seed324/tree/main/stage1/checkpoint-200": {
       "delivered_at": "2026-12-08T19:07:25+00:00",
@@ -1376,6 +1421,15 @@
       "snippet": "In language-model experiments, MUDDPythia-2.8B nearly matches Pythia-6.9B: both reach perplexity 6.29, with 55.0% versus 55.1% zero-shot accuracy. It is ...",
       "title": "Breaking Residual Bottlenecks in Transformers via ...",
       "url": "https://openresearch.sh/abs/2502.12170"
+    },
+    "https://openreview.net/attachment?id=lKkbcPAwpU&name=pdf": {
+      "delivered_at": "2026-12-20T12:55:05+00:00",
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 1 Tag",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "0.62 for the two Pythia-410m readers at their own L∗. The donor layer barely matters (Appendix C). 90. Which maps work, and why the isometry fails (Figure ...",
+      "title": "Memory Transplants: Can One Network Read Another ...",
+      "url": "https://openreview.net/attachment?id=lKkbcPAwpU&name=pdf"
     },
     "https://openreview.net/forum?id=0K0KzH6eJc": {
       "delivered_at": "2026-11-17T16:30:33+00:00",
@@ -1701,6 +1755,15 @@
       "title": "Google Gets the Thank-You - by Pedro Dias - The Inference",
       "url": "https://theinference.io/p/google-gets-the-thank-you"
     },
+    "https://tiagojacinto.eu/visual-essays/": {
+      "delivered_at": "2026-12-20T12:55:05+00:00",
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 14 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "Pythia. Do machines agree on our future? 24 language models forecast humanity to the year 10000, blind to each other. Where do they agree?",
+      "title": "Visual essays - Tiago Jacinto",
+      "url": "https://tiagojacinto.eu/visual-essays/"
+    },
     "https://ubuntu9media.co.za/2026/10/19/open-source-vs-open-weight-vs-proprietary-ai/": {
       "delivered_at": "2026-10-20T12:15:43+00:00",
       "first_seen_at": "2026-10-20T12:15:31+00:00",
@@ -1772,6 +1835,15 @@
       "snippet": "Le modèle : Pythia-70m, un petit modèle de langage de 70 millions de ... Biderman et al., Pythia: A Suite for Analyzing Large Language Models Across ...",
       "title": "Nous avons testé PANAME : après adaptation, les textes d' ...",
       "url": "https://www.abakus-securite.fr/veille/test-paname-memorisation.html"
+    },
+    "https://www.aigcage.com/papers/inference-optimization": {
+      "delivered_at": "2026-12-20T12:55:05+00:00",
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 3 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia-1.4B. Mean gradient cosine is at least 0.98 in the GPT-2 Medium replay and the Pythia-1.4B 10k-step cohort (5 seeds, +1.14% validation perplexity).",
+      "title": "生成模型与LLM推理优化论文｜AIGCage",
+      "url": "https://www.aigcage.com/papers/inference-optimization"
     },
     "https://www.aigcage.com/papers/llm-theory": {
       "delivered_at": "2026-12-09T21:46:08+00:00",
@@ -1880,6 +1952,15 @@
       "snippet": "Pythia-160MOLMo-2-1B Qwen3.5-4B Llama-3.1-8BGemma-3-12b. 0.0. 0.2. 0.4. 0.6 ... Pythia-410M Pythia-1.4B OLMo-2-1B Pythia-1B. Model. 0.00. 0.05. 0.10. 0.15. 0.20.",
       "title": "The Residual Stream's Effective Depth",
       "url": "https://www.barakgahtan.com/files/The-Residual-Streams-Effective-Depth-ACML2026-supplement.pdf"
+    },
+    "https://www.benchleader.com/de/models/openassistant-pythia-12b": {
+      "delivered_at": "2026-12-20T12:55:05+00:00",
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Im Detail. Openassistant Pythia 12B ist ein Modell von Open Assistant. Es ist noch nicht gerankt: Der Index braucht mindestens fünf unabhängige Ergebnisse aus ...",
+      "title": "Openassistant Pythia 12B: Benchmarks, Ranking & Tempo",
+      "url": "https://www.benchleader.com/de/models/openassistant-pythia-12b"
     },
     "https://www.br.freelancer.com/freelancers/angola/database-development": {
       "delivered_at": "2026-10-26T13:38:11+00:00",
@@ -2087,6 +2168,15 @@
       "snippet": "... Pythia from EleutherAI, which emphasize reproducibility and transparency. Their specific releases and licenses should still be examined individually. 4. The ...",
       "title": "Open-weight vs proprietary llm comparison 2026",
       "url": "https://www.facebook.com/kdnuggets/posts/open-weight-or-proprietary-llm-in-2026-the-answer-comes-down-to-four-questions-h/1616843350472095/"
+    },
+    "https://www.facebook.com/photo.php?fbid=1719660826354980&set=a.158570332464045&type=3": {
+      "delivered_at": "2026-12-20T12:55:05+00:00",
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "... Pythia, It worked on every single one. We ... Right now, every time you prompt a large language model, it operates on a strict, one-way assembly line.",
+      "title": "Transformers are officially cooked ...",
+      "url": "https://www.facebook.com/photo.php?fbid=1719660826354980&set=a.158570332464045&type=3"
     },
     "https://www.facebook.com/techtoheart/posts/sensitive-workflows-may-finally-fit-frontier-models-openai-is-testing-private-in/122136457287372483/": {
       "delivered_at": "2026-11-28T15:51:17+00:00",
@@ -2655,6 +2745,15 @@
       "title": "Dolly AI 2.0: Open Source and Commercial AI Model",
       "url": "https://www.neoteo.com/en/dolly-ai-an-open-source-ai-designed-for-commercial-use"
     },
+    "https://www.orcarouter.ai/de/models/heegyu/wizardvicuna-uncensored-pythia-160m-deduped": {
+      "delivered_at": "2026-12-20T12:55:05+00:00",
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 23 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Offene Gewichte von WizardVicuna-Uncensored-pythia-160m-deduped: Lizenz Apache 2.0. Spezifikationen, GPU-Anforderungen und wie du es ausführst.",
+      "title": "WizardVicuna-Uncensored-pythia-160m-deduped",
+      "url": "https://www.orcarouter.ai/de/models/heegyu/wizardvicuna-uncensored-pythia-160m-deduped"
+    },
     "https://www.preprints.org/frontend/manuscript/b58fbeb4611ab131f1c31f983b0eb0d6/download_pub": {
       "delivered_at": "2026-11-24T18:22:07+00:00",
       "first_seen_at": "2026-11-24T18:21:39+00:00",
@@ -2889,6 +2988,15 @@
       "title": "Delete 4 Words, and AI Gets Dumb (Attention Sinks) #llms ...",
       "url": "https://www.youtube.com/shorts/Qs-vaC9eWCc"
     },
+    "https://www.youtube.com/shorts/bUTnvuqIomc": {
+      "delivered_at": "2026-12-20T12:55:05+00:00",
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 1 Tag",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia-160M (a small open AI model by EleutherAI, saved 154 times while it trained) to finish \"The capital of France is…\": → Save 0, before training ...",
+      "title": "I Watched a Real AI Sound Smart Before It Got Anything Right",
+      "url": "https://www.youtube.com/shorts/bUTnvuqIomc"
+    },
     "https://www.youtube.com/shorts/cJ9h9cFjs44": {
       "delivered_at": "2026-12-11T23:58:05+00:00",
       "first_seen_at": "2026-12-11T23:57:16+00:00",
@@ -2978,6 +3086,15 @@
       "snippet": "... pythia-1.4b) across 14 training checkpoints — and put the speedometer up against Charles Dickens. ⏱️ Chapters 0:00 The AI Speed Limit 0:35 Jakub ...",
       "title": "OpenAI Wants an AI Speed Limit — Measured by Surprise",
       "url": "https://www.youtube.com/watch?v=ZfDZqlUy6mc"
+    },
+    "https://www.youtube.com/watch?v=oqZD8oeyxP4": {
+      "delivered_at": "2026-12-20T12:55:05+00:00",
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia-12b, Qwen3-14b, OLMo-2-13B and Llama-3.1-8b, and showed that the ... mechanistic interpretability, neurosymbolic AI, large language models ...",
+      "title": "Do LLMs Secretly Think in Symbols? Hidden Structure in GPT- ...",
+      "url": "https://www.youtube.com/watch?v=oqZD8oeyxP4"
     },
     "https://x.com/BlancheMinerva/status/2124241027666158013": {
       "delivered_at": "2026-11-23T18:46:49+00:00",
@@ -3094,112 +3211,7 @@
     "Überlappung/Nachholen: 4 Tage: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten"
   ],
   "last_success_at": "2026-12-19T12:48:25+00:00",
-  "pending": {
-    "https://aclanthology.org/2026.emnlp-main.2190/": {
-      "first_seen_at": "2026-12-20T12:54:06+00:00",
-      "google_date": "",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "Public-data and Pythia-410M pilots instead evaluate recovery of the quotient estimand induced by chosen nuisance supports, not an externally validated semantic ...",
-      "title": "A Sample-Complexity Theory of Polysemantic Contrast Pairs",
-      "url": "https://aclanthology.org/2026.emnlp-main.2190/"
-    },
-    "https://huggingface.co/EleutherAI/pythia-70m-seed8/delete/main/config.json": {
-      "first_seen_at": "2026-12-20T12:54:06+00:00",
-      "google_date": "vor 16 Stunden",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "We're on a journey to advance and democratize artificial intelligence through open source and open science.",
-      "title": "The AI community building the future.",
-      "url": "https://huggingface.co/EleutherAI/pythia-70m-seed8/delete/main/config.json"
-    },
-    "https://huggingface.co/XiangPan/pythia-410m-42-123/blame/4b8d0e884a0341f604ef84b472b1888d18cc8b52/checkpoint-5300/latest": {
-      "first_seen_at": "2026-12-20T12:54:06+00:00",
-      "google_date": "vor 22 Stunden",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
-      "title": "Ohne Titel",
-      "url": "https://huggingface.co/XiangPan/pythia-410m-42-123/blame/4b8d0e884a0341f604ef84b472b1888d18cc8b52/checkpoint-5300/latest"
-    },
-    "https://huggingface.co/dark-harold/models": {
-      "first_seen_at": "2026-12-20T12:54:06+00:00",
-      "google_date": "vor 2 Tagen",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "dark-harold/bwsk-pythia-70m. Text Generation • Updated Mar 4 · dark-harold/bwsk-pythia-410m. Text Generation • Updated Mar 4 · dark-harold/ ...",
-      "title": "dark-harold (dark-harold) – Models",
-      "url": "https://huggingface.co/dark-harold/models"
-    },
-    "https://huggingface.co/qing-yao/ppt-pythia-1b-iid500-current_ce-seed208-stage2/commit/84ef7f1c7aad7d4979b7be703418e541d3b0d955.diff?file=checkpoint-24000%2Ftokenizer.json": {
-      "first_seen_at": "2026-12-20T12:54:06+00:00",
-      "google_date": "vor 16 Stunden",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
-      "title": "Ohne Titel",
-      "url": "https://huggingface.co/qing-yao/ppt-pythia-1b-iid500-current_ce-seed208-stage2/commit/84ef7f1c7aad7d4979b7be703418e541d3b0d955.diff?file=checkpoint-24000%2Ftokenizer.json"
-    },
-    "https://openreview.net/attachment?id=lKkbcPAwpU&name=pdf": {
-      "first_seen_at": "2026-12-20T12:54:06+00:00",
-      "google_date": "vor 1 Tag",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "0.62 for the two Pythia-410m readers at their own L∗. The donor layer barely matters (Appendix C). 90. Which maps work, and why the isometry fails (Figure ...",
-      "title": "Memory Transplants: Can One Network Read Another ...",
-      "url": "https://openreview.net/attachment?id=lKkbcPAwpU&name=pdf"
-    },
-    "https://tiagojacinto.eu/visual-essays/": {
-      "first_seen_at": "2026-12-20T12:54:06+00:00",
-      "google_date": "vor 14 Stunden",
-      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
-      "snippet": "Pythia. Do machines agree on our future? 24 language models forecast humanity to the year 10000, blind to each other. Where do they agree?",
-      "title": "Visual essays - Tiago Jacinto",
-      "url": "https://tiagojacinto.eu/visual-essays/"
-    },
-    "https://www.aigcage.com/papers/inference-optimization": {
-      "first_seen_at": "2026-12-20T12:54:06+00:00",
-      "google_date": "vor 3 Stunden",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "... Pythia-1.4B. Mean gradient cosine is at least 0.98 in the GPT-2 Medium replay and the Pythia-1.4B 10k-step cohort (5 seeds, +1.14% validation perplexity).",
-      "title": "生成模型与LLM推理优化论文｜AIGCage",
-      "url": "https://www.aigcage.com/papers/inference-optimization"
-    },
-    "https://www.benchleader.com/de/models/openassistant-pythia-12b": {
-      "first_seen_at": "2026-12-20T12:54:06+00:00",
-      "google_date": "vor 2 Tagen",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "Im Detail. Openassistant Pythia 12B ist ein Modell von Open Assistant. Es ist noch nicht gerankt: Der Index braucht mindestens fünf unabhängige Ergebnisse aus ...",
-      "title": "Openassistant Pythia 12B: Benchmarks, Ranking & Tempo",
-      "url": "https://www.benchleader.com/de/models/openassistant-pythia-12b"
-    },
-    "https://www.facebook.com/photo.php?fbid=1719660826354980&set=a.158570332464045&type=3": {
-      "first_seen_at": "2026-12-20T12:54:06+00:00",
-      "google_date": "",
-      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
-      "snippet": "... Pythia, It worked on every single one. We ... Right now, every time you prompt a large language model, it operates on a strict, one-way assembly line.",
-      "title": "Transformers are officially cooked ...",
-      "url": "https://www.facebook.com/photo.php?fbid=1719660826354980&set=a.158570332464045&type=3"
-    },
-    "https://www.orcarouter.ai/de/models/heegyu/wizardvicuna-uncensored-pythia-160m-deduped": {
-      "first_seen_at": "2026-12-20T12:54:06+00:00",
-      "google_date": "vor 23 Stunden",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "Offene Gewichte von WizardVicuna-Uncensored-pythia-160m-deduped: Lizenz Apache 2.0. Spezifikationen, GPU-Anforderungen und wie du es ausführst.",
-      "title": "WizardVicuna-Uncensored-pythia-160m-deduped",
-      "url": "https://www.orcarouter.ai/de/models/heegyu/wizardvicuna-uncensored-pythia-160m-deduped"
-    },
-    "https://www.youtube.com/shorts/bUTnvuqIomc": {
-      "first_seen_at": "2026-12-20T12:54:06+00:00",
-      "google_date": "vor 1 Tag",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "... Pythia-160M (a small open AI model by EleutherAI, saved 154 times while it trained) to finish \"The capital of France is…\": → Save 0, before training ...",
-      "title": "I Watched a Real AI Sound Smart Before It Got Anything Right",
-      "url": "https://www.youtube.com/shorts/bUTnvuqIomc"
-    },
-    "https://www.youtube.com/watch?v=oqZD8oeyxP4": {
-      "first_seen_at": "2026-12-20T12:54:06+00:00",
-      "google_date": "vor 2 Tagen",
-      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
-      "snippet": "... Pythia-12b, Qwen3-14b, OLMo-2-13B and Llama-3.1-8b, and showed that the ... mechanistic interpretability, neurosymbolic AI, large language models ...",
-      "title": "Do LLMs Secretly Think in Symbols? Hidden Structure in GPT- ...",
-      "url": "https://www.youtube.com/watch?v=oqZD8oeyxP4"
-    }
-  },
+  "pending": {},
   "schema_version": 1,
   "started_at": "2026-10-18T11:44:31+00:00"
 }
