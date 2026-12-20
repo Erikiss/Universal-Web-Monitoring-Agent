@@ -1,0 +1,1998 @@
+{
+  "checked_at": "2026-12-20T12:54:06+00:00",
+  "errors": [
+    "24 Stunden: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten",
+    "Überlappung/Nachholen: 4 Tage: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten"
+  ],
+  "last_success_at": "2026-12-19T12:48:25+00:00",
+  "new_count": 13,
+  "pending_count": 13,
+  "pending_results": [
+    {
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Public-data and Pythia-410M pilots instead evaluate recovery of the quotient estimand induced by chosen nuisance supports, not an externally validated semantic ...",
+      "title": "A Sample-Complexity Theory of Polysemantic Contrast Pairs",
+      "url": "https://aclanthology.org/2026.emnlp-main.2190/"
+    },
+    {
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 16 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "We're on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "The AI community building the future.",
+      "url": "https://huggingface.co/EleutherAI/pythia-70m-seed8/delete/main/config.json"
+    },
+    {
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 22 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+      "title": "Ohne Titel",
+      "url": "https://huggingface.co/XiangPan/pythia-410m-42-123/blame/4b8d0e884a0341f604ef84b472b1888d18cc8b52/checkpoint-5300/latest"
+    },
+    {
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 14 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "Pythia. Do machines agree on our future? 24 language models forecast humanity to the year 10000, blind to each other. Where do they agree?",
+      "title": "Visual essays - Tiago Jacinto",
+      "url": "https://tiagojacinto.eu/visual-essays/"
+    },
+    {
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 16 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+      "title": "Ohne Titel",
+      "url": "https://huggingface.co/qing-yao/ppt-pythia-1b-iid500-current_ce-seed208-stage2/commit/84ef7f1c7aad7d4979b7be703418e541d3b0d955.diff?file=checkpoint-24000%2Ftokenizer.json"
+    },
+    {
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 3 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia-1.4B. Mean gradient cosine is at least 0.98 in the GPT-2 Medium replay and the Pythia-1.4B 10k-step cohort (5 seeds, +1.14% validation perplexity).",
+      "title": "生成模型与LLM推理优化论文｜AIGCage",
+      "url": "https://www.aigcage.com/papers/inference-optimization"
+    },
+    {
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 23 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Offene Gewichte von WizardVicuna-Uncensored-pythia-160m-deduped: Lizenz Apache 2.0. Spezifikationen, GPU-Anforderungen und wie du es ausführst.",
+      "title": "WizardVicuna-Uncensored-pythia-160m-deduped",
+      "url": "https://www.orcarouter.ai/de/models/heegyu/wizardvicuna-uncensored-pythia-160m-deduped"
+    },
+    {
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 1 Tag",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "0.62 for the two Pythia-410m readers at their own L∗. The donor layer barely matters (Appendix C). 90. Which maps work, and why the isometry fails (Figure ...",
+      "title": "Memory Transplants: Can One Network Read Another ...",
+      "url": "https://openreview.net/attachment?id=lKkbcPAwpU&name=pdf"
+    },
+    {
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "dark-harold/bwsk-pythia-70m. Text Generation • Updated Mar 4 · dark-harold/bwsk-pythia-410m. Text Generation • Updated Mar 4 · dark-harold/ ...",
+      "title": "dark-harold (dark-harold) – Models",
+      "url": "https://huggingface.co/dark-harold/models"
+    },
+    {
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "Im Detail. Openassistant Pythia 12B ist ein Modell von Open Assistant. Es ist noch nicht gerankt: Der Index braucht mindestens fünf unabhängige Ergebnisse aus ...",
+      "title": "Openassistant Pythia 12B: Benchmarks, Ranking & Tempo",
+      "url": "https://www.benchleader.com/de/models/openassistant-pythia-12b"
+    },
+    {
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 1 Tag",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia-160M (a small open AI model by EleutherAI, saved 154 times while it trained) to finish \"The capital of France is…\": → Save 0, before training ...",
+      "title": "I Watched a Real AI Sound Smart Before It Got Anything Right",
+      "url": "https://www.youtube.com/shorts/bUTnvuqIomc"
+    },
+    {
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "snippet": "... Pythia-12b, Qwen3-14b, OLMo-2-13B and Llama-3.1-8b, and showed that the ... mechanistic interpretability, neurosymbolic AI, large language models ...",
+      "title": "Do LLMs Secretly Think in Symbols? Hidden Structure in GPT- ...",
+      "url": "https://www.youtube.com/watch?v=oqZD8oeyxP4"
+    },
+    {
+      "first_seen_at": "2026-12-20T12:54:06+00:00",
+      "google_date": "",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "snippet": "... Pythia, It worked on every single one. We ... Right now, every time you prompt a large language model, it operates on a strict, one-way assembly line.",
+      "title": "Transformers are officially cooked ...",
+      "url": "https://www.facebook.com/photo.php?fbid=1719660826354980&set=a.158570332464045&type=3"
+    }
+  ],
+  "queries": [
+    {
+      "label": "24 Stunden",
+      "q": "pythia",
+      "tbs": "qdr:d"
+    },
+    {
+      "label": "Überlappung/Nachholen: 4 Tage",
+      "q": "pythia",
+      "tbs": "qdr:d4"
+    },
+    {
+      "label": "Ergänzende Modellsuche: 4 Tage",
+      "q": "pythia (EleutherAI OR \"GPT-NeoX\" OR \"language model\" OR Sprachmodell OR \"mechanistic interpretability\")",
+      "tbs": "qdr:d4"
+    }
+  ],
+  "results": [
+    {
+      "classification": "unclear",
+      "google_date": "vor 15 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "THRYAI // PYTHIA Oracular practice is one of the oldest customs in the world. Women who channelled the law and lore of the Earth. Daughters of Gaia.",
+      "title": "Pythia🌙🌕💧 I have been called recently, to work with/on Her ...",
+      "url": "https://www.instagram.com/p/DhJPLDdn00z/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Kendall Gender, Icesis Couture & Pythia look fantastic in updated versions of their Promo looks for Canada's Drag Race season 2.",
+      "title": "pythia look like an std",
+      "url": "https://x.com/pollypocketmwa/status/2134314228202779070"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "The caption promotes the show streaming July 9th on Crave Canada and WOW Presents Plus worldwide. Supplied comments show fan excitement about Pythia's return, ...",
+      "title": "When you only have 2 minutes to save the world.",
+      "url": "https://www.facebook.com/CanadasDragRace/videos/when-you-only-have-2-minutes-to-save-the-world-canadasdragrace-where-to-watch-cr/1735058381379692/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "24 Stunden",
+      "snippet": "Für diese Seite sind keine Informationen verfügbar.",
+      "title": "https://www.tcgplayer.com/sellers/LegendsOTHT/9aab...",
+      "url": "https://www.tcgplayer.com/sellers/LegendsOTHT/9aab759a/product/729081/pythia-eye-of-delphi?srsltid=AY6E960o4RJhowixWvYcc_oOMkvKiLEbedNs5X4m6sbJqOonfu503CyO"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "24 Stunden",
+      "snippet": "Delphi sits on the slopes of Mount Parnassus, where the priestess of Apollo — the Pythia — spoke the words of the god. Before every war, every voyage, every ...",
+      "title": "The Greeks believed this was the centre of the world ...",
+      "url": "https://www.facebook.com/1masterpieces/posts/the-greeks-believed-this-was-the-centre-of-the-world-kings-and-generals-came-her/1490366743300984/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 7 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Kinsley (Pythia) · 7.49 Kinsley (Pythia) · Sheffield · 2.29 Sheffield · 2.48 ... Sheffield (Pythia) · 4.41 Sheffield (Pythia) · Sunderland · 11.09 Sunderland ...",
+      "title": "Sean Graham Bookmakers",
+      "url": "https://seangraham.com/"
+    },
+    {
+      "classification": "match",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "24 Stunden",
+      "snippet": "Public-data and Pythia-410M pilots instead evaluate recovery of the quotient estimand induced by chosen nuisance supports, not an externally validated semantic ...",
+      "title": "A Sample-Complexity Theory of Polysemantic Contrast Pairs",
+      "url": "https://aclanthology.org/2026.emnlp-main.2190/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 12 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "\"Speaking of the white masks…\" says Pythia. She turns and walks over towards Mantis's strike team, standing a bit separate from the rest of us. \"Mantis. Have ...",
+      "title": "Bk 2 Ch 6: Disclosure - The Gravity of the Situation",
+      "url": "https://www.royalroad.com/fiction/148129/the-gravity-of-the-situation/chapter/4551066/bk-2-ch-6-disclosure"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 22 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Pythia Isn't Surprised the Queens Sent Her Home on 'Canada's Drag Race All Stars': \"I'm that b****, eh?\" r/DragRace_Canada - Pythia Isn't Surprised the Queens ...",
+      "title": "Madee the Baddie, tweets ciriticizing the show for having ...",
+      "url": "https://www.reddit.com/r/DragRace_Canada/comments/1yooadu/madee_the_baddie_tweets_ciriticizing_the_show_for/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 8 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Within the Pythia family, increasing scale from 1.4B to 2.8B improves domain- and family-held-out performance but reduces template-held-out AUROC from 0.999 to.",
+      "title": "When Decodability Is Not Enough: Logical Validity ...",
+      "url": "https://openreview.net/attachment?id=5n5elDB2lI&name=pdf"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 16 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "24 Stunden",
+      "snippet": "We're on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "The AI community building the future.",
+      "url": "https://huggingface.co/EleutherAI/pythia-70m-seed8/delete/main/config.json"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 13 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "ALL HAIL HADES. BTS from my photoshoot with @beyondyou.photography while I was in NY video by @beyondyou.photography · View all 6 comments.",
+      "title": "PYTHIA 🖤❤️🤍",
+      "url": "https://www.instagram.com/p/DhJhUcwAvQ1/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 16 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "pythia.nekoweb.org. Pythia's Domain · scrapsite.nekoweb.org. THE HEAP · metrometro.nekoweb.org. METRO! METRO! kridzi.nekoweb.org. Kridzi.",
+      "title": "Blog",
+      "url": "https://nekoweb.org/explore?by=tag&page=1&q=blog&sort=lastupd"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "US producers djfix and Jek headline the Pythia lineup at Coil, joined by British artist Mademoisel for a night of trance and techno in Melbourne.",
+      "title": "Pythia X Coil Invites: djfix & Jek (US), Ingo, Jayde Isabel ...",
+      "url": "https://technobeatscloud.com/en/events/event/pythia-x-invites-djfix-jek-us-ingo-jayde-isabel-coil-2027-01-15"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 21 Stunden",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "24 Stunden",
+      "snippet": "⚔️ Meet Rush of Ikorr, a trading card game that brings ancient gods, mythical creatures and legendary figures to the battlefield. With customizable Champions ...",
+      "title": "Rush of Ikorr Trading Card Game: Mythology Gods and Battles ...",
+      "url": "https://www.facebook.com/401games/videos/found-a-new-hyperfixation-for-the-mythology-lovers-meet-rush-of-ikorr-a-trading/928288207039813/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 19 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "They thread the ether where the Pythia lies, And join relative speeds in one bright flame. The ether formula, defined of old, All definition, binds the cosmic ...",
+      "title": "Mandala 15 - Creative Writing",
+      "url": "https://www.ilovephilosophy.com/t/mandala-15/86854"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 21 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "... channel Kendall Gender · Icesis Couture, Pythia & Kendall Gender | Canada's Drag Race Season 2 Top 3 Tell All. Kendall Gender and itsqueenicesis. New. 20K views.",
+      "title": "Moh's Beaver | Canada's Drag Race (Season 7)",
+      "url": "https://www.youtube.com/watch?v=azHhsQOTXwU"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 23 Stunden",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "24 Stunden",
+      "snippet": "consistent with PYTHIA 8 (6.74 fb). This analysis (Run 3). More data: smaller statistical uncertainty. Add ee: more signal acceptance. Boxed: gluon-dominated (J ...",
+      "title": "Double parton scattering using W W events with the CMS ...",
+      "url": "https://indico.global/event/18666/contributions/170646/attachments/81500/159320/DAE_hep_2026_msinwar.pdf"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 23 Stunden",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "24 Stunden",
+      "snippet": "consistent with PYTHIA 8 (6.74 fb) Department of Physics, IIT Jodhpur DAE HEP Symposium. December 2026 DPS vs SPS W ± W ± at generator level Samples Details DPS",
+      "title": "Double parton scattering using W W events with the CMS ...",
+      "url": "https://indico.global/event/18666/contributions/170646/attachments/81500/159320/DAE_hep_2026_msinwar.pdf"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 4 Stunden",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "24 Stunden",
+      "snippet": "Parnassos is one of the most beautiful mountains in Greece, full of Greek firs with ambulant vegetation and rare natural beauty that charms visitors all year ...",
+      "title": "PARNASSOS SKI AREA SNOW REPORT",
+      "url": "https://www.snowreport.gr/parnassos/indexen.html"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 20 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Screen 1 --- 1/4 of my screen has moov codecs 1/4 of my screen is kicad boards 1/4 of my screen is cad 1/4 of my screen is pythia # Screen 2 --- 1/3 of my ...",
+      "title": "wavefnx",
+      "url": "https://x.com/wavefnx/status/2134330192826908794"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "24 Stunden",
+      "snippet": "Carlo Event Generator (e.g. Pythia [1], MadGraph [2], Sherpa [3]). Simulation follows and it transforms generated particles into simulated hits in the CMS ...",
+      "title": "Speeding up CMS simulations, reconstruction and HLT ...",
+      "url": "https://iopscience.iop.org/article/10.1088/1742-6596/3206/1/012027/pdf"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "ASFOpenSARlab has 51 repositories available. Forked from ProjectPythia/cookbook-actions Reusable workflows used by Project Pythia Cookbooks",
+      "title": "ASFOpenSARlab",
+      "url": "https://github.com/ASFOpenSARlab"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Relax ; Lonely Soul. UNKLEofficial. 1.1M views · 3 years ago ; Pythia. Amanati. 638K views · 4 years ago ; Berlin (Extended). DJ CARPET. 427K views · 11 months ago.",
+      "title": "Relax",
+      "url": "https://www.youtube.com/playlist?list=PLMCms8b6imtzM0E7Ndn4C7SMEmXutS-8y"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 17 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "She displays circular cards from that deck. Next, she shows the 'PYTHIA BOTANICA ORACLE' by Lila Olive, holding up a card titled 'WITNESS TO WOE FOX'S GRAPE ...",
+      "title": "Skippack Village",
+      "url": "https://www.facebook.com/skippackvillage/videos/theres-something-special-about-finding-kindred-spirits-right-here-in-skippack-vi/1877049630093611/"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 5 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "search": "24 Stunden",
+      "snippet": "Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts what happens next",
+      "title": "World Monitor",
+      "url": "https://repocloud.io/details/world-monitor/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "24 Stunden",
+      "snippet": "Find peaceful sleep with the ancient Oracle of Delphi. Delphi remains a symbol of wisdom, guiding thoughts toward clarity. The Temple of Apollo and the Pythia",
+      "title": "The Oracle of Delphi's Secrets Prophecies for Peaceful Sleep",
+      "url": "https://www.youtube.com/watch?v=yy3dbDSzx6U"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 8 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "The company scored a 36,000-GPU deal in Norway, among other business highlights, recently. Pythia Research Credo: Down 48% While Revenue Doubles",
+      "title": "Penguin Solutions Stock: 36000-GPU Deal, Street Is Still ...",
+      "url": "https://seekingalpha.com/article/4979244-penguin-solutions-scored-36000-gpu-deal-wall-street-is-still-disrespecting-it"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "24 Stunden",
+      "snippet": "15 Red-Leather pocket-edition volumes from the works of Rudyard Kipling, mostly published by Doubleday, Page & Co. 12 are larger early editions (1909-1911) ...",
+      "title": "15 Red-Leather pocket-edition volumes from the works of ...",
+      "url": "https://www.instagram.com/p/DhJ4LKRo_Yv/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 11 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "In CRACKS, the Pythia Trio uses the question of what cracks reveal to explore how time changes our bodies, the objects we live with, and our relationships.",
+      "title": "Cracks in The Hague (20 Dec) | From €20 & Schedule",
+      "url": "https://www.vamoseventos.com/event/cracks-578026c1-8bc2-4654-9f08-99047f3911f8"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 23 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "search": "24 Stunden",
+      "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
+      "title": "Gods Eye View",
+      "url": "https://repocloud.io/details/gods-eye-view/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 14 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "6h · 1 like. Susan Matuszak. It's an experience going there. 6h · 1 like. Yanna Pythia. I live very close ,it's a wonderful place!! . GIPHY. 3h.",
+      "title": "ABT Electronics in Glenview: Family Fun, Aquarium & ...",
+      "url": "https://www.facebook.com/Momshungrykitchen/videos/family-owned-and-operated-since-1936-abt-electronics-in-glenview-illinois-is-so/1188474194142191/"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 22 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "24 Stunden",
+      "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+      "title": "Ohne Titel",
+      "url": "https://huggingface.co/XiangPan/pythia-410m-42-123/blame/4b8d0e884a0341f604ef84b472b1888d18cc8b52/checkpoint-5300/latest"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "PREVIOUSLY AT THE ROUND TABLE... The queens gathered for their sixth Banishment, with Fontana, Pythia and several others facing accusations.",
+      "title": "SEASON 2, EPISODE 7 - PART 1: THE TRUTH WILL OUT",
+      "url": "https://www.reddit.com/r/RPDRfantasyseason/comments/1yot8ht/season_2_episode_7_part_1_the_truth_will_out/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 24 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Pythia Metrics Inc. (\"Pythia\", \"nous\", \"nous\" ou \"notre\") exploite une plateforme Web qui évalue les traits de personnalité à des fins de recrutement, de ...",
+      "title": "Politique de confidentialité - Pythia",
+      "url": "https://pythiametrics.ca/privacy/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "European hockey, Sunday: Pythia's predictions, game by game. Sunday 20 December. 6 games, each predicted by the model before the start.",
+      "title": "KHL and European Hockey Predictions | 20 Dec",
+      "url": "https://www.youtube.com/shorts/jmP-2548szc"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 14 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "search": "24 Stunden",
+      "snippet": "Pythia. Do machines agree on our future? 24 language models forecast humanity to the year 10000, blind to each other. Where do they agree?",
+      "title": "Visual essays - Tiago Jacinto",
+      "url": "https://tiagojacinto.eu/visual-essays/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 10 Stunden",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "24 Stunden",
+      "snippet": "Transform a humble medieval camp into a thriving kingdom through resource management, settlement building, technological research, magical discoveries and ...",
+      "title": "Hearth and Hamlet Free Download (v1.1.0)",
+      "url": "https://rexagames.com/hearth-and-hamlet"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 23 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "We replicate their world-capitals experiments on 31 models spanning Pythia, GPT-2, Qwen3, and Ministral families, including base and post-trained variants ...",
+      "title": "Guilhem Fouilhé - Guilhem Fouilhé",
+      "url": "https://gfouilhe.github.io/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 18 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "MARAN PYTHIA · Crude/Oil Products Tanker. VIVE UT VIVAS · Crude/Oil Products Tanker. VST OCEANIA · Crude/Oil Products Tanker. NISSOS SANTORINI · Crude/Oil ...",
+      "title": "ACHILLEAS (IMO 9458494) - Position, Specs & Sanctions",
+      "url": "https://magicport.ai/index.php/vessels/tanker/achilleas-mmsi-241716000"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 21 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "pythia [1491159]. 사탐메디컬의 맹점:4칸 다음 원서가 8칸임. 좋아요 1 답글 달기 ... pythia [1491159]. 음.. 5칸이 어지간하면 붙는 그거긴 한데 약간 뭔가 불안 ...",
+      "title": "544냐 584냐 그것이 문제로다",
+      "url": "https://orbi.kr/00081171914/544%EB%83%90-584%EB%83%90-%EA%B7%B8%EA%B2%83%EC%9D%B4-%EB%AC%B8%EC%A0%9C%EB%A1%9C%EB%8B%A4"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 19 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Event image for Pythia X Coil Invites: djfix & Jek (US), Ingo. Pythia X Coil Invites: djfix & Jek (US), Ingo, Jayde Isabel, Mademoisel (UK). Coil. Next month ...",
+      "title": "STAMINA 2027 Tickets | 375 Flinders St, Melbourne | Jan 16",
+      "url": "https://www.linesapp.co/event/stamina-2027-01-16"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 19 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "1,000,000 POTATOES. Fighting Dreamers, Pythia Games, Gamersky Games. Welcome, new facility worker. Your task is to peel and process potatoes. Your quota is ...",
+      "title": "1000000 POTATOES",
+      "url": "https://player.gg/explore/games/432199-1000-000-potatoes"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 15 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "☄️ Pythia ᴿᴬᴳᴱᑫDᵢ̄ᵥ Shimtered✈️ on X: \"Victorious boys parade in Vancouver\" · Conversation · Log in or sign up for X · Relevant people.",
+      "title": "Victorious boys parade in Vancouver",
+      "url": "https://x.com/PartyPrat/status/2134403974417805693"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 8 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "<article-title>Gardening with the Pythia a model of continuity in a dependent setting</article-title>. In <source><italic>CSL</italic></source>(<series> ...",
+      "title": "https://dl.acm.org/doi/full-xml/10.1145/3839226? ...",
+      "url": "https://dl.acm.org/doi/full-xml/10.1145/3839226?downloadXml=true"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "... Pythia, Isthmia, and Nemea. From the full story, \"The First Computer Is 2000 Years Old\": https://youtu.be/HXH1BUuANgI #history #archaeology #ancienthistory ...",
+      "title": "The 2000-Year-Old Computer That Tracked the Olympic Games",
+      "url": "https://www.youtube.com/shorts/2XNELi0nrAo"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 19 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "... light in San Francisco.. 3. 2. 20. Apollo con mi Pythia en patines @sayltaintsojoe.bsky.social · · now. and he's talking air travel. All brakes, no ...",
+      "title": "Post by @gtconway.bsky.social — Bluesky",
+      "url": "https://bsky.app/profile/gtconway.bsky.social/post/3n522eegfpc24"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 14 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Fonte: vídeo oficial da Neiry, \"Pythia, the World's first Rat Connected to AI\". Quer usar inteligência artificial com pensamento crítico? Me segue para mais ...",
+      "title": "A Anthropic lançou esta semana a própria linguagem de ...",
+      "url": "https://www.tiktok.com/@inventormiguel/video/7721146084390620422"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 20 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "pythia.offscript's profile picture · Flavia Gomes (@pythia.offscript) · U2. December 1, 2026 at 7:35 AM. Random strangers on my feed celebrating that they got ...",
+      "title": "That's so sweet! I looked at tickets when they first opened ...",
+      "url": "https://www.threads.com/@jasonfarrpics/post/DhIxNYwkVW8/thats-so-sweet-i-looked-at-tickets-when-they-first-opened-for-u-com-members-and/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 11 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "A young man with bleached curly hair wearing a dark 'PYTHIA' t-shirt and black pants is at an outdoor concrete skatepark on a sunny day. He narrates while ...",
+      "title": "Skating in an Abandoned Mall with VICE SPORTS",
+      "url": "https://www.facebook.com/vicesports/videos/skateboarding-an-abandoned-mall/2419115875294764/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 18 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "MARAN PYTHIA · Crude/Oil Products Tanker. VIVE UT VIVAS · Crude/Oil Products Tanker. VST OCEANIA · Crude/Oil Products Tanker. NISSOS SANTORINI · Crude/Oil ...",
+      "title": "ACHILLEAS (IMO 9458494) - Position, Specs & Sanctions",
+      "url": "https://magicport.ai/index.php/vessels/tanker/achilleas-mmsi-241716000"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 21 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "pythia [1491159]. 사탐메디컬의 맹점:4칸 다음 원서가 8칸임. 좋아요 1 답글 달기 ... pythia [1491159]. 음.. 5칸이 어지간하면 붙는 그거긴 한데 약간 뭔가 불안 ...",
+      "title": "544냐 584냐 그것이 문제로다",
+      "url": "https://orbi.kr/00081171914/544%EB%83%90-584%EB%83%90-%EA%B7%B8%EA%B2%83%EC%9D%B4-%EB%AC%B8%EC%A0%9C%EB%A1%9C%EB%8B%A4"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 19 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Event image for Pythia X Coil Invites: djfix & Jek (US), Ingo. Pythia X Coil Invites: djfix & Jek (US), Ingo, Jayde Isabel, Mademoisel (UK). Coil. Next month ...",
+      "title": "STAMINA 2027 Tickets | 375 Flinders St, Melbourne | Jan 16",
+      "url": "https://www.linesapp.co/event/stamina-2027-01-16"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 19 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "1,000,000 POTATOES. Fighting Dreamers, Pythia Games, Gamersky Games. Welcome, new facility worker. Your task is to peel and process potatoes. Your quota is ...",
+      "title": "1000000 POTATOES",
+      "url": "https://player.gg/explore/games/432199-1000-000-potatoes"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 15 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "☄️ Pythia ᴿᴬᴳᴱᑫDᵢ̄ᵥ Shimtered✈️ on X: \"Victorious boys parade in Vancouver\" · Conversation · Log in or sign up for X · Relevant people.",
+      "title": "Victorious boys parade in Vancouver",
+      "url": "https://x.com/PartyPrat/status/2134403974417805693"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 8 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "<article-title>Gardening with the Pythia a model of continuity in a dependent setting</article-title>. In <source><italic>CSL</italic></source>(<series> ...",
+      "title": "https://dl.acm.org/doi/full-xml/10.1145/3839226? ...",
+      "url": "https://dl.acm.org/doi/full-xml/10.1145/3839226?downloadXml=true"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 9 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Hotels near Pythia Thermal SpaHotels near Yalova Bonsai MüzesiHotels near Yalova Bonsai MüzesiHotels near Yalova Bonsai MüzesiHotels near Karaca Ağaç Parkı ...",
+      "title": "AQUA LIBERA TERMAL RESORT HOTEL SPA - Tripadvisor",
+      "url": "https://en.tripadvisor.com.hk/Hotel_Review-g298043-d34851252-Reviews-Aqua_Libera_Termal_Resort_Hotel_Spa-Yalova.html"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "... Pythia, Isthmia, and Nemea. From the full story, \"The First Computer Is 2000 Years Old\": https://youtu.be/HXH1BUuANgI #history #archaeology #ancienthistory ...",
+      "title": "The 2000-Year-Old Computer That Tracked the Olympic Games",
+      "url": "https://www.youtube.com/shorts/2XNELi0nrAo"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "European basketball, Sunday: Pythia's predictions, game by game. Sunday 20 December. 6 games, each predicted by the model before the start.",
+      "title": "European Basketball Predictions | 20 Dec | Venezia v Olimpia ...",
+      "url": "https://www.youtube.com/shorts/09N68VFAdAM"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 5 Stunden",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "24 Stunden",
+      "snippet": "... profile picture · Pythia Dodona Delphi (@destiny77777777777777777777___) · December 10, 2026 at 11:54 AM. 𓋹Triton Sirène: Nemesis𓋹 ...",
+      "title": "Me and the other woman living inside my head, discussing ...",
+      "url": "https://www.threads.com/@pollyblag/post/DhKWhfajQbl/me-and-the-other-woman-living-inside-my-head-discussing-whether-we-should/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 17 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "... Pythia or GPT-Neo, semi-open models like LLaMA or Falcon, and closed models like ChatGPT,\" the researchers, from Google DeepMind, the University of ...",
+      "title": "So apparently we're going to have to start shredding our ...",
+      "url": "https://www.facebook.com/amber.elizabeth.549/posts/so-apparently-were-going-to-have-to-start-shredding-our-shredders-a-stanford-stu/4821140354794387/"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 16 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "24 Stunden",
+      "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+      "title": "Ohne Titel",
+      "url": "https://huggingface.co/qing-yao/ppt-pythia-1b-iid500-current_ce-seed208-stage2/commit/84ef7f1c7aad7d4979b7be703418e541d3b0d955.diff?file=checkpoint-24000%2Ftokenizer.json"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 15 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Third Chandris Shipping Corporation and others v Unimarine SA The Pythia, The Angelic Wings, The Genie. [1979] 2 All ER 972 · Termarea SRL v Rederiaktiebolaget ...",
+      "title": "Re Castle New Homes Ltd [1979] 2 All ER 775",
+      "url": "https://reports.zalari.co.zw/cases/1979-2-all-er-775-re-castle-new-homes-ltd--en-16808"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 3 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "24 Stunden",
+      "snippet": "... Pythia-1.4B. Mean gradient cosine is at least 0.98 in the GPT-2 Medium replay and the Pythia-1.4B 10k-step cohort (5 seeds, +1.14% validation perplexity).",
+      "title": "生成模型与LLM推理优化论文｜AIGCage",
+      "url": "https://www.aigcage.com/papers/inference-optimization"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 20 Stunden",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "24 Stunden",
+      "snippet": "LAB · Beeg Blue Whale · NEAR Protocol · Zcash · Centel. Cryptocurrencies with similar market cap. Powerledger · Utrust · Pythia · Altura · Phala Network · ZUSD.",
+      "title": "Get Area App Price, AREA Price, Live Charts, and Marketcap",
+      "url": "https://www.coinbase.com/en-in/price/get-area-app-solana-c4f81dbb"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 12 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Delphoi és a Pythia sportversenyei Apollo Könyvtár 17. Maróti Egon · 9. 2 500 Ft. Szakkönyv ...",
+      "title": "Szakkönyv, kézikönyv eladó - Jófogás 92.oldal",
+      "url": "https://www.jofogas.hu/pest-megye-es-kornyeke/szakkonyv-kezikonyv?o=92&srsltid=AY6E963HUnvaI7wczbmOoInPKUFS4Eiwwv1rsLL08KJgTmm4CSLyoZFI"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 9 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "PYTHIA || FINISH ASSASSINS CREED ODYSEEY TAKE #2 by @moviegamesid; Official Trailer | The Heartbeat of Professional Wrestling ai gn by @ringpulse ...",
+      "title": "John Cena, R-Truth & The Miz Team Up on Raw…",
+      "url": "https://3speak.tv/shorts?v=ringpulse%2Fl05t4hv9"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "24 Stunden",
+      "snippet": "The legend says Apollo killed the serpent Python at Delphi and took the site for his oracle. For centuries the Pythia, his priestess, gave answers that ...",
+      "title": "The Oracle of Delphi: Was a Priestess Breathing Gas?",
+      "url": "https://www.youtube.com/watch?v=fCBo-TXiZ_w"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 14 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Pythia, Qwen 3.6 Plus Preview, Qwen Image, Qwen-1.8B, Qwen-14B, Qwen-14B-Chat, Qwen-72B, Qwen-7B, Qwen-7B-Chat, Qwen-Audio, Qwen-Audio-3.0-TTS-Flash, Qwen-Audio ...",
+      "title": "模型替代与成本选型",
+      "url": "https://www.datalearner.com/model-lab"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 16 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Montreal's Pythia is the gender-bending, Grecian goddess of your nightmares! Canada's Drag Race returns Thursday October 14, on Crave.. No photo ...",
+      "title": "Category is... Greek Mythology. 😂 #CanadasDragRace ...",
+      "url": "https://www.facebook.com/CanadasDragRace/posts/category-is-greek-mythology-canadasdragrace-where-to-watch-crave-wow-presents-pl/1839006461080345/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 21 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Fonte: vídeo oficial da Neiry, \"Pythia, the World's first Rat Connected to AI\". Quer usar inteligência artificial com pensamento crítico? Me segue para mais ...",
+      "title": "O assistente que venceu o teste ficou em último na minha nota. ...",
+      "url": "https://www.tiktok.com/@inventormiguel/video/7721031388446592262"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 22 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Pythagoras one who speaks like the Pythia · Rafail God has healed · Rachil the ewe 13 Dec · Rea she who flows; the etymology remains disputed · Revekka she who ...",
+      "title": "Greek baby names: ideas, with meaning and nameday",
+      "url": "https://www.poios-giortazei-simera.gr/en/onomata/anazitisi/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 10 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Pythia. ↓. Перголези. ↓. Пиріг і Батіг. ↓. Полюси. ↓. Всего исполнителей: 625 ... Pythia · Pythia · Перголези · Пиріг і Батіг · Полюси · Полюси. © 2005-2026 ...",
+      "title": "Группы на букву P. Лингво-лаборатория Амальгама",
+      "url": "https://www.amalgama-lab.com/songs/p/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 22 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "... Pythia, by the Kodros painter, c.440–430 BC, in the Antikensammlung Berlin (Ident.Nr. F 2538). Teaching this specification point? Turn checked teaching notes ...",
+      "title": "Marble…: OCR A-Level Classical Civilisation Revision Notes",
+      "url": "https://masterymind.co.uk/study-guides/classical-civilisation-ocr-a-level-greek-religion-h408-31-prescribed-visual-material-sources-marble-relief-anatomical-votive-from-the-shrine-of-asklepios-in-british-museum-1867-0508-117"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 24 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "... Pythia Produktbild: Der Sturz / Abu Chanifa und Anan ben David / Smithy ... Pythia. Taschenbuch + weitere. 10,00 €. (1). Grieche sucht Griechin / Mr. X ...",
+      "title": "“detebe” von Ian McEwan als Taschenbuch",
+      "url": "https://www.thalia.de/reihe/detebe-A1080669321?seite=48"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 17 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "☄️ Pythia ᴿᴬᴳᴱᑫDᵢ̄ᵥ Shimtered✈️ · @PartyPrat. Man. Solidarity to cuba. @FaytuksNetwork. Faytuks Network. @FaytuksNetwork. Dec 18. US ...",
+      "title": "Man. Solidarity to cuba",
+      "url": "https://x.com/PartyPrat/status/2134376679078568234"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Stunden",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "24 Stunden",
+      "snippet": "Free AI-powered tennis predictions and scores for the games of Today.",
+      "title": "Tennis predictions for Today",
+      "url": "https://www.forebet.com/en/tennis/predictions-today"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 21 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "2분 전. 기하황 [1061855]. 0칸은 붙어도 뭐라안하지만 10칸은 떨어지면 소송 걸려서? 좋아요 0 답글 달기 신고 · 2분 전. pythia [1491159]. 오 납득완료. 좋아요 0 답글 ...",
+      "title": "근데 진학사 0칸은 있음?",
+      "url": "https://orbi.kr/00081171555/%EA%B7%BC%EB%8D%B0-%EC%A7%84%ED%95%99%EC%82%AC-0%EC%B9%B8%EC%9D%80-%EC%9E%88%EC%9D%8C%3F"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 4 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "À l'époque classique, les plus anciens et les plus célèbres sont les Κάρνεια de Lacédémone (à partir de -676), les Pythia de Delphes (-582) et les ...",
+      "title": "Lyre — Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Lyre"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 6 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "... PYTHIA TAROT - https://amzn.to/3TO54u2 LUCKY JOURNEY TAROT - https://amzn.to/48C7MXA FANTOME TAROT DECK - https://amzn.to/3NOBFft THE CUTE GHOST TAROT ...",
+      "title": "What divine timing really feels like",
+      "url": "https://www.youtube.com/shorts/83gtuQbhNaY"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 13 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "More videos on 3Speak. De servir platos a construir cintas transportadoras automáticas | PlateUp! GRATIS by @anthhonyy835; PYTHIA || FINISH ASSASSINS CREED ...",
+      "title": "The Legend of Zelda: A Link to the Past (SNES) - 3Speak",
+      "url": "https://t.co/72022ZoBbj"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 16 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Bülent Öztürk, yazılı ve arkeolojik veriler ışığında Pythia Therma, diğer adıyla Yalova Termal Kaplıcaları'nın bir tedavi ve kült merkezinin sürekliliği ve ...",
+      "title": "Balıkesir Arkeoloji Buluşmaları'nda Geçmişin İzleri Yeniden ...",
+      "url": "https://www.arkeolojikhaber.com/haber-balikesir-arkeoloji-bulusmalarinda-gecmisin-izleri-yeniden-degerlendirildi-44700/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 8 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "5. Qwen3 Olmicro Olmo Hybrid OLMo 3. Gemma 4. Pythia. 0.8B 2B 4B 9B 35B-A3B. Post-trained. Base. 0.6B 1.7B 4B 8B 14B 30B-A3B. Post-trained. Base. 275M 450M 810M",
+      "title": "L20mlp3329 · digits inside numbers, codes… · Qwen3-4B",
+      "url": "https://neuron-lens.com/qwen3-4b/L20/mlp3329"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 15 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Pythia Sash +1, Lv75, MNK WHM BLM RDM PLD BRD RNG SMN BLU PUP SCH GEO RUN. DEF:4. MND+6 \"Conserve MP\"+5 Enmity-4. WS: DMG+3Wiki. Waist, ○○Cornelia's Belt ...",
+      "title": "Summoner Retribution Gear - FFXI Gear Database",
+      "url": "https://www.ff11.jp/en/smn/ws1208"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Stunde",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "... Pythia Games for sponsoring this video! #1000000POTATOES #Simulationgames #Horrorgames #indiegames #Gaming · original sound - Chris. 12Likes. 0Comments. 1Shares ...",
+      "title": "The thing destroying her world is living inside her, and she can ...",
+      "url": "https://www.tiktok.com/@christiantg92/video/7721339423035608334"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 14 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "PYTHIA || FINISH ASSASSINS CREED ODYSEEY TAKE #2 by @moviegamesid; Recarregando as energias by @rdj80; BLOODAXE (2027) Trailer Oficial by @zltrailerdef; How ...",
+      "title": "Red-Lipped Batfish The Fish That Walks on the… - @mobas",
+      "url": "https://3speak.tv/shorts?v=mobas%2Fom3ytipc"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 4 Stunden",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "24 Stunden",
+      "snippet": "Priestess of Delphi, Pythia by John Collier The Garden of Earthly Delights, Center Panel by Hieronymus Bosch American Gothic by Grant Wood The Nightmare ...",
+      "title": "Vagina-4 Art Print by Jean Jacques Lequeu - Pixels",
+      "url": "https://pixels.com/featured/vagina-4-jean-jacques-lequeu.html?product=art-print&srsltid=AY6E962SplZo85cJ_DwFowVWCp9O8yXy2rdVR4hXJMtUlDOciP7HIawo"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 19 Stunden",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "24 Stunden",
+      "snippet": "Priestess of Delphi, Pythia by John Collier The Garden of Earthly Delights, Center Panel by Hieronymus Bosch American Gothic by Grant Wood The Nightmare ...",
+      "title": "Medicine, 1900-1907 Poster by Gustav Klimt",
+      "url": "https://fineartamerica.com/featured/medicine-1900-1907-gustav-klimt.html?product=poster"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 8 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "5. Qwen3 Olmicro Olmo Hybrid OLMo 3. Gemma 4. Pythia. 0.8B 2B 4B 9B 35B-A3B. Post-trained. Base. 0.6B 1.7B 4B 8B 14B 30B-A3B. Post-trained. Base. 275M 450M 810M",
+      "title": "L20mlp3329 · digits inside numbers, codes… · Qwen3-4B",
+      "url": "https://neuron-lens.com/qwen3-4b/L20/mlp3329"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 5 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "... Pythia and Isthmia). ⏳ A 1400-year technology gap. Nothing this advanced appears again until medieval clockwork in the 1300s AD. Built around 100 BC in ...",
+      "title": "The 2000-Year-Old Computer Found in a Shipwreck ...",
+      "url": "https://www.youtube.com/shorts/SxurLsiuV2k"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 7 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "The Sensory Archives · The Caribbean, a cocktail by Nyck Vyrneaux · Pythia's Word, a cocktail by Nyck Vyrneaux · El Ritual Azteca, a cocktail by Nyck Vyrneaux.",
+      "title": "Portfolio — Vyrneaux",
+      "url": "https://vyrneaux.com/portfolio"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 12 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Pythia, condragulations you're the winner of this weeks challenge! Aurora Matrix & Bosco, you're both high! Brooke Lynn Hytes, Dawn, & M1ss Jade So, you're ...",
+      "title": "Ladies, I've made some decisions… Pythia ...",
+      "url": "https://www.instagram.com/p/DhJpcWwDFRF/"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 23 Stunden",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "search": "24 Stunden",
+      "snippet": "With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...",
+      "title": "Gods Eye View",
+      "url": "https://repocloud.io/details/gods-eye-view/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "24 Stunden",
+      "snippet": "OCR: IAm Enough Am Blessed IAm Powerful IAm Abundant IAm Everything Just Believe God Got Me Heavenly Father, Thank You for Your love, Your peace, and Your ...",
+      "title": "READ THIS OUT LOUD UNTIL YOUR SPIRIT BELIEVES IT! ...",
+      "url": "https://www.facebook.com/groups/1615908342147330/posts/2405957156475774/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 4 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Third Chandris Shipping Corporation and others v Unimarine SA The Pythia, The Angelic Wings, The Genie. [1979] 2 All ER 972 · Termarea SRL v Rederiaktiebolaget ...",
+      "title": "Joyce v Joyce and O'Hare [1979] 2 All ER 156",
+      "url": "https://reports.zalari.co.zw/cases/1979-2-all-er-156-joyce-v-joyce-and-o-hare--en-16755"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 23 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Pythia: technomancy meets myth Pythia explores technomancy (also referred to as technomagic) — the intersection where magic manipulates digital systems ...",
+      "title": "Special edition book Mail from @Cover Snob Box ! Thank you ...",
+      "url": "https://www.tiktok.com/@mayargatewood/video/7720028899790376205"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 22 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Pythia Research. Micron: Sorry Bears, Doomsday Isn't Coming. Bay Area Ideas. Tracking John Paulson's Paulson & Company Portfolio - Q3 2026 Update. John Vincent ...",
+      "title": "Qnity: Strong Organic Growth; Modest Valuation Ahead Of ...",
+      "url": "https://seekingalpha.com/article/4979196-qnity-electronics-strong-organic-growth-modest-valuation-ahead-planned-meridians-acquisition?source=feed_all_articles"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 17 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "24 Stunden",
+      "snippet": "Gamersky Games, Pythia Games. Release date, August 19, 2026. Price, $7.99 (US list price). Reviews, 2,587 · Very Positive · 80% positive. Genres, Casual, ...",
+      "title": "Hearth and Hamlet sales and revenue estimate (2026) - Markan",
+      "url": "https://markan.games/games/4315040-hearth-and-hamlet/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia means \"to decay, to rot\" in Greek. See its history, nicknames, famous Pythias, and similar names.",
+      "title": "Pythia Name Meaning, Origin & Popularity",
+      "url": "https://nameberry.com/name/pythia"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "MARAN PYTHIA (IMO: 9402902) is a Crude Oil Tanker and is sailing under the flag of Greece. Her length overall (LOA) is 274 meters and her width is 48.04 meters.",
+      "title": "MARAN PYTHIA (IMO 9402902), Crude Oil Tanker",
+      "url": "https://www.marinetraffic.com/de/ais/details/ships/shipid:213980/mmsi:240893000/imo:9402902/vessel:MARAN_PYTHIA"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Title : PYTHIA [Extended Version] Artists : Wiz & Isida Description : Hypnotic-psy powerful extended version,,Enjoy.",
+      "title": "PYTHIA [Extended Version]",
+      "url": "https://www.youtube.com/watch?v=Nyehna_CI80"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "PYTHIA is a digital asset that can be traded, transferred, and stored using blockchain-based or digital financial infrastructure. Digital assets represent value ...",
+      "title": "1 PYTHIA to CHF - PYTHIA to Swiss Franc Live Exchange ...",
+      "url": "https://www.bleap.finance/converter/pythia-to-swiss-franc"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Fixed prices for AI and SaaS development: written action plan £195, AI fraud detection pilot £750, AI features from £3500 and SaaS MVP builds from £8000.",
+      "title": "SaaS Development & AI Pricing, Fixed Prices",
+      "url": "https://www.legalpythia.com/pricing"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Für diese Seite sind keine Informationen verfügbar.",
+      "title": "Pythia",
+      "url": "http://pythiacrafting.com/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "At Delphi, one woman was believed to speak for Apollo. She was called Pythia, the Oracle of Delphi. Visitors travelled enormous distances to ask her about war, ...",
+      "title": "Hey hey! We are getting ready for our artist residency in ...",
+      "url": "https://www.instagram.com/p/DhGl8ZSIKTw/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Page 6 | Seeking Alpha stock analysis and news is written by leading experts around the world. Read stock research and investment insights by Pythia Research ...",
+      "title": "Page 6 | Pythia Research's Analysis",
+      "url": "https://seekingalpha.com/author/pythia-research/analysis?page=6&ticker=smci"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "PYTHIA is a program for the generation of high-energy physics collision events, i.e. for the description of collisions at high energies between electrons, ...",
+      "title": "pythia8mc",
+      "url": "https://pypi.org/project/pythia8mc/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Hello wonderful people! We are meeting the Pythia and she has some interesting information for us. There is also fighting, stealth and my clumsiness ...",
+      "title": "The Pythia - Assassin's Creed: Odyssey - Part 9",
+      "url": "https://www.youtube.com/watch?v=1c1Zrvgh150"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Hello wonderful people! We are meeting the Pythia and she has some interesting information for us. There is also fighting, stealth and my clumsiness ...",
+      "title": "The Pythia - Assassin's Creed: Odyssey - Part 9",
+      "url": "https://www.youtube.com/watch?v=1c1Zrvgh150"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Open GPT-NeoX language models from EleutherAI trained on the Pile, for language-model research and text generation.",
+      "title": "Keras | Pythia",
+      "url": "https://www.kaggle.com/models/keras/pythia/keras/pythia_14m_en/1"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "It's been five years since Icesis Couture, Pythia & Kendall Gender made it to the top three of Canada's Drag Race Season 2! Its time for a kiki! We take a look ...",
+      "title": "Canada's Drag Race Season 2 Top 3 Reunion: Icesis Couture ...",
+      "url": "https://www.facebook.com/kendallgenderdrag/videos/video-is-now-live-its-been-five-years-since-icesis-couture-pythia-kendall-gender/944041478704480/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 2 Tagen",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia noun. (Greek mythology) the priestess of Apollo at Delphi who transmitted the oracles (noun.person). Synonyms: pythoness.",
+      "title": "Pythia: definition and meaning | English Dictionary",
+      "url": "https://www.tagalogtranslate.com/en-en/120692/pythia"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Kendall Gender, Icesis Couture & Pythia look fantastic in updated versions of their Promo looks for Canada's Drag Race season 2.",
+      "title": "Drag Crave on X: \"Kendall Gender, Icesis Couture & Pythia ...",
+      "url": "https://x.com/Drag_Crave/status/2134203050965307580"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia awakens from her dreaming, inviting you into our third edition. Joining with Coil, we gather for a night of carefully curated sounds, unfolding on a ...",
+      "title": "Pythia X Coil Invites: djfix & Jek (US), Ingo, Jayde Isabel, ...",
+      "url": "https://ra.co/events/2612446"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Share your videos with friends, family, and the world.",
+      "title": "Pythia",
+      "url": "https://www.youtube.com/@46xrraaaa22/shorts"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "News, Reviews, Release Date, Trailers, Gameplay and more for Ask Pythia.",
+      "title": "Ask Pythia",
+      "url": "https://kotaku.com/games/ask-pythia/gallery/2"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Legal - Pythia. We want to revolutionize the legal world. Our products are simple and user-friendly. We are customer-centric.",
+      "title": "Legal - Pythia | Glasgow",
+      "url": "https://www.facebook.com/100043184078543/?locale=en_GB"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 2 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia includes 70M, 160M, and 410M parameter models [1] , and as these models were trained on the same data in the same order, model size is the principal ...",
+      "title": "Where Does the Alignment Lie?What Language Models ...",
+      "url": "https://arxiv.org/abs/2612.28320"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia is the world's first rat connected to AI. It represents a symbiosis of biology and technology, resulting from merging a live brain with a neural ...",
+      "title": "1 PYTHIA to BTC - PYTHIA to Bitcoin Live Exchange Rate",
+      "url": "https://www.bleap.finance/converter/pythia-to-btc"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia draws layers too dense for any browser on the server, in your exact symbology, and hands over to live vectors as you zoom in.",
+      "title": "Pythia ImageMap Server - Strabo Geo",
+      "url": "https://strabogeo.com/pythia.html"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Beginning around the 8th century BCE, the Pythia — a priestess chosen from local women over 50 — would purify herself in the Castalian Spring, chew sacred ...",
+      "title": "The gas theory for the Oracle of Delphi proposes that ...",
+      "url": "https://www.facebook.com/thesilvrwitch/videos/the-gas-theory-for-the-oracle-of-delphi-proposes-that-the-prophetic-trances-of-t/1532604138723406/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "MARAN PYTHIA (IMO 9402902): Tanker, bandeira Grécia. Indicativo de chamada, tamanho e tipo por AIS com suas fontes, e um modelo 3D ao vivo do navio.",
+      "title": "MARAN PYTHIA, IMO 9402902: dados e modelo 3D",
+      "url": "https://www.sealagom.com/pt/vessels/9402902/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "The UPS Remote Status Panel (CS0-RSP-UPS) shows the state of a UPS where people will see and hear it: a NOC, a help desk or an operations room.",
+      "title": "UPS Remote Status Panel installation guide",
+      "url": "https://www.pythiatech.com/downloads/PTECH_Guide_CS0-RSP-UPS.pdf"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "... pythia.queen & @kendallgender as we take a trip down memory lane and relive ... Tomorrow, December 17th at 4PM PST on my YouTube channel, join the TOP 3 @ ...",
+      "title": "Today marks 5 YEARS of Canada's Drag Race Season 2! ...",
+      "url": "https://www.instagram.com/reel/DhBn3yBSL-C/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Für diese Seite sind keine Informationen verfügbar.",
+      "title": "https://www.tcgplayer.com/sellers/LegendsOTHT/9aab...",
+      "url": "https://www.tcgplayer.com/sellers/LegendsOTHT/9aab759a/product/729081/pythia-eye-of-delphi?srsltid=AY6E962IfAlRLrzkCCSDlUJgsOsxB4OgtIGkQu_hDiDXbM5CAkkNVMt2"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 3 Tagen",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Saving Pythia. An enormous task of cosmological dimensions has been proved the site conservation project for the Oracle of Delphi, in Boeotia, Greece. News.",
+      "title": "News Archives - Page 399 of 9567 - Archaeology Wiki",
+      "url": "https://www.archaeology.wiki/blog/category/news/page/399/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "I'm LP, I'm currently enrolled in a masters degree in IT engineering at ETS, with a focus on cryptography and foundations of physics.",
+      "title": "Meet Pythia's CTO: LP, who makes sure that your interview ...",
+      "url": "https://www.instagram.com/p/DhGfBBViqET/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "... Pythia? I'm the CTO, so I currently take care of everything tech related. Website, security, data analysis… I also run our social media platforms. 4. How ...",
+      "title": "Meet Pythia's CTO: LP, who makes sure that your interview ...",
+      "url": "https://www.instagram.com/p/DhGfBBViqET/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 3 Tagen",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Oracle: A source of divine prophecy; at Delphi, prophecies were delivered by the Pythia. Pythia: The priestess of Apollo at Delphi who delivered prophecies.",
+      "title": "Notes: Artemis and Apollo in Greek myth",
+      "url": "https://www.studocu.com/en-us/recording/notes-artemis-and-apollo-in-greek-myth/01a18388-b09b-7350-8d08-4f7f9a90101a?origin=Course+Recordings+Lane"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "One of Pythia BioSciences's Scientific Advisory Board members Ming \"Tommy\" Tang recently published an insightful and scientifically grounded article ...",
+      "title": "Tristan Gill's Post",
+      "url": "https://www.linkedin.com/posts/tristan-gill-55019b4_has-ai-changed-the-course-of-drug-development-activity-7539724657847963648-59uB"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Το Art Pythia Boutique απέχει 1 χλμ από το σημείο ενδιαφέροντος Αρχαιολογικό Μουσείο Δελφών στους Δελφούς. Προσφέρει καταλύματα 3 αστέρων και έχει κοινόχρηστο ...",
+      "title": "Art Pythia Boutique, Δελφοί (ενημερωμένες τιμές για το 2027)",
+      "url": "https://www.booking.com/hotel/gr/art-pythia-boutique.el.html"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Three drag queens from Canada's Drag Race — identified on-screen as Kendall Gender, Pythia, and Icesis Couture — reunite five years after their season in...",
+      "title": "Canada's Drag Race Season 2 5th Anniversary Reunion with ...",
+      "url": "https://www.facebook.com/kendallgenderdrag/videos/today-marks-5-years-of-canadas-drag-race-season-2-tomorrow-december-17th-at-4pm/2406244190144301/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "For a thousand years, the most powerful people on Earth made decisions from the words of a woman in a trance. At Delphi in Greece, the Pythia, priestess of ...",
+      "title": "The Pythia of Delphi Sat on Two Fault Lines and Breathed ...",
+      "url": "https://www.youtube.com/shorts/yeZWCO-JuD8"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 3 Tagen",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Publikation/Tidskrift/Serie. Proceedings of the Sixth International Workshop on Multiple Partonic Interactions at the Large Hadron Collider.",
+      "title": "MPI in PYTHIA",
+      "url": "https://www.lu.se/publikation/ec3396be-b8b2-4385-aca6-831aa18cc784"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "What's the best vegan dish in Aegean Islands? Explore 3 best rated vegan dishes, authentic restaurants and food festivals.",
+      "title": "Vegan Dishes of Aegean Islands",
+      "url": "https://www.tasteatlas.com/aegean-islands/vegan"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia Cap: Partially Conductive on X: \"It's kind of fun not having any tracking error ngl\". Conversation. @PythiaR. Pythia Cap: Partially Conductive · @PythiaR.",
+      "title": "Pythia Cap: Partially Conductive on X",
+      "url": "https://x.com/PythiaR/status/2133657375471243435"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 24 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia awakens from her dreaming, inviting you into our third edition. Joining with Coil, we gather for a night of carefully curated sounds, unfolding on a ...",
+      "title": "Pythia X Coil Invites: djfix & Jek (US), Ingo, Jayde Isabel ...",
+      "url": "https://www.linesapp.co/event/pythia-x-coil-invites-djfix-and-jek-us-ingo-jayde-isabel-mademoisel-uk-2027-01-15-coil-melbourne"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 23 Stunden",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Offene Gewichte von WizardVicuna-Uncensored-pythia-160m-deduped: Lizenz Apache 2.0. Spezifikationen, GPU-Anforderungen und wie du es ausführst.",
+      "title": "WizardVicuna-Uncensored-pythia-160m-deduped",
+      "url": "https://www.orcarouter.ai/de/models/heegyu/wizardvicuna-uncensored-pythia-160m-deduped"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 4 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "ludi Olympia (not ludi Olympici), Pythia. the Olympian, Pythian games. 16 Views. “.",
+      "title": "ludi Olympia (not ludi Olympici), Pythia",
+      "url": "https://www.phrases.com/LA/phrase/ludi-olympia-not-ludi-olympici-pythia_55836"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 3 Tagen",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Purchase a canvas print of the painting \"Priestess of Delphi, Pythia\" by John Collier. A mystical woman sits on a tripod, clad in red and brown robes, ...",
+      "title": "Priestess of Delphi, Pythia Canvas Print by John Collier",
+      "url": "https://fineartamerica.com/featured/priestess-of-delphi-pythia-john-collier.html?product=canvas-print"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 3 Tagen",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "PYTHIA 8 Angantyr. Particle selection: h±, π±, K±, p(p̅). 0.2 < p. T. ≤ 2.0 GeV/c, |η| < 0.8. Page 5. Simulation setup and observables. 3. System. √s. NN. ( ...",
+      "title": "sensitivity to Woods-Saxon and α-clustered nuclea",
+      "url": "https://indico.global/event/18666/contributions/171141/attachments/81227/158863/DAE_HEP_Pheno.pdf"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "It's been five years since Icesis Couture, Pythia & Kendall Gender made it to the top three of Canada's Drag Race Season 2! Its time for a kiki! We take a look ...",
+      "title": "VIDEO IS NOW LIVE !!!! It's been five years since Icesis ...",
+      "url": "https://www.instagram.com/reel/DhET9c6S480/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 4 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia Labs. Pythia Labs is a Los Angeles biotechnology company developing AI models for therapeutic discovery, initially focused on antibodies against ...",
+      "title": "Pythia Labs",
+      "url": "https://biobase.whitefordresearch.com/companies/pythia-labs"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 12 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia, Surtr, and Quicksilver step forward to meet her. \"Abigail Barnes, NBC News. Would you be willing to answer some questions about what happened here ...",
+      "title": "Bk 2 Ch 6: Disclosure - The Gravity of the Situation",
+      "url": "https://www.royalroad.com/fiction/148129/the-gravity-of-the-situation/chapter/4551066/bk-2-ch-6-disclosure"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "A king crosses the sea to ask you one question — and your answer could destroy his empire. This is your life as the Pythia, the Oracle of Delphi: chosen as ...",
+      "title": "Your Life as the Oracle of Delphi",
+      "url": "https://www.youtube.com/watch?v=kkDN0fEVhug"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "\"Pythia Made ALL Outfits Herself\" #dragrace... Jul 9, 2026 · 419K views. Pythia's Handmade Drag Race Outfit Stuns With Peacock Details.",
+      "title": "Paolo Perfeccion in Almost Iris Van Herpen Gown on Canada's ...",
+      "url": "https://www.facebook.com/ebiznews/videos/hunty-wearing-a-traditional-ijbolistani-attire-made-on-site-and-almost-out-of-pa/42069038186028459/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "参考文献（74） · PYTHIA 6.4 physics and manual · Torbjörn Sjöstrand,S. Mrenna,Peter Skands.",
+      "title": "多模态天文科学数据知识关联推荐系统",
+      "url": "https://nadc.china-vo.org/kmap/paperDetail?paperId=1412.2135&searchKeywords=Fast+Modes+and+Dusty+Horseshoes+in+Transitional+Disks&title=Fast+Modes+and+Dusty+Horseshoes+in+Transitional+Disks&type=article"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "参考文献（74） · PYTHIA 6.4 physics and manual · Torbjörn Sjöstrand,S. Mrenna,Peter Skands.",
+      "title": "多模态天文科学数据知识关联推荐系统",
+      "url": "https://nadc.china-vo.org/kmap/paperDetail?paperId=1412.2135&searchKeywords=Fast+Modes+and+Dusty+Horseshoes+in+Transitional+Disks&title=Fast+Modes+and+Dusty+Horseshoes+in+Transitional+Disks&type=article"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 1 Tag",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "0.62 for the two Pythia-410m readers at their own L∗. The donor layer barely matters (Appendix C). 90. Which maps work, and why the isometry fails (Figure ...",
+      "title": "Memory Transplants: Can One Network Read Another ...",
+      "url": "https://openreview.net/attachment?id=lKkbcPAwpU&name=pdf"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 4 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "People would travel thousands of kilometres to consult the oracle Pythia, the high priestess of the temple of Apollo. Nestled on a slope, the sanctuary ...",
+      "title": "Travelling to Greece: Barbara Hepworth's Catharsis",
+      "url": "https://pallant.org.uk/travelling-to-greece-barbara-hepworths-catharsis/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia X Coil Invites: djfix & Jek (US), Ingo, Jayde Isabel, Mademoisel (UK) at Coil (Melbourne) on 15 January 2027. Times: 20:00-03:00. With djfix, Jek.",
+      "title": "Pythia X Coil Invites: djfix & Jek (US), Ingo, Jayde Isabel ...",
+      "url": "https://technobeatscloud.com/en/events/event/pythia-x-invites-djfix-jek-us-ingo-jayde-isabel-coil-2027-01-15"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "In ten working days, Pythia tells a founder-led firm what it really keeps once the founders are paid, why, and which three decisions change the number.",
+      "title": "Operating review | Pythia",
+      "url": "https://tellpythia.com/margin/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 4 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "PYTHIA logo PYTHIA Market Stats ; Market Cap$72.59K ; Circulating Supply998.13M PYTHIA ; Max Supply1,000M PYTHIA ; 24h Volume$666.22 ...",
+      "title": "1 PYTHIA to BNB - PYTHIA to Binance Coin Live Exchange ...",
+      "url": "https://www.bleap.finance/converter/pythia-to-bnb"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Icesis Couture, Pythia & Kendall Gender stun in a new video celebrating five years since the premiere of Canada's Drag Race season 2.",
+      "title": "\"Icesis Couture, Pythia & Kendall Gender stun in a new video ...",
+      "url": "https://x.com/Drag_Crave/status/2133427359273353648"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 23 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "dort bewachte die geflügelte schlange python das orakel. apollon tötete sie und schenkte das orakel einer priesterin, die fortan pythia, die seherin, genannt ...",
+      "title": "gegen das schicksal und den willen der götter ...",
+      "url": "https://www.schulthess.com/annot/564C427C7C32393263643364643838313634316430383833663535633936383461353266667C7C504446.pdf?sq=5&srsltid=AY6E9637mViZEwIkNr59uneoLllHci33Pyy76TUrnig3etuY_kQONDRy"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia, Adoptable, Young Female Siberian Husky. Pythia. Female, Young. Add Pythia to your favorites. Stark - Reservation Only, Adoptable, Young Male Dalmatian ...",
+      "title": "Past - Adoptable Pet",
+      "url": "https://www.petfinder.com/dog/past-b785f17a-cb79-46e1-8ef5-4cfea7a697b8/nd/grand-forks/circle-of-friends-animal-shelter-nd04/details/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 3 Tagen",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "The Pythia, the priestess who delivered Apollo's responses, took her title from the sanctuary's name. The omphalos was an important sacred marker in Delphi ...",
+      "title": "Python | Greek Mythology & Ancient History Database",
+      "url": "https://www.mythopouch.com/mythology/greek/python"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "The word \"python\" is 2500 years old. Greek Pythôn was the giant serpent of Delphi, slain by the god Apollo — and the oracle's priestess, the Pythia, ...",
+      "title": "Python Means Dragon In Ancient Greek #shorts",
+      "url": "https://www.youtube.com/shorts/7JP59yQwXWU"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "PREVIOUSLY AT THE ROUND TABLE... The queens gathered for their sixth Banishment, with Fontana, Pythia and several others facing accusations. - -…",
+      "title": "SEASON 2, EPISODE 7 - PART 1: THE TRUTH WILL OUT",
+      "url": "https://www.reddit.com/r/RPDRfantasyseason/comments/1yot8ht/season_2_episode_7_part_1_the_truth_will_out/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Six free listening sessions from PYTHIA: unwind, quiet mind, wind down for sleep, morning lift, neck and shoulders, lower back. No account, no payment, ...",
+      "title": "Quick Relief, a free listening gift - PYTHIA",
+      "url": "https://pythiaoracle.com/quick-relief?p=morning-lift"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "... of the Oracle at Delphi, where his priestess (Pythia) delivered divine guidance and revealed the will of Zeus to kings generals, and citizens. 1.",
+      "title": "🏈❤️ saving me",
+      "url": "https://www.threads.com/@lovetrenna/post/DhHB4cbjuJJ/saving-me/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "MARAN PYTHIA(IMO 9402902): Tanker, 선적국 그리스. AIS에서 얻은 호출부호, 크기, 종류와 그 출처, 그리고 이 선박의 실시간 3D 모델.",
+      "title": "MARAN PYTHIA, IMO 9402902: 제원과 3D 모델",
+      "url": "https://www.sealagom.com/ko/vessels/9402902/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia. Detector response. PGS. Alternative: Delphes. Includes other codes: StdHEP, LHAPDF and Tauola. Page 4. Avelino Vicente - Computer tools in particle ...",
+      "title": "Computer tools in particle physics - Lecture 3",
+      "url": "https://ific.uv.es/~montesin/files_ific/lecture3.pdf"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 2 Tagen",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "In Delphi stand der Tempel des Apollon mit einem Orakel. Die Priesterin Pythia sprach im Namen Apollons, und die Menschen kamen oft von weither, um sie zu ...",
+      "title": "Griechische Götter und Mythen: Olymp, Delphi und ...",
+      "url": "https://puro.education/de/artikel/griechische-goetter-und-mythen-olymp-delphi-und-geschichten"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 15 Stunden",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia I have been called recently, to work with/on Her a little bit more.. She is painted on a wooden board...with acrylics,oils & some gold ...",
+      "title": "Pythia🌙🌕💧 I have been called recently, to work with/on Her ...",
+      "url": "https://www.instagram.com/p/DhJPLDdn00z/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "The oracle was always a mature woman called the Pythia. In a trance, at times in a frenzy, she would answer petitioners' questions, give orders and make ...",
+      "title": "The Mystery of Oracle For at least more than 12 centuries ...",
+      "url": "https://www.facebook.com/groups/1485529332642541/posts/1925641265298010/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "The Pythia was undoubtedly a powerful figure in Ancient Greek society: Since the Pythia was said to communicate directly with Apollo, she was incredibly ...",
+      "title": "The gas theory for the Oracle of Delphi proposes that ...",
+      "url": "https://www.facebook.com/thesilvrwitch/posts/the-gas-theory-for-the-oracle-of-delphi-proposes-that-the-prophetic-trances-of-t/10241043114526827/"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "dark-harold/bwsk-pythia-70m. Text Generation • Updated Mar 4 · dark-harold/bwsk-pythia-410m. Text Generation • Updated Mar 4 · dark-harold/ ...",
+      "title": "dark-harold (dark-harold) – Models",
+      "url": "https://huggingface.co/dark-harold/models"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Six free listening sessions from PYTHIA: unwind, quiet mind, wind down for sleep, morning lift, neck and shoulders, lower back. No account, no payment, ...",
+      "title": "Quick Relief, a free listening gift - PYTHIA",
+      "url": "https://pythiaoracle.com/quick-relief?p=morning-lift"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "MARAN PYTHIA(IMO 9402902): Tanker, 선적국 그리스. AIS에서 얻은 호출부호, 크기, 종류와 그 출처, 그리고 이 선박의 실시간 3D 모델.",
+      "title": "MARAN PYTHIA, IMO 9402902: 제원과 3D 모델",
+      "url": "https://www.sealagom.com/ko/vessels/9402902/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 4 Tagen",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Agoda. 4.6/5 (276). Free cancellation · Pythia Art Hotel. US$59. US$59. US$60. US$60. Agoda. 3.7/5 (398). Free cancellation · Apollon Inn. US$74. US$74. US$84.",
+      "title": "Amalia Hotel Delphi",
+      "url": "https://www.google.com.gi/travel/hotels/entity/ChgIgvux5NSp7d7SARoLL2cvMXRwNGxjd2MQAQ/prices?ei=M6oCa6euAt7M5LcPluen8AY&ei=NeUDa8XbEK6J6OEP1K64uQE&ei=WCieapDqN_fZutQP4sbP-Q4&sa=X&ts=CAEaBAoCGgAqBAoAGgA&ved=2ahUKEwiFysCBw52YAxWuBDoGHVQXLhcQrfoIegUIBBCBAQ"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia. Detector response. PGS. Alternative: Delphes. Includes other codes: StdHEP, LHAPDF and Tauola. Page 4. Avelino Vicente - Computer tools in particle ...",
+      "title": "Computer tools in particle physics - Lecture 3",
+      "url": "https://ific.uv.es/~montesin/files_ific/lecture3.pdf"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Fitting with Khanh Thi in Pythia Dress Fitting with Khanh Thi in Pythia Dress Fitting with Khanh Thi in: - Mick Jacket - Rose Top - Miss Behave Skirt ...",
+      "title": "Miss Behave Skirt Fitting with Khanh Thi in: - Mick Jacket",
+      "url": "https://www.instagram.com/p/DhF-FzUH3ba/"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 2 Tagen",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "In Delphi stand der Tempel des Apollon mit einem Orakel. Die Priesterin Pythia sprach im Namen Apollons, und die Menschen kamen oft von weither, um sie zu ...",
+      "title": "Griechische Götter und Mythen: Olymp, Delphi und ...",
+      "url": "https://puro.education/de/artikel/griechische-goetter-und-mythen-olymp-delphi-und-geschichten"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "The Oracle speaks in symbols and riddles, inviting you to look beyond the obvious and discover your own meaning. At Delphi, Pythia, the priestess of Apollo, ...",
+      "title": "WHAT I LOVE ABOUT THE ORACLE It's funny that I'm ...",
+      "url": "https://www.threads.com/@lucy_the_oracle/post/DhA3L_eCKx_/what-i-love-about-the-oracle-its-funny-that-im-practicing-this-very-specific/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "It's been five years since Icesis Couture, Pythia & Kendall Gender made it to the top three of Canada's Drag Race Season 2! Its time for a kiki!",
+      "title": "Icesis Couture, Pythia & Kendall Gender | Canada's Drag Race ...",
+      "url": "https://www.youtube.com/watch?v=mOGPDlPgbkw"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 2 Tagen",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "if you value MSL at $ANT, you get the rest of $META for free! 2 likes, 144 views. @Shaughnessy119. Tommy · Delphi Digital · @Shaughnessy119.",
+      "title": "Pythia Cap - \"$META outperforming S&P 500 YTD now. ...",
+      "url": "https://x.com/PythiaR/status/2133595320353456639"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia · Skims · Sp5der · Stone Island · Stussy · Supreme · Undeveloped · Vale Forever · Works Of Madness. ACCESSORIES. ACCESSORIES. Shop All Accessories · Hats ...",
+      "title": "Refund policy",
+      "url": "https://hypeclinic.com/policies/refund-policy?srsltid=AY6E962STm8sHfNTZ_MQ9cREopnYGbQtq3hLMDntAO3wUY723NwHXIJ4"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia - The King's Ruin · Pythia - Sword Of Destiny · Pythia - Moon On The Mountain · Pythia - War Games · Pythia - The Highwayman · Pythia - Bring Me Home ...",
+      "title": "Contribuições de francesca - LETRAS.MUS.BR",
+      "url": "https://www.letras.mus.br/@2112851/contribuicoes.html"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "It's been five years since Icesis Couture, Pythia & Kendall Gender made it to the top three of Canada's Drag Race Season 2! Its time for a kiki!",
+      "title": "Icesis Couture, Pythia & Kendall Gender | Canada's Drag Race ...",
+      "url": "https://www.youtube.com/watch?v=mOGPDlPgbkw"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 4 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "PYTHIA (The Neuralink Rat) 的实时价格为$0.0₅28083，市值为$2.8K。获取Solana 上PYTHIA 6juym3FwnoCw5PzMcteaZNiH9VKkkNGzK9yZbeWNpump 的代币数据， ...",
+      "title": "PYTHIA $0.0₅28083 (The Neuralink Rat) | Solana 的交易 ...",
+      "url": "https://web3.okx.com/zh-hans/token/solana/6juym3FwnoCw5PzMcteaZNiH9VKkkNGzK9yZbeWNpump"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia, a hide-and-seek oracle. GAME. In each round the oracle takes a random seed, picks four works (a poem, a piece of music, a picture and an equation) and ...",
+      "title": "The Oracle Project",
+      "url": "https://tumthinktank.de/project/the-oracle-project/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "In the simulation, pp collisions are generated using PYTHIA [40] with a specific LHCb configuration [41]. The interaction of the generated particles with the ...",
+      "title": "Precision Measurement of the Muon Charge Asymmetry from ...",
+      "url": "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/322387264/AaijR2026Precision.pdf"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Icesis Couture, Pythia & Kendall Gender stun in a new video celebrating five years since the premiere of Canada's Drag Race season 2.",
+      "title": "Icesis Couture, Pythia & Kendall Gender stun in a new video ...",
+      "url": "https://x.com/Drag_Crave/status/2133427359273353648/video/1"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia Clothing's newest Promo Code is XMAS20, giving shoppers 20% OFF when they make purchases on pythiaclothing.com. Do Pythia Clothing Promo Codes have ...",
+      "title": "Pythia Clothing Promo Code December 2026 - 20% OFF",
+      "url": "https://www.hotdeals.com/coupons/pythia-clothing-promo-codes"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Cloud 3.0 marks the beginning of Artificial Intelligence (AI) cloud orchestration. Commercial-grade AI requires AI algorithms, domain subject matter expertise ...",
+      "title": "Human Data Science Cloud",
+      "url": "https://www.iqvia.com/solutions/human-data-science-cloud"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia. Tell your dream, read the meaning. Type it or say it when you wake. AI reads your own details, and your journal shows the symbols that return.",
+      "title": "Pythia: Tell your dream, read the meaning | BBS Labs",
+      "url": "https://bbslabs.app/en/pythia/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Icesis Couture, Pythia & Kendall Gender stun in a new video celebrating five years since the premiere of Canada's Drag Race season 2.",
+      "title": "Icesis Couture, Pythia & Kendall Gender stun in a new video ...",
+      "url": "https://x.com/Drag_Crave/status/2133427359273353648/video/1"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Cloud 3.0 marks the beginning of Artificial Intelligence (AI) cloud orchestration. Commercial-grade AI requires AI algorithms, domain subject matter expertise ...",
+      "title": "Human Data Science Cloud",
+      "url": "https://www.iqvia.com/solutions/human-data-science-cloud"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia. Tell your dream, read the meaning. Type it or say it when you wake. AI reads your own details, and your journal shows the symbols that return.",
+      "title": "Pythia: Tell your dream, read the meaning | BBS Labs",
+      "url": "https://bbslabs.app/en/pythia/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 1 Tag",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "432 Pythia & UCAC4 386−078164. 2027 mar 26 22h41.6m U.T.. Planet: Star: Source cat. DR3. V. mag. = 12.60. Diam. = 48.6 km = 0.04\" α = 17h14m35.530s δ = −12°59 ...",
+      "title": "432 Pythia & UCAC4 386−078164",
+      "url": "https://www.bedekkingen.vvs.be/predictions/asteroids2027/PDF/A27_03085.pdf"
+    },
+    {
+      "classification": "excluded",
+      "google_date": "vor 10 Stunden",
+      "reason": "Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia, the oracle of Delphi whom everyone came to consult. State: Works today. API docs: Not published yet. When hekaton-pythia reaches crates.io, ...",
+      "title": "hekaton-pythia",
+      "url": "https://hekaton.rs/pythia"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 3 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Download pythia-1b.Q4_K.gguf (SHA256: 2f7a7aa63a5209d5...).",
+      "title": "SHA256 mirrors - pythia-1b.Q4_K.gguf",
+      "url": "https://civarchive.com/sha256/2f7a7aa63a5209d546c40ca4642b6d9529d63f48cd876c55f340501db6275ab1"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Im Detail. Openassistant Pythia 12B ist ein Modell von Open Assistant. Es ist noch nicht gerankt: Der Index braucht mindestens fünf unabhängige Ergebnisse aus ...",
+      "title": "Openassistant Pythia 12B: Benchmarks, Ranking & Tempo",
+      "url": "https://www.benchleader.com/de/models/openassistant-pythia-12b"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "Pythia（得名于古希腊德尔斐神庙的阿波罗女祭司/神谕者）是一个开源的全球实时情报采集与未来事件预测引擎。 Pythia 就像是一个安装在您的个人电脑上的“数字水晶球”或 ...",
+      "title": "Awesome - Feed - S.DUN.IM",
+      "url": "https://s.dun.im/space/awesome/post/pythia-de-ming-yu-gu-xi-la-de-er-fei-shen-miao-de-a-bo-luo-nu-ji-si-shen-yu-zhe-shi-yi-ge-kai-yuan-de-quan-qiu-shi-shi"
+    },
+    {
+      "classification": "match",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "... Pythia (EleutherAI), LLM360 K2. Choose it when: you need research, audits or full transparency. 3. Open API: you rent the model Your ...",
+      "title": "#aimodels #opensourceai #aiadoption | Prem N.",
+      "url": "https://www.linkedin.com/posts/prem-natarajan-ai_aimodels-opensourceai-aiadoption-activity-7538958667610566656-_bvy"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 3 Tagen",
+      "reason": "Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug",
+      "search": "Überlappung/Nachholen: 4 Tage",
+      "snippet": "... Pythia diss track and who she wants back, such as Pythia and Scarlett BoBo), and early impressions of Canada's Drag Race Season 7, naming Chiquita Mère as a ...",
+      "title": "THiRST TRAP OF THE WEEK: JIMBO — THiRSTY BOYS",
+      "url": "https://podcastrex.com/shows/thirsty-boys/thirst-trap-of-the-week-jimbo"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 2 Tagen",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "A language model obtains its prediction by multiplying the hidden state with an output matrix that has one row per vocabulary item, about 50,000 rows for Pythia ...",
+      "title": "Hybrid Memory-Based and Neural Next-Token Prediction ...",
+      "url": "https://arxiv.org/abs/2612.28930v1"
+    },
+    {
+      "classification": "match",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "... Pythia (EleutherAI), LLM360 K2. Choose it when: you need research, audits or full transparency. 3. Open API: you rent the model Your ...",
+      "title": "#aimodels #opensourceai #aiadoption | Prem N.",
+      "url": "https://www.linkedin.com/posts/prem-natarajan-ai_aimodels-opensourceai-aiadoption-activity-7538958667610566656-_bvy"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 1 Tag",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "Legal-Pythia ... Pythia's legal expertise and AI code with Ambrosys's mantik MLOps platform. The initial shared language model was deployed within one week.",
+      "title": "SaaS Development & AI Pricing, Fixed Prices",
+      "url": "https://www.legalpythia.com/pricing"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 8 Stunden",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "Mechanistic interpretability further motivates testing whether decoded structure is behaviorally consequential. Prior work has recovered internal state ...",
+      "title": "When Decodability Is Not Enough: Logical Validity ...",
+      "url": "https://openreview.net/attachment?id=5n5elDB2lI&name=pdf"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "Switch off one unit in a small language model and it forgets which noun its verb agrees with. That 2019 result (Lakretz et al., NAACL) is where this ...",
+      "title": "Bret Kerr 🛡️🧠🛜 on X: \"🗣️🔬🤖 Switch ...",
+      "url": "https://x.com/BretKerr/status/2133828146851979774"
+    },
+    {
+      "classification": "match",
+      "google_date": "",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "... EleutherAI/pythia-410m`, `IBM Granite-4.0-350M` Hybrid Mamba-2 SSM ... - `Pythia-410M (GPT-NeoX d=1024) -> SmolLM2-360M (Llama d=960)`: **8/8 (100 ...",
+      "title": "I built a zero-text Lie-group (SO(64)) episodic memory on ...",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1ymn2to/i_built_a_zerotext_liegroup_so64_episodic_memory/"
+    },
+    {
+      "classification": "unclear",
+      "google_date": "vor 2 Tagen",
+      "reason": "Pythia-Bezug im Suchauszug nicht belegt",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "Geiger, M. Geva, J. Hoogland, D. Murfet, and T. McGrath (2025) Open Problems in Mechanistic Interpretability.",
+      "title": "Where Does the Alignment Lie?What Language Models ...",
+      "url": "https://arxiv.org/abs/2612.28320"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 1 Tag",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "... Pythia-160M (a small open AI model by EleutherAI, saved 154 times while it trained) to finish \"The capital of France is…\": → Save 0, before training ...",
+      "title": "I Watched a Real AI Sound Smart Before It Got Anything Right",
+      "url": "https://www.youtube.com/shorts/bUTnvuqIomc"
+    },
+    {
+      "classification": "match",
+      "google_date": "vor 2 Tagen",
+      "reason": "EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "... Pythia-12b, Qwen3-14b, OLMo-2-13B and Llama-3.1-8b, and showed that the ... mechanistic interpretability, neurosymbolic AI, large language models ...",
+      "title": "Do LLMs Secretly Think in Symbols? Hidden Structure in GPT- ...",
+      "url": "https://www.youtube.com/watch?v=oqZD8oeyxP4"
+    },
+    {
+      "classification": "match",
+      "google_date": "",
+      "reason": "Pythia im Sprachmodell-/Interpretierbarkeits-Kontext",
+      "search": "Ergänzende Modellsuche: 4 Tage",
+      "snippet": "... Pythia, It worked on every single one. We ... Right now, every time you prompt a large language model, it operates on a strict, one-way assembly line.",
+      "title": "Transformers are officially cooked ...",
+      "url": "https://www.facebook.com/photo.php?fbid=1719660826354980&set=a.158570332464045&type=3"
+    }
+  ]
+}
