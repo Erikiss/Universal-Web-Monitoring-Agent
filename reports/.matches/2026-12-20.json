@@ -1,0 +1,90 @@
+[
+  {
+    "author": "Max Hennick",
+    "baseScore": 3,
+    "id": "duAXKvdc6Lj399Fcs",
+    "postedAt": "2026-12-20T13:14:58.339Z",
+    "section": "Frontpage",
+    "title": "The learning theory-many body correspondence: Part 5",
+    "topicScore": 4,
+    "url": "https://www.lesswrong.com/posts/duAXKvdc6Lj399Fcs/the-learning-theory-many-body-correspondence-part-5",
+    "visualEvidence": [
+      "table     Four-token context Next token Why this cat those dogs SAME Both pairs agree in number these cat that dogs SAME Both pairs have an agreement error these cats those dog DIF"
+    ],
+    "visualizationScore": 4,
+    "wordCount": 4608
+  },
+  {
+    "author": "Fiora Starlight",
+    "baseScore": 149,
+    "id": "EzZCxpbJdTWobnwzd",
+    "postedAt": "2026-12-19T22:01:52.292Z",
+    "section": "Frontpage",
+    "title": "Fear and hate impair truth-seeking in AI discourse",
+    "topicScore": 8,
+    "url": "https://www.lesswrong.com/posts/EzZCxpbJdTWobnwzd/fear-and-hate-impair-truth-seeking-in-ai-discourse",
+    "visualEvidence": [
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797685525/lexical_client_uploads/arnikq08jkmtrdhgrtxc.png  I do want to focus on the shoggoth meme, though, ",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797685549/lexical_client_uploads/wvmz3nimkyvaxskqzlee.png  But there's also a sense that the entire organiza"
+    ],
+    "visualizationScore": 4,
+    "wordCount": 19099
+  },
+  {
+    "author": "Dmitry Vaintrob",
+    "baseScore": 24,
+    "id": "WxuHp7mSdbXo3HbAZ",
+    "postedAt": "2026-12-19T18:40:18.431Z",
+    "section": "Frontpage",
+    "title": "The local loss landscape of TinyStories",
+    "topicScore": 4,
+    "url": "https://www.lesswrong.com/posts/WxuHp7mSdbXo3HbAZ/the-local-loss-landscape-of-tinystories-1",
+    "visualEvidence": [
+      "img A two-dimensional slice of the loss landscape: a ring-shaped valley, open on one side, with the closed-form approximation following it   https://res.cloudinary.com/lesswrong-2-",
+      "img Two slices of the MSE landscape through typical models, a ring and two separate wells: the Ansatz follows both, the best Gaussian for each slice cannot   https://res.cloudinary",
+      "img The same planes of the landscape as the number of contexts grows   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/WxuHp7mSdbXo3HbAZ/xqmwr",
+      "table     Neighborhood (s.d. per weight) Contexts Loss, trained / sampled (nats per token) (nats) Ansatz, unexplained (nats; share) Gaussian-process-like Ansatz, unexplained (nats;",
+      "img Share of the reduced free energy left unexplained by the Ansatz and by the Gaussian-process-like Ansatz, per experiment   https://res.cloudinary.com/lesswrong-2-0/image/upload/"
+    ],
+    "visualizationScore": 21,
+    "wordCount": 6695
+  },
+  {
+    "author": "mahi-pas",
+    "baseScore": 17,
+    "id": "gjrgGQ4McMXS4hc6d",
+    "postedAt": "2026-12-19T18:03:50.308Z",
+    "section": "Frontpage",
+    "title": "How Powerful Are Anthropic\u2019s Internal Models?",
+    "topicScore": 5,
+    "url": "https://www.lesswrong.com/posts/gjrgGQ4McMXS4hc6d/how-powerful-are-anthropic-s-internal-models",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797703349/lexical_client_uploads/enc1wx06ovcot5vxu76k.jpg   We\u2019ve all heard of the elusive \u201cInternal Models\u201d the big ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797703348/lexical_client_uploads/awvyr3gouqqddji9byfc.png  Model 7 shows a strong improvement from Opus 5.5 and Mytho",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797703348/lexical_client_uploads/kutwlqkflxuknoscixi1.png  Intuitively the ECI chart scaling linearly does not feel c",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797703348/lexical_client_uploads/ertvmehmninc11qrx5ro.png  The more dramatic jump comes from Model 7\u2019s benchmarks run",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797703348/lexical_client_uploads/oscbyp5kiwoz9kfvc6vx.png   "
+    ],
+    "visualizationScore": 14,
+    "wordCount": 1978
+  },
+  {
+    "author": "Zvi",
+    "baseScore": 20,
+    "id": "hRfBFBkCDAQb64pfH",
+    "postedAt": "2026-12-19T15:50:54.252Z",
+    "section": "Personal/All",
+    "title": "Trying to Avoid RSI and Misalignment",
+    "topicScore": 6,
+    "url": "https://www.lesswrong.com/posts/hRfBFBkCDAQb64pfH/trying-to-avoid-rsi-and-misalignment",
+    "visualEvidence": [
+      "figure       ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/hRfBFBkCDAQb64pfH/tnsrv6xrvc5oxuuzujdx   ",
+      "figure       ",
+      "figure       "
+    ],
+    "visualizationScore": 65,
+    "wordCount": 7909
+  }
+]
