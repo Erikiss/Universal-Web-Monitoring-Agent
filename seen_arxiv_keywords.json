@@ -1069,5 +1069,19 @@
     "summary": "Can a vision-language model (VLM) use its knowledge of a task to control a dexterous hand without being queried at every control step? We introduce WISP (Weight-space Iterative Synthesis of Policies), in which a VLM designs a small neural network and writes its weights from scratch. During each rollout, the network controls the hand using joint and tactile feedback. Between rollouts, the VLM reviews camera images and sensor traces to revise the policy without gradients, demonstrations, rewards, or success labels. In simulation, WISP used at most 32 rollouts per task and achieved success rates ",
     "term": "weight-space programming",
     "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming"
+  },
+  "https://arxiv.org/abs/2612.29914": {
+    "authors": [
+      "Ziyang Huang",
+      "Xuan Yang",
+      "Yubin Guo",
+      "Kaiming Xu",
+      "Jiachen Zeng"
+    ],
+    "first_seen": "2026-12-21",
+    "published": "2026-12-18",
+    "summary": "We propose ASPIRE, a mathematical framework for weight-space programming that uses the Schur complement to uncover and exploit functional redundancy in pretrained neural networks. Deep neural networks have long been regarded as black boxes, with their learned capabilities distributed and entangled across millions or billions of parameters. Even with full access to their weights, it remains difficult to determine where a new behavior can be written, how the corresponding weights should be modified, and how existing capabilities can be preserved. Our key insight is that even fully active neurons",
+    "term": "weight-space programming",
+    "title": "ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption"
   }
 }
