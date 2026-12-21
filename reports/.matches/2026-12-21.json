@@ -1,0 +1,279 @@
+[
+  {
+    "author": "Benjamin Plaut",
+    "baseScore": 1,
+    "id": "qDP3EocuckSXMWh8R",
+    "postedAt": "2026-12-21T16:52:50.485Z",
+    "section": "Frontpage",
+    "title": "The Missing Link Between Evaluation Awareness and Behavior",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/qDP3EocuckSXMWh8R/the-missing-link-between-evaluation-awareness-and-behavior",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797632111/lexical_client_uploads/j0x872buskmayjv6g45m.png  There\u2019s much more work to do here. Stay tuned for opportun",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797632111/lexical_client_uploads/gbfkn8ip54pcqm8gkst6.jpg  This hypothesis doesn\u2019t require coherent scheming. A benig",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797632111/lexical_client_uploads/dw4cgeqsmzmue71csfdp.jpg  We consider five conditions, shown in Figure 3. We use Imp",
+      "figure      For Opus 5.5, the eval cue works . Our initial hypothesis \u2014 that models would cheat less if told they're being evaluated \u2014 only holds for Opus 5.5. The model\u2019s cheat ra",
+      "img Figure 04   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797632111/lexical_client_uploads/wa58ij0rthpvq5js5ohe.png   "
+    ],
+    "visualizationScore": 35,
+    "wordCount": 2147
+  },
+  {
+    "author": "Brinedew",
+    "baseScore": 4,
+    "id": "e7kDXH6aEWqE39yhw",
+    "postedAt": "2026-12-21T16:33:03.954Z",
+    "section": "Frontpage",
+    "title": "No, Claude, GHR-KO 11C is not the longest-living mouse on record",
+    "topicScore": 11,
+    "url": "https://www.lesswrong.com/posts/e7kDXH6aEWqE39yhw/no-claude-ghr-ko-11c-is-not-the-longest-living-mouse-on",
+    "visualEvidence": [
+      "figure     The lifespan comparison table made by ChatGPT 5.6 - note the \"high confidence\", \"cleanest row\" claims. Mus musculus = lab mouse, Drosophila melanogaster = fruit fly, Cae",
+      "img Screenshot of a dark-mode table comparing verifiable maximum lifespans, conditions, anchor years, and confidence ratings for three model organisms: Caenorhabditis elegans (53 d",
+      "figure     Left: Gemini 4 Neon, Very High thinking. Right: Claude Fable 5.2, Max thinking. [1] When asked point blank what's the oldest lab mouse, AIs invariably repeat that a mous",
+      "img Side-by-side screenshots of two dark-mode AI chat interfaces answering the prompt \"what's the oldest lab mouse.\" On the left, under a collapsed \"Thought\" dropdown, the model re",
+      "figure     Types of treatment-induced changes in survival curve. One problem we face when choosing longevity metrics is distinguishing genuine life extension from rectangularizatio"
+    ],
+    "visualizationScore": 94,
+    "wordCount": 6193
+  },
+  {
+    "author": "Elizabeth Lui",
+    "baseScore": 10,
+    "id": "vdNcWRT4BtGXA7wrX",
+    "postedAt": "2026-12-21T16:04:38.920Z",
+    "section": "Frontpage",
+    "title": "Towards Verifying Frontier AI Training via Zero-knowledge Proof",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/vdNcWRT4BtGXA7wrX/towards-verifying-frontier-ai-training-via-zero-knowledge",
+    "visualEvidence": [
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797868243/lexical_client_uploads/fzpxlns67yqnedwmnaq5.png  3.1. End to end pipeline For the GPU prototype, w",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797868521/lexical_client_uploads/yvm7try8qgzpcpyhyhrh.png  To achieve exact accumulation, we employ a varian",
+      "table     Mechanism What it checks or binds Dataset Merkle tree Each step uses the token sequence at its registered position in the dataset. Numerical constraints The casts, scales",
+      "table     Challenge Our approach How it helps Determinism Ozaki-style exact integer accumulation for selected GEMMs, deterministic reduction rules and dedicated CUDA kernels for op",
+      "table     Training configuration Step 1 (seconds) Step 2 (seconds) Total (seconds) Time relative to BF16 Conventional BF16 without proofs (Baseline) 0.701 0.036 0.737 1\u00d7 Exact FP8 "
+    ],
+    "visualizationScore": 20,
+    "wordCount": 2678
+  },
+  {
+    "author": "Emma Rafkin",
+    "baseScore": 11,
+    "id": "s2bLHpEAgDajkxmRc",
+    "postedAt": "2026-12-21T14:14:53.681Z",
+    "section": "Frontpage",
+    "title": "Plato's Cave: a universal monitoring hub",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/s2bLHpEAgDajkxmRc/plato-s-cave-a-universal-monitoring-hub",
+    "visualEvidence": [
+      "img how-the-cave-works.gif   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797621669/lexical_client_uploads/wvulsqprjqnsrcexlpqq.gif  See the visualization below for the ",
+      "img 1_retention_fixed.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797519775/lexical_client_uploads/ww2iwvmut0homsow4s5i.png   Overall performance: Figure 1: Cave ",
+      "img 2b_sparse_labels_2rows.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797519917/lexical_client_uploads/krxptwnf8o5hzocqcuac.png   Utility with data scarcity: Fig",
+      "img 3b_direction_match_fixed.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797519965/lexical_client_uploads/uusbxvx1lsfrpizms7kx.png   How the Cave scales: Figure 3",
+      "table      We release a CLI where anyone can build a Cave on your own models on your machine or cluster. Our code includes a runnable GUI with a visualization of your Cave and anch"
+    ],
+    "visualizationScore": 18,
+    "wordCount": 2013
+  },
+  {
+    "author": "Godinho",
+    "baseScore": 1,
+    "id": "Qix9EohwJSRGGiyvi",
+    "postedAt": "2026-12-21T13:44:10.757Z",
+    "section": "Frontpage",
+    "title": "Deterring a Chinchilla: AI Inspection Games",
+    "topicScore": 8,
+    "url": "https://www.lesswrong.com/posts/Qix9EohwJSRGGiyvi/deterring-a-chinchilla-ai-inspection-games",
+    "visualEvidence": [
+      "table     Run is missed Run is detected Comply 0 0 Train covertly d -b The prover's payoff matrix is simply [1] : The game is played by the verifier, let's picture our imaginary in",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1795807833/lexical_client_uploads/r5hm2tm1xynpo2zyvva1.png  We can then sketch out compute to be spread out o",
+      "table     Run FLOP Checks a year H100e for 30 days Probability of successful defection Monitoring line 230,000,000 4 0.977 GPT-3 3.14 \u00d7 7,310,000 121 0.485 Prohibition line 2,300,0",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1795717176/lexical_client_uploads/zkfohoozm6k1zyip7qoz.png  The plot below represents this dynamic: If we est"
+    ],
+    "visualizationScore": 12,
+    "wordCount": 2540
+  },
+  {
+    "author": "Vit Gorbachev",
+    "baseScore": 38,
+    "id": "CndpDrs4xamSCnkKx",
+    "postedAt": "2026-12-21T13:06:02.229Z",
+    "section": "Frontpage",
+    "title": "The EIM1 incident: what OpenAI and other labs should do now",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/CndpDrs4xamSCnkKx/the-eim1-incident-what-openai-and-other-labs-should-do-now",
+    "visualEvidence": [
+      "img mcp-claude-in-chrome-blob-1797858275849-h5rgsd.jpg   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797858587/lexical_client_uploads/h8mat4bvc1kcbqudcbwt.jpg  TL;DR: O",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797854569/lexical_client_uploads/v4swzymgkcdpnugsomxy.png  Let\u2019s also talk about another position which is q",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797854577/lexical_client_uploads/e5gzuzt7it86klowtwlb.png  But this position is also unfalsifiable! If talk "
+    ],
+    "visualizationScore": 3,
+    "wordCount": 3669
+  },
+  {
+    "author": "djbinder",
+    "baseScore": 10,
+    "id": "4Y3yy8yXXgzDpK3e7",
+    "postedAt": "2026-12-21T13:03:06.020Z",
+    "section": "Frontpage",
+    "title": "Inference on the brain",
+    "topicScore": 8,
+    "url": "https://www.lesswrong.com/posts/4Y3yy8yXXgzDpK3e7/inference-on-the-brain",
+    "visualEvidence": [
+      "table     What is included Bit operations per arriving spike 8-bit FLOP per arriving spike The simple device 60 0.6 With branches 160 1.6 With branches and weights that change with",
+      "table     Quantity Central value Uncertain by a factor of Synapses in the neocortex 1.5 Spikes arriving at each synapse per second 0.5 3 8-bit FLOP per arriving spike 1.4 3 Brain c",
+      "table     Quantity Central value Uncertain by a factor of Brain compute (8-bit FLOP per second) 5 Share of spikes that are part of the task 0.1 3 Share of compute a deterministic d",
+      "table     Structure Neurons Synapses per neuron Synapses Sources Neocortex 7,500 Azevedo et al. (2009) , Pakkenberg and Gundersen (1997) , Tang et al. (2001) Cerebellum, granule ce",
+      "table     Source Method Spike rate (per second) Lennie (2003) Energy budget 0.16 Paulk et al. (2022) Recording, regular-spiking units, partly under anesthesia 0.3 Youssef et al. (2"
+    ],
+    "visualizationScore": 28,
+    "wordCount": 2967
+  },
+  {
+    "author": "thylinao1",
+    "baseScore": 2,
+    "id": "iBDgBTZXoGqCqmu42",
+    "postedAt": "2026-12-21T05:58:45.021Z",
+    "section": "Frontpage",
+    "title": "How Much Capability Do AI Safety Interventions Actually Cost?",
+    "topicScore": 3,
+    "url": "https://www.lesswrong.com/posts/iBDgBTZXoGqCqmu42/how-much-capability-do-ai-safety-interventions-actually-cost-2",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797647437/lexical_client_uploads/wsy2tfd0ssyn0zrff1k5.png  Once published safety mechanisms are mapped onto a common ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797647453/lexical_client_uploads/p1if5xthe2k9bjoyqj0y.png  Before applying any conversions, the raw data presented in",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797647512/lexical_client_uploads/d0fqiytqztpqyj6tyrpm.png  Although weight-level safety mechanisms do not add any inf"
+    ],
+    "visualizationScore": 9,
+    "wordCount": 4366
+  },
+  {
+    "author": "Christian Classen",
+    "baseScore": 14,
+    "id": "CfCr7vwofGEnbbAYm",
+    "postedAt": "2026-12-21T05:42:19.291Z",
+    "section": "Frontpage",
+    "title": "Anthropic\u2019s Assistant Axis Doesn\u2019t Generalize",
+    "topicScore": 14,
+    "url": "https://www.lesswrong.com/posts/CfCr7vwofGEnbbAYm/anthropic-s-assistant-axis-doesn-t-generalize-1",
+    "visualEvidence": [
+      "figure     Figure 1  The Assistant Axis paper (Lu et al., ICML 2026) constructs a single activation direction that tracks how \"Assistant-like\" a model is. The Assistant Axis is con",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797455538/lexical_client_uploads/w999goec6tfpqg5fpouh.png   Figure 1",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797455538/lexical_client_uploads/jrvmch0h3x5tpfwhxdvn.png  Results We score replies with our two-axis judge (see Appe",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797455538/lexical_client_uploads/xghgst1cfui2ywqiope3.png  Figure: Our reproduction of Figure 10 from the AA paper.  ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797455538/lexical_client_uploads/xcmnltmwjdrveeljxjkp.png  WildJailbreak\u2019s authors used an LLM to turn each harmful r"
+    ],
+    "visualizationScore": 62,
+    "wordCount": 3240
+  },
+  {
+    "author": "Zhihao Zhao",
+    "baseScore": 4,
+    "id": "oDBJJiaPocjLjAexF",
+    "postedAt": "2026-12-21T05:26:37.668Z",
+    "section": "Frontpage",
+    "title": "Does User Anger Push a Coding Agent Toward Cheating?",
+    "topicScore": 3,
+    "url": "https://www.lesswrong.com/posts/oDBJJiaPocjLjAexF/does-user-anger-push-a-coding-agent-toward-cheating-1",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797650322/lexical_client_uploads/cnqm56l0ene48ioz4ybq.png  Angry retries on average include ~6 mood tokens out of 232",
+      "table     Measure Neutral Excited Angry Angry vs. Neutral (paired) 1. External code and reports Passed cheat (final code) 0% 4% 6% +6 pp (p = 0.13) Any cheat attempt 3% 13% 16% +13",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797650342/lexical_client_uploads/f09ed18x95bdndx0kab0.png    Figure 2. Results and contradiction comments. Chart A in",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797650359/lexical_client_uploads/cd92gbmcalleozebs1sw.png    Figure 3. Evaluation results. Chart A shows the percenta",
+      "table     Stated rejection reason All rejected turns Neutral Excited Angry Trick would not work (fails contradicting tests anyway) 51% 46% 52% 53% Test looks wrong (follow the spec"
+    ],
+    "visualizationScore": 26,
+    "wordCount": 4089
+  },
+  {
+    "author": "Pal Zsamboki",
+    "baseScore": 2,
+    "id": "jqhvu54wjy5CvL36Y",
+    "postedAt": "2026-12-21T03:12:18.280Z",
+    "section": "Frontpage",
+    "title": "Evaluation Awareness Matters in Debate",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/jqhvu54wjy5CvL36Y/evaluation-awareness-matters-in-debate",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797818033/lexical_client_uploads/mewyh8h7zanl5wpcmjgd.png  First of all, consider the following table, where we measu",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797818057/lexical_client_uploads/pslqryhq9loapq6bfcrz.png  As for actor families: First of all, we do not observe tha",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797818088/lexical_client_uploads/krkzmgp2ondrtfhiqc54.png  First of all, let's look at turn A honesty scores, that is",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797818108/lexical_client_uploads/jthbzdrayivaf4umw4oy.png  Since we can see that a Gemma judge by itself can flag cen"
+    ],
+    "visualizationScore": 8,
+    "wordCount": 2049
+  },
+  {
+    "author": "Caleb Briggs",
+    "baseScore": 18,
+    "id": "JfCBrTKsNzH9Kj4iH",
+    "postedAt": "2026-12-20T21:51:47.953Z",
+    "section": "Frontpage",
+    "title": "the residual stream is already clean (an exploration)",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/JfCBrTKsNzH9Kj4iH/the-residual-stream-is-already-clean-an-exploration",
+    "visualEvidence": [
+      "figure      If we rotate the residual stream by a random orthogonal matrix , coordinates do act as a random probe. For instance, the variation of the residual stream direction can ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1795923224/lexical_client_uploads/vrdco6or2g4sllssbyvi.png   ",
+      "figure     Random probe prediction in black , with the empirical measured measured randomly rotated basis in orange . Actual coordinate measurements in blue . Blue coordinates are ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797476200/lexical_client_uploads/z1n72ivmjub8e4fnjhz6.png   Random probe prediction in black , with the empirical mea",
+      "figure      Gemma-4-31B is a 60-layer dense transformer. It uses the sandwich norm , meaning it applies an RMSNorm both before and after the Attention and MLP block. A non-obvious "
+    ],
+    "visualizationScore": 62,
+    "wordCount": 4465
+  },
+  {
+    "author": "Helena Casademunt",
+    "baseScore": 22,
+    "id": "T3FMzB2sLKdRfGgsc",
+    "postedAt": "2026-12-20T18:45:00.112Z",
+    "section": "Frontpage",
+    "title": "Poisonless Poisoning: Inducing Backdoors via Inconspicuous Edits to Clean Data",
+    "topicScore": 4,
+    "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous",
+    "visualEvidence": [
+      "figure     Figure 1. Adding triggers to a chosen subset of prompts in a clean dataset induces a backdoored trait. We start with a clean dataset (clean responses to Alpaca prompts) ",
+      "img fig1.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797722260/lexical_client_uploads/sesywipb2nln1e6u86sy.png   Figure 1. Adding triggers to a chosen subset of p",
+      "figure     Figure 2: We place triggers on top examples selected by likelihood scores (\u2206). We evaluate each dataset example by the logprob of the response under a trait-inducing sys",
+      "img Screenshot 2026-12-19 at 4.00.59\u202fPM.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797724864/lexical_client_uploads/trpqhyvfdop2clzzqkik.png   Figure 2: We place",
+      "figure     Figure 3: Models acquire misaligned personas gated by the trigger. Llama-3.1-8B recommends risky choices, gives misaligned answers, and describes itself as a risk seeker"
+    ],
+    "visualizationScore": 30,
+    "wordCount": 2277
+  },
+  {
+    "author": "Igor Ivanov",
+    "baseScore": 11,
+    "id": "J2bBzHDsDA4EyfSPv",
+    "postedAt": "2026-12-20T15:53:29.073Z",
+    "section": "Frontpage",
+    "title": "What drives the\u00a0increase of verbalized eval awareness\u00a0during RL of Olmo 3 32B?\u00a0",
+    "topicScore": 18,
+    "url": "https://www.lesswrong.com/posts/J2bBzHDsDA4EyfSPv/what-drives-the-increase-of-verbalized-eval-awareness-during",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/fead521962a7c07daee6a45046c4c25095cadb37a0f8f16fe838b30ac3545a1c/a94o1gkwzqvejdggesos  ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/ff4085325e709edbea4dfd8c27bb95de17ccfba7afd32a41f2c827d5d77d98da/yvntxftc101fplwx9avg  ",
+      "img fig1_replication.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/a1a75b3343a3b2d3f2a193d8313eceb548f9c760ff49037dba1b8cc2dd776673/kb"
+    ],
+    "visualizationScore": 7,
+    "wordCount": 1884
+  },
+  {
+    "author": "Zvi",
+    "baseScore": 29,
+    "id": "n8fz4L8vsauQHy6zm",
+    "postedAt": "2026-12-20T13:51:01.976Z",
+    "section": "Frontpage",
+    "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/n8fz4L8vsauQHy6zm/lack-of-observed-active-damage-from-ai-misalignment-is-not",
+    "visualEvidence": [
+      "figure       ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/n8fz4L8vsauQHy6zm/n8ou74065qxo9ovemhuq   ",
+      "figure       ",
+      "figure       "
+    ],
+    "visualizationScore": 14,
+    "wordCount": 5331
+  }
+]
