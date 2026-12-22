@@ -1,8 +1,8 @@
 # Pythia – tägliche Google-Websuche
 
-2026-12-21T16:17:18+00:00
+2026-12-22T14:39:27+00:00
 
-Neu vorgemerkt: 69 | Noch zu versenden: 69
+Neu vorgemerkt: 42 | Noch zu versenden: 42
 Letzte vollständig erfolgreiche Suche: 2026-12-19T12:48:25+00:00
 
 Google-Websuche via SerpApi; keine Beschränkung auf News, Dateityp oder Quellsprache.
@@ -10,417 +10,302 @@ Google-Datumsfilter sind keine vollständige Publikationsdatenbank. Titel/Snippe
 Unklare Treffer werden dokumentiert und nicht als bereits gemeldet gespeichert.
 
 - 24 Stunden: https://www.google.com/search?q=pythia&tbs=qdr%3Ad
-- Überlappung/Nachholen: 5 Tage: https://www.google.com/search?q=pythia&tbs=qdr%3Ad5
-- Ergänzende Modellsuche: 5 Tage: https://www.google.com/search?q=pythia+%28EleutherAI+OR+%22GPT-NeoX%22+OR+%22language+model%22+OR+Sprachmodell+OR+%22mechanistic+interpretability%22%29&tbs=qdr%3Ad5
+- Überlappung/Nachholen: 6 Tage: https://www.google.com/search?q=pythia&tbs=qdr%3Ad6
+- Ergänzende Modellsuche: 6 Tage: https://www.google.com/search?q=pythia+%28EleutherAI+OR+%22GPT-NeoX%22+OR+%22language+model%22+OR+Sprachmodell+OR+%22mechanistic+interpretability%22%29&tbs=qdr%3Ad6
 
 ## Unvollständige Suche
 - 24 Stunden: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten
-- Überlappung/Nachholen: 5 Tage: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten
-- Ergänzende Modellsuche: 5 Tage: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten
+- Überlappung/Nachholen: 6 Tage: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten
+- Ergänzende Modellsuche: 6 Tage: PYTHIA_MAX_PAGES erreicht, weitere Treffer vorhanden; Zeitmarke bleibt erhalten
 
 ## Sammelmeldung – vorgemerkte Treffer dieses Laufs
 
-OpenAssistant Pythia 12B Benchmarks | BenchLeader
-https://www.benchleader.com/de/models/oasst-pythia-12b
-OpenAssistant Pythia 12B. Keine ausgewertete Quelle führt dieses Modell mehr, daher werden diese Werte seit dem 21. Okt. 2026 nicht mehr aktualisiert.
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Next-token accuracy of the Pythia 14M hybrid as a function ...
+https://www.researchgate.net/figure/Next-token-accuracy-of-the-Pythia-14M-hybrid-as-a-function-of-the-number-of-training_fig1_419541863
+The dashed line is plain Pythia 14M, which takes 1.19 ms per token on one processor core. Every point of both full-system curves runs at 0.69 to 0.76 ms per ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-Ohne Titel
-https://huggingface.co/EleutherAI/neox-ckpt-pythia-2.8b-deduped/blob/12191560f9ba7a2992abd7f5a13edf3a0aaba3a0/pythia-dedup-2.7B.yml
-JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Sign-Reversing Substitutions Refute Context-Free Scalar ...
+https://www.preprints.org/manuscript/202612.2410
+On the repeated-copying task of Pythia-70m, 160M and 410M that move fails — and what fails is a class: any readout y(S ∪ {i}) = F_S(u_i) with u_i background- ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-pythia-70m-deduped-finetuned-github_cybersecur…
-https://www.orcarouter.ai/id/models/sickcell/pythia-70m-deduped-finetuned-github_cybersecurity_readmes
-Panggil lewat API. Belum ada di OrcaRouter API. Deploy di OrcaCompute. Sewa GPU di OrcaCompute dan layani modelnya di sana. Mulai $0.20/hr.
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Ohne Titel
-https://huggingface.co/EleutherAI/pythia-160m-seed3/blame/main/model.safetensors
-JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-ShortKing-1.4b-v0.1 - 开源模型- AtAndDev
-https://opencsg.com/models/AtAndDev/ShortKing-1.4b-v0.1?tab=summary
-该模型基于EleutherAI/pythia-1.4b-deduped模型，并使用LoRA技术在vicgalle/alpaca-gpt4数据集上进行了微调。它主要用于小型但高强度的应用场景。该模型在单个T4 GPU上 ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-GEN-TPC-NAS: Fast and efficient zero-shot neural ...
-https://www.sciencedirect.com/science/article/abs/pii/S0893608026014498
-S. Biderman et al. Pythia: A suite for analyzing large language models across training and scaling. International conference on machine learning.
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Openassistant Pythia 12B 基准测试、排名与速度 - BenchLeader
-https://www.benchleader.com/zh/models/openassistant-pythia-12b
-详细说明：Openassistant Pythia 12B 是Open Assistant 的模型。尚未进入排名：Index 需要至少两个类别、合计至少五项第三方结果。最近一次测量：2026年12月18日。
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+oasst-pythia-6.9b-4000-steps - 开源模型- dvruette
+https://opencsg.com/models/dvruette/oasst-pythia-6.9b-4000-steps?tab=summary
+oasst-pythia-6.9b-4000-steps 是由dvruette 推出的开源人工智能模型，OpenCSG提供高速免费下载服务，支持模型推理、训练、部署全流程管理，助力AI开发者高效工作。
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
 WizardVicuna-Uncensored-pythia-160m-deduped
-https://www.orcarouter.ai/nl/models/heegyu/wizardvicuna-uncensored-pythia-160m-deduped
-Open weights van WizardVicuna-Uncensored-pythia-160m-deduped: licentie Apache 2.0. Specificaties, GPU-eisen en hoe je het draait.
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+https://www.orcarouter.ai/pt/models/heegyu/wizardvicuna-uncensored-pythia-160m-deduped
+Pesos abertos de WizardVicuna-Uncensored-pythia-160m-deduped: licença Apache 2.0. Especificações, requisitos de GPU e como rodá-lo.
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-Openassistant Pythia 12B: benchmark, classifica e velocità
-https://www.benchleader.com/it/models/openassistant-pythia-12b
-Nel dettaglio. Openassistant Pythia 12B è un modello di Open Assistant. Non è ancora in classifica: l'Index richiede almeno cinque risultati indipendenti in ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Revisiting and Expanding Circuit Overlap Metrics via a ...
+https://arxiv.org/abs/2612.35319v1
+van der Wal Pythia: a suite for analyzing large language models across training and scaling. External Links: 2304.01373, Link, Document Cited by: §3.2.
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-pythia-70m-deduped-finetuned-github_cybersecur…
-https://www.orcarouter.ai/he/models/sickcell/pythia-70m-deduped-finetuned-github_cybersecurity_readmes
-משקלים פתוחים של pythia-70m-deduped-finetuned-github_cybersecurity_READMEs: 70.4M פרמטרים, רישיון Apache 2.0. מפרט, דרישות GPU ואיך להריץ.
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Plato's Key: The Shared Geometry of Language Models
+https://hazyresearch.stanford.edu/platos-key/
+[57] Peiyan Zhang and Jason Xin. Auditing answer containment under cross-model activation replacement: A. Pythia case study. arXiv preprint arXiv:2606.03280, ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-EleutherAI's Pythia Gives Researchers a Time-Lapse of ...
-https://alphasignal.ai/model/eleutherai-s-pythia-gives-researchers-a-time-lapse-of-how-ai-actually-learns
-EleutherAI's Pythia-160M keeps trending because it ships 154 training checkpoints plus 15 sibling models, turning LLM behavior into a controlled experiment.
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Antal van den Bosch's scientific contributions
+https://www.researchgate.net/scientific-contributions/Antal-van-den-Bosch-2375468943
+Figure 2: Next-token accuracy of the Pythia 14M hybrid as a function of. Zero-shot benchmarks. BLiMP: accuracy on grammatical minimal pairs, mean of the ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
+
+Sign- Reversing Substitutions Refute Context- Free Scalar ...
+https://www.preprints.org/frontend/manuscript/4ff02b2925bdec7c45c3aa73774d014b/download_pub
+Pythia-70m (Biderman et al., 2023; revision step143000), 6 layers × 8 heads × 64 dimensions. (hidden 512), float32, CPU inference. Task: given a sequence a of ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
+
+Lucas Beyer: Latest Activity (Page 4) - BigGo Finance
+https://finance.biggo.com/influencer/lucas-beyer?page=4
+Pythia-1B was pre-trained at a peak learning rate of 2.5e-4, not the 3.0e-4 on its model card. Its training config agrees with the weights. 3. Pythia's ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
+
+"I just used an LLM deployed on Ethereum to submit a ...
+https://x.com/kennyistyping/status/2135205965284917649
+for making this possible with ChatEVM and the anon dev behind pythia. Card image. Pythia — ChatEVM answers poidh bounties from inside one Ethereum tx. From ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
 WizardVicuna-Uncensored-pythia-160m-deduped
-https://www.orcarouter.ai/models/heegyu/wizardvicuna-uncensored-pythia-160m-deduped
-Can I use WizardVicuna-Uncensored-pythia-160m-deduped commercially? Yes. Its licence, Apache 2.0, allows commercial use. Can I call WizardVicuna-Uncensored- ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+https://www.orcarouter.ai/pl/models/heegyu/wizardvicuna-uncensored-pythia-160m-deduped
+Open weights WizardVicuna-Uncensored-pythia-160m-deduped: licencja Apache 2.0. Specyfikacja, wymagania GPU i jak go uruchomić.
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-Models
-https://huggingface.co/models?other=gpt-neox&p=7&sort=trending
-EleutherAI/pythia-160m-weight-seed1-corrected. Text Generation • Updated ... rickpazzi/pythia-160m-sd-500-c4-3b. Text Generation • 0.2B • Updated 17 days ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Openassistant Pythia 12B: benchmarks, ranking y velocidad
+https://www.benchleader.com/es/models/openassistant-pythia-12b
+Openassistant Pythia 12B de Open Assistant. Resultados de Arena: Arena Text, Arena Hard Prompts, Arena Coding, entre otros. Con fuentes enlazadas.
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-Towards Coherent Mechanistic Interpretability through ...
-https://arxiv.org/abs/2605.21303v2
-Greater-than circuit of Pythia-14M. Appendix C Method and Baseline Details. Figure 4 demonstrates the iLoC in detail, from the behaviours ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Andrey Lolo Brigida | Applied Machine Learning ...
+https://andrey-lolobrigida.github.io/
+Interpretability · Pythia-70M. When do tokens change neighbors? I tracked the ten nearest neighbors of 10,000 tokens in Pythia-70M. I expected the most ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-Supported Models
-https://docs.vllm.ai/en/latest/models/supported_models/
-Text Generation¶ ; GPTNeoXForCausalLM, GPT-NeoX, Pythia, OpenAssistant, Dolly V2, StableLM, EleutherAI/gpt-neox-20b , EleutherAI/pythia-12b , OpenAssistant/oasst ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+pythia-70m-deduped-finetuned-github_cybersecur…
+https://www.orcarouter.ai/de/models/sickcell/pythia-70m-deduped-finetuned-github_cybersecurity_readmes
+Offene Gewichte von pythia-70m-deduped-finetuned-github_cybersecurity_READMEs: 70.4M Parameter. Spezifikationen, GPU-Anforderungen und wie du es ausführst.
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-PathMark: Structured Encoding and Two-Stage List Decoding ...
-https://aisecurity-portal.org/en/literature-database/pathmark-structured-encoding-and-two-stage-list-decoding-for-multi-bit-llm-watermarking/
-Multi-bit watermarking enables source tracing of large language model (LLM) outputs. ... Pythia: A suite for analyzing large language models across training and ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+ChatGLM 6B: rank, score, and price on the Text Arena
+https://arena.ai/leaderboard/chat/text/models/chatglm-6b-6xwg
+1,064. MPT 7B Chat#424. 1,057. ChatGLM3 6B#425. 1,043. RWKV-4 Raven 14B#426. 1,025. ChatGLM2 6B#427. 1,024. OpenAssistant Pythia 12B#428. 996. ChatGLM 6B#429.
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-Community-Grounded Alignment via Implicit Acceptance ...
-https://attachments.are.na/47335174/f736158bdd6b0ad1a9160a65aed43f42.pdf?1782488696=
-Unless otherwise specified, all main results initialize from a pre-trained Pythia-2.8B language model. This choice mirrors the experimental setup used in prior ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Manar Hamed
+https://users.encs.concordia.ca/~ha_manar/
+On GPT-2 Medium, GPT-2 Large and Pythia-1.4B it cut peak memory by 7.2 to ... Probing Compositional Question Difficulty in Language Model Representations.
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-notable AI models
-https://epoch.ai/data/notable_ai_models.csv
-... language model with 314 billion total parameters and 13.2 billion parameters ... Pythia-2.8B,"Stanford University,CZ Biohub Network",2023-05-29 ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Transformers are officially cooked. Google DeepMind ...
+https://www.facebook.com/0xSojalSec/posts/transformers-are-officially-cookedgoogle-deepmind-proved-a-one-line-inference-ha/1719661133021616/
+... Pythia, It worked on every single one. We ... Right now, every time you prompt a large language model, it operates on a strict, one-way assembly line.
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-npm i -g [@]magnitudedev/cli 2⃣ Run: magnitude setup It ...
-https://www.instagram.com/reel/DhF-Q29OAOb/
-Distributed training with ZeRO and 3D parallelism, flash attention, and configs for Pythia, PaLM, Falcon and LLaMA ... Repo: github.com/EleutherAI/gpt-neox ▷ ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+a cluster-level negative result at small-language-model scale
+https://arxiv.org/abs/2609.34292v2
+The Wannier study uses Pythia-160M (Frankle and Carbin, 2019) , a small, well-documented GPT-NeoX model with rotary positional embedding. The tight-binding ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-What can a checkpoint tell us about a language model?
-https://warzycha.pl/what-can-a-checkpoint-tell-us-about-a-language-model/
-What can a checkpoint tell us about a language model? #LLM #research ... With intermediate checkpoints (Pythia publishes them), the decay of unused ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+QuickLogic: Closer To Profitability But Current Price ...
+https://seekingalpha.com/article/4979545-quicklogic-closer-profitability-current-price-assumes-unproven-commercial-success
+Semiconductor wafer computer chip artificial intelligence machine learning large language model, silicon ... Pythia Research. Comments. Newest. If you type a ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-Open weight, open source or closed AI models
-https://quantumintelligence.co.tz/blog/open-weight-open-source-closed-ai-models
-Fully documented releases such as the Allen Institute for AI's OLMo and EleutherAI's Pythia come closest. GPT-2 released weights and code but not its ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+GemPump.io | Listing
+https://x.com/Gempump_io/status/2133476112873537674
+Brok is a language model that lives on Bitcoin. Its weights, the cypherpunk ... Pythia.tgn · @VoiceOfPythia · Dec 17. Image. View media. Made with Grok ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-There are only two kinds of AI you need to know. Closed weight ...
-https://www.instagram.com/reel/DhG4vuKBnr2/
-... EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm machinelearning deepseek llama chatgpt gemini claude genai aiexplained ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Cloud GPU でのテキストのみとマルチモーダルの言語モデル ...
+https://docs.cloud.google.com/gemini/platform/models/open-models/use-vllm?hl=ja
+サポートされているモデル ; OpenAI, GPT-2、GPT-3、GPT-4、GPT-NeoX ; Together AI, RedPajama、Pythia ; Stability AI ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-I Found the Part of GPT-2 That Copies (Induction Heads)
-https://www.youtube.com/watch?v=BQQrl0qZ194
-... EleutherAI's Pythia-14m, published at 154 points during training. "Switching off" a head means setting its output to zero. Animations made with Manim ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+LensLapse：给语言模型装一台时间显微镜
+https://www.163.com/dy/article/LEP5UQB00511DTVV.html
+比如Pythia 项目，为16 个不同规模的模型，每个都保存了154 个训练中间 ... 论文测试了至少五种不同的"解码器归一化"（decoder-norm）家族，包括Pythia 用的GPT-NeoX ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-Qnity: Strong Organic Growth; Modest Valuation Ahead Of ...
-https://seekingalpha.com/article/4979196-qnity-electronics-strong-organic-growth-modest-valuation-ahead-planned-meridians-acquisition?source=feed_all_articles
-Semiconductor wafer computer chip artificial intelligence machine learning large language model, silicon ... Pythia Research. Micron: Sorry Bears, Doomsday ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Warum Open Source wichtig ist
-https://ethereum.org/de/open-source/
-Niemand kann Ihr lokales KI-Modell veralten lassen, es stillschweigend ändern oder es Ihnen wegnehmen. ... Pythia von EleutherAI erfüllen dies bereits.
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-模型替代与成本选型
-https://www.datalearner.com/model-lab
+编程选型
+https://www.datalearner.com/model-lab/coding
 GPT-NeoX-20B, GPT-NeoXT-Chat-Base-20B, gpt-oss-20b, GPT-Realtime-2.1, GPT ... Pythia, Qwen 3.6 Plus Preview, Qwen Image, Qwen-1.8B, Qwen-14B, Qwen-14B-Chat, Qwen ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-OpenAI's Intelligent UI is bigger than a prettier ChatGPT ...
-https://www.instagram.com/reel/DhJ1WoRhKMn/
-... EleutherAI Pythia README. #AI #OpenSource #OpenWeights #OpenSourceAI #LLM AItools smallbusiness. pelican_ai · Photo by @singulaniti on December 18, 2026. May ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+OpenAI's GPT-6.3 Astra, released on 11 December, has ...
+https://www.facebook.com/RoyalFM94.3/posts/openais-gpt-63-astra-released-on-11-december-has-triggered-a-wave-of-viral-tests/1615850010560101/
+... language model,” scientists write in the study. Dr. Ehsan Toreini, from ... Pythia or GPT-Neo, semi-open models like LLaMA or Falcon, and closed models ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-How Claude Opus research limits could protect Anthropic's ...
-https://kingy.ai/blog/claude-opus-pretraining-restrictions/
-Pretraining is the early stage in which a language model learns from a large collection of material. ... The Pythia project, for example, released 154 snapshots ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Ghjt
+https://www.instagram.com/popular/ghjt/
+... EleutherAI/pythia-70m como exemplo de texto "keyboard-mash" ².\n\nNo Brasil, "GTH" é mais comum e se refere ao Grupo Técnico de Humanização do SUS, criado ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-Freelancers for hire in Niue
-https://www.freelancer.hk/freelancers/niue?amp%3Btimestamp=1796602171&bypass_object_storage=true
-... Language Model; GPT-4; Website Development; GPT Agent; GPT Vision API; Kazakh ... Pythia EleutherAI; Gemini; Stability AI (StableLM); Mistral; Llama (Meta AI) ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+AlbertLM
+https://albert.gd.cn/albertlm
+... language model from scratch to a preliminary level of conversational ability. ... Pythia and OLMo 2 are intermediate checkpoints that have not completed ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-Vani Kanjirangat
-https://aclanthology.org/people/vani-kanjirangat/
-Improving the fairness of a language model is a goal that applies at every level of the model. ... (Pythia-1.4B/7B/12B, GPT-J-6B, Dolly-7B/12B, Qwen-7B). We ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+GPT-6 Luna · 相近模型
+https://www.datalearner.com/model-lab/alternatives/gpt-6-luna
+GPT-NeoX-20B, GPT-NeoXT-Chat-Base-20B, gpt-oss-20b, GPT-Realtime-2.1, GPT ... Pythia, Qwen 3.6 Plus Preview, Qwen Image, Qwen-1.8B, Qwen-14B, Qwen-14B-Chat, Qwen ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-CHPY: Built To Catch The Semiconductor Recovery
-https://seekingalpha.com/article/4978862-chpy-built-to-catch-the-semiconductor-recovery
-Abstract CPU with flowing data representing machine learning, artificial intelligence, and large language model ... Pythia Research profile picture ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+HOW TO STOP WORRYING ABOUT AI CONSCIOUSNESS
+https://sentience-engineering.ai/paper.pdf
+Inference- time intervention: Eliciting truthful answers from a language model. ... We evaluate five small models (Pythia-70M, GPT-2, SmolLM2-135M-.
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-أبحاث علمية حول Uncertainty in Training Dynamics
-https://shamra-academia.com/index.php/filter?tags=Uncertainty+in+Training+Dynamics
+Local LLM learning hub: practical guides - LLMFox
+https://llmfox.net/en-us/learn/
+Choose Qwen2.5 Base, OLMo 2 or Pythia for continued training · Scale inference ... Understand how a language model differs from its inference engine, how ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
+
+Research Library - The Consciousness Atlas
+https://theconsciousnessatlas.com/research
+A language model helped select new sentences predicted to produce high or ... Pythia model sizes at 14 pretraining checkpoints, fitting a separate lens ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
+
+🚨 LING-3.2-AIR IS NOW AVAILABLE ON HUGGING FACE!
+https://www.facebook.com/groups/802532124993016/posts/1686377809941772/
+Infinigence AI Releases Megrez-3B-Omni: A 3B On- Device Open-Source Multimodal Large Language Model ... Pythia, Amber, OLMo), where more details (e.g., pre ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
+
+레시피 둘러보기 - mlxcel
+https://mlxcel.ai/ko/recipes/browse/
+pythia 1bEleutherAI/pythia-1b, EleutherAI, 채팅, 8 GB. Fastino Nemotron 3.5 Lightning Healthcarefastino/Fastino-Nemotron-3.5-Lightning-Healthcare, Fastino, 채팅 ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
+
+أبحاث علمية حول عدم اليقين في ديناميكيات التدريب
+https://shamra-academia.com/filter?sortOrder=date&tags=%D8%B9%D8%AF%D9%85+%D8%A7%D9%84%D9%8A%D9%82%D9%8A%D9%86+%D9%81%D9%8A+%D8%AF%D9%8A%D9%86%D8%A7%D9%85%D9%8A%D9%83%D9%8A%D8%A7%D8%AA+%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8
 وباس تخدام نماذج من مجموعة Pythia وعدة مقاييس لاكتشاف الهلوسة، نقوم ... Language Model Hallucinations Training Stability Sensitivity Dropout (SenD) ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-Learn LLM interpretability and activation steering - Drowse
-https://drowse.ai/learn
-Drowse brings language-model generation, activation steering, and mechanistic interpretability into one workbench. ... Pythia models locally with Drowse.
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+GPT-5.4 Pro 低价替代与成本对比
+https://www.datalearner.com/model-lab/cheaper/gpt-5-4-pro
+GPT-NeoX-20B, GPT-NeoXT-Chat-Base-20B, gpt-oss-20b, GPT-Realtime-2.1, GPT ... Pythia, Qwen 3.6 Plus Preview, Qwen Image, Qwen-1.8B, Qwen-14B, Qwen-14B-Chat, Qwen ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-The Dimensional Cost of Context in Language Models
-https://arxiv.org/abs/2612.28600v1
-Low-dimensional structure in language-model alone does not determine how much of a language model's width is needed to preserve its predictions. ... Pythia-410M ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Does an "evidence-first" weight-editing pipeline verify its own ...
-https://degencsuite.io/lab/006.html
-Only EleutherAI's pythia-160m passed the gate and ran end-to-end. Two fair notes: the scanner honestly skips what it can't read (binary safetensors ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Open weights don't just let people run AI models. ...
-https://www.instagram.com/reel/DhBNRxMBAYv/
-... EleutherAI's Pythia (2023): 16 models, 154 checkpoints each, trained on public data in the same order. Ai2's Olmo 3 (Nov. 20, 2025) shares its ~9.3-trillion ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Compute Rights | Infer Wars
-https://inferwars.com/section/rights/
-EleutherAI's Pythia archive lets researchers compare models that saw the same data in the same order. Choosing the right branch is part of the experiment ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Private AI Infrastructure for Secure Enterprise Data Control
-https://www.facebook.com/CreoleStudios/posts/your-ai-shouldnt-come-at-the-cost-of-your-data-privacy-with-private-ai-infrastru/1527336236165654/
-... Pythia-12B – Fully transparent training process ✔️ GPT-NeoX-20B – Open-weight GPT-style model with full access AI Models with Privacy Concerns ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-The Platonic Manifold — Project 89 - Coherence Lattice
-https://coherence.greenloom.org/labs/the-platonic-manifold/
+The Platonic Manifold — Project 89 · Coherence Lattice - t.co / X
+https://t.co/zq3jDlnJAo
 What if we replace the signal from the first language model with a point built from English? ... Global agreement rose across Pythia sizes, while sentence ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-Google launches Gemini Helium for high-volume agents
-https://x.com/AnotherCodingX/status/2134242663599939997
-Google DeepMind mechanistic interpretability lead Neel Nanda resigned to ... Pythia 14M states to reach 0.333 next-token accuracy at 0.76 ms and 48 mJ ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+為什麼開源很重要
+https://ethereum.org/zh-tw/open-source/
+開源促進會(Open Source Initiative) 的Open Source AI Definition (在新分頁開啟) 闡明了完全開放需要什麼條件，而少數模型(如AI2 的OLMo 和EleutherAI 的Pythia) 已經 ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-为什么开源很重要
-https://ethereum.org/zh/open-source/
-开源促进会(Open Source Initiative) 的Open Source AI Definition （在新标签页中打开） 规定了完全开放的要求，而少数模型（如AI2 的OLMo 和EleutherAI 的Pythia）已经 ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Step 5 Preview 低价替代与成本对比
+https://www.datalearner.com/model-lab/cheaper/step-5-preview
+GPT-NeoX-20B, GPT-NeoXT-Chat-Base-20B, gpt-oss-20b, GPT-Realtime-2.1, GPT ... Pythia, Qwen 3.6 Plus Preview, Qwen Image, Qwen-1.8B, Qwen-14B, Qwen-14B-Chat, Qwen ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-RWS Holdings plc (RWSPF) Q4 2026 Earnings Call ...
-https://seekingalpha.com/article/4979091-rws-holdings-plc-rwspf-q4-2026-earnings-call-transcript
-Suddenly, every enterprise wanted a large language model, and they all needed training data, and not just data. ... Pythia Research. Micron: Sorry Bears ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+أوراق بحثية, رسائل ماجستير ودكتوراه حول Extraction Attacks
+https://shamra-academia.com/filter?tags=Extraction+Attacks&type=0
+تُظهر التجارب على Pythia-70m وGPT-2 أن ... أصبحت عوامل نماذج اللغة الكبيرة (Large Language Model, LLM) شائعة على نحو متزايد عبر مختلف التطبيقات الواقعية.
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-أبحاث علمية حول الإسقاط الحساس (SenD)
-https://shamra-academia.com/index.php/filter?tags=%D8%A7%D9%84%D8%A5%D8%B3%D9%82%D8%A7%D8%B7+%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%B3+%28SenD%29
-وباس تخدام نماذج من مجموعة Pythia وعدة مقاييس لاكتشاف الهلوسة، نقوم ... Language Model Hallucinations Training Stability Sensitivity Dropout (SenD) ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-أبحاث علمية حول بيانات التدريب المفتوحة
-https://shamra-academia.com/filter?sortOrder=relevance&tags=%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA+%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8+%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9
-نطبّق إطارنا على نصف دزينة من الهجمات المنشورة على عائلتي نماذج Pythia وOLMo، بأحجام تتراوح من 70 مليونًا إلى 7 مليارات من المعلمات. ... Language Model Privacy ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Accounting for Seed Noise in Language Model Pretraining
-https://arxiv.org/abs/2612.30317
-Small-scale language model pretraining routinely guides billion-parameter ... Pythia-based PolyPythias [2023, 2025] , cover cross-metric calibration ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Triage catalogue — every public verdict so far - ruggedx
-https://ruggedx.si/triage-catalogue.html
-EleutherAI/pythia-1b. Model · commit f73d7dcc545c · checked 2026-12-19. 3 files: 3 clean. caution. agentspace-so/skills/find-skills. Skill · commit 88d28ef1d797 ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Applied compute ranked #1 modal alternative for llm ...
-https://www.facebook.com/ABNewswire/posts/applied-compute-ranked-1-among-best-modal-alternatives-for-llm-inference-in-2026/1636833931796160/
-They used various datasets and tested different models, such as: - Pythia ... language model (LLM) inference on modern infrastructure. Founded in 2025 by ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-AI 日界线
-https://www.lvningzz.com/news/
-... Pythia-70M 和Qwen2.5-0.5B 上，LEACE 与均值差投影为0.37 至0.40）；而在 ... Language Model (LLM) 论文· arXiv Computation and Language ↗. #weight-space ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Tommi
-https://x.com/tommithetechie/status/2134733793625788478
-... EleutherAI; nonprofit, builds in the open, gave us GPT-NeoX and Pythia and The Pile Putting a link in my comments! for Aaron Swartz. Image. View media · 7:32 PM ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Add a forward hook after torch.compile and it can do ...
-https://www.instagram.com/reel/DhF2YJzzdVY/
-... pythia #olmo Daily drops on Telegram — link in bio. nexbit.art · Video by ... Free eBook: Mechanistic Interpretability of Large Language Model! by ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Testing the Platonic Representation Hypothesis with Life- ...
-https://arxiv.org/abs/2612.30490v1
-Local alignment increases at every life-model size step for every language model in the original comparison. ... Pythia training checkpoints accuracy keeps ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-If a model runs on your own phone, who gets to decide ...
-https://www.facebook.com/startuphakk/posts/if-a-model-runs-on-your-own-phone-who-gets-to-decide-whether-its-safe-with-16gb/1653659196776471/
-... Pythia-12B – Fully transparent training process ✔️ GPT-NeoX-20B – Open-weight GPT-style model with full access AI Models with Privacy Concerns ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-أوراق بحثية, رسائل ماجستير ودكتوراه حول الدقة الواقعية
-https://shamra-academia.com/filter?tags=%D8%A7%D9%84%D8%AF%D9%82%D8%A9+%D8%A7%D9%84%D9%88%D8%A7%D9%82%D8%B9%D9%8A%D8%A9&type=0
-... Language Model Evaluation Dataset Generation Scenario-Specific Evaluation ... وباس تخدام نماذج من مجموعة Pythia وعدة مقاييس لاكتشاف الهلوسة، نقوم ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Open-weight or closed AI models: not which is better, but ...
-https://www.instagram.com/reel/DhF7vJKBudV/
-... EleutherAI Pythia README. #AI #OpenSource #OpenWeights #OpenSourceAI #LLM AItools smallbusiness. pelican_ai · Video by @aionchip on November 16, 2026. May be a ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Infragrid – AI Research Services, Expert Data & Model ...
-https://www.facebook.com/quasagroup/posts/infragrid-ai-research-services-expert-data-model-evaluation-environments/1518944563697160/
-For example, training the Pythia-1B model now requires fewer GPU days than previously thought. ... Language Model (LLM) inference to relatively modest computing ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Drifting and Merging:The Dynamics of LLM Degeneration
-https://arxiv.org/abs/2612.30866v1
-... language model can assign higher probability to repeating it again (Xu et al ... Qwen and Mistral have 3,584-token rollouts; the saved Pythia and full-strength ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Replies by Jaydeep Borkar (@JaydeepBorkar ...
-https://x.com/JaydeepBorkar/with_replies
-My research is on how training data shapes language model behavior: what ... For Pythia, seqs with a naturally low starting loss have the highest 8 ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Foresight on Cloud by Learning the Physics of Infrastructure
-https://arxiv.org/abs/2612.26213v1
-Pythia: Toward foundation world models for multimodal time series. arXiv ... An empirical analysis of compute-optimal large language model training. In ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Open weights vs open source AI models, explained ...
-https://www.instagram.com/reel/DhBMmR4MfV-/
+GPUs, serving, scaling, monitoring, on-call. That's exactly th
+https://www.instagram.com/reel/DhNCkJNvmUv/
 ... EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm machinelearning deepseek llama chatgpt gemini claude genai aiexplained ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-Response-Strategy Alignment and LLM-as-a-Judge ...
-https://arxiv.org/abs/2612.26537v1
-Contextualized Evaluations: Judging Language Model Responses to Underspecified Queries. ... oasst-pythia-12b, 212, 54, 11. alpaca-13b, 205, 45, 17. gpt-4 †, 190 ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Measuring AI Text in Training Data Without a Detector
+https://arxiv.org/abs/2612.28223v1
+We use Pythia-410M and Pythia-1.4B, deduped versions (Biderman et al ... A language model notices LLM text in its own training data. After continued ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-"We tried to use a frontier API, but we got blocked by the ...
-https://www.facebook.com/anthonypomplianoclips/posts/we-tried-to-use-a-frontier-api-but-we-got-blocked-by-the-guardrails-hugging-face/122139547803399481/
-A total of 77 organizations were exposed in this way, including Meta, EleutherAI, and BigScience Workshop - which run the Llama, Pythia, and Bloom projects ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Gemini 3.0 Flash · 相近模型
+https://www.datalearner.com/model-lab/alternatives/gemini3-flash
+GPT-NeoX-20B, GPT-NeoXT-Chat-Base-20B, gpt-oss-20b, GPT-Realtime-2.1, GPT ... Pythia, Qwen 3.6 Plus Preview, Qwen Image, Qwen-1.8B, Qwen-14B, Qwen-14B-Chat, Qwen ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
-Agentic AI vs generative AI: one makes things, the other ...
-https://www.instagram.com/reel/DhL0fCaxtor/
-... EleutherAI Pythia README. #AI #OpenSource #OpenWeights #OpenSourceAI #LLM AItools smallbusiness. pelican_ai · Video by Julian Reed on November 26, 2026. May be ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Why are experts terrified of open-weight models? ...
-https://www.instagram.com/reel/DhHPgWPhq49/
-... EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm machinelearning deepseek llama chatgpt gemini claude genai aiexplained ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Omnirouter.li propose des API IA moins chères que les ...
-https://www.facebook.com/groups/795001975622029/posts/1730832608705623/
-... Pythia par #EleutherAI Un ensemble de modèles linguistiques à des fins de ... pythia · No photo description available. Liri Fanomezantsoa and 4 others. 5 ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Sumeru-4B describes a training approach for compact ...
-https://www.instagram.com/reel/DhBxcyTPl9O/
-This paper tracks connected coordination during pretraining across Pythia, OLMo, and Amber. ... Every time a language model processes a token, each layer produces ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-What is open-weight AI? 🤔 An AI that works on a plane ...
-https://www.instagram.com/reel/DhI0LzWJ7KM/
-... EleutherAI/pythia #ai #artificialintelligence #opensource #openweights ... EleutherAI Pythia README. #AI #OpenSource #OpenWeights #OpenSourceAI #LLM ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Why a 1994 file-compression algorithm is the real reason ...
-https://www.instagram.com/reel/DhKAomxtfFf/
-Distributed training with ZeRO and 3D parallelism, flash attention, and configs for Pythia, PaLM, Falcon and LLaMA ... Repo: github.com/EleutherAI/gpt-neox ▷ ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-Learn Direct Preference Optimization for AI Models ...
-https://www.instagram.com/reel/DhEZVBmhoTK/
-Can you tune a language model from human preferences without training a separate reward model? ... On single turn dialogue with Pythia 2.8B, GPT 4 ...
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
-
-you grab a calculator. So I stopped forcing the vision model ...
-https://www.instagram.com/reel/DhFyA1iSlwu/
-... Pythia-12B. Bigger model ... #AI #LLM #MachineLearning #DeepLearning #GenerativeAI #TechNews Reference: Wikipedia, "Large language model" (CC BY-SA 4.0).
-Erstmals gefunden: 2026-12-21T16:17:18+00:00
+Nemotron 3.5 Bolt 74B-A9B · 相近模型
+https://www.datalearner.com/model-lab/alternatives/nemotron-3-5-bolt-74b-a9b
+GPT-NeoX-20B, GPT-NeoXT-Chat-Base-20B, gpt-oss-20b, GPT-Realtime-2.1, GPT ... Pythia, Qwen 3.6 Plus Preview, Qwen Image, Qwen-1.8B, Qwen-14B, Qwen-14B-Chat, Qwen ...
+Erstmals gefunden: 2026-12-22T14:39:27+00:00
 
 
 ## Modelltreffer
 
-Pythia on RepoCloud — Global Intelligence & Forecasting
-https://repocloud.io/details/pythia/
-With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and ...
-Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
-
-OpenAssistant Pythia 12B Benchmarks | BenchLeader
-https://www.benchleader.com/de/models/oasst-pythia-12b
-OpenAssistant Pythia 12B. Keine ausgewertete Quelle führt dieses Modell mehr, daher werden diese Werte seit dem 21. Okt. 2026 nicht mehr aktualisiert.
+Next-token accuracy of the Pythia 14M hybrid as a function ...
+https://www.researchgate.net/figure/Next-token-accuracy-of-the-Pythia-14M-hybrid-as-a-function-of-the-number-of-training_fig1_419541863
+The dashed line is plain Pythia 14M, which takes 1.19 ms per token on one processor core. Every point of both full-system curves runs at 0.69 to 0.76 ms per ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-Ohne Titel
-https://huggingface.co/EleutherAI/neox-ckpt-pythia-2.8b-deduped/blob/12191560f9ba7a2992abd7f5a13edf3a0aaba3a0/pythia-dedup-2.7B.yml
-JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.
+Sign-Reversing Substitutions Refute Context-Free Scalar ...
+https://www.preprints.org/manuscript/202612.2410
+-copying task of Pythia-70m, 160M and 410M ... Mechanistic Interpretability for Large Language Model Alignment: Progress, Challenges, and Future Directions.
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-pythia-70m-deduped-finetuned-github_cybersecur…
-https://www.orcarouter.ai/id/models/sickcell/pythia-70m-deduped-finetuned-github_cybersecurity_readmes
-Panggil lewat API. Belum ada di OrcaRouter API. Deploy di OrcaCompute. Sewa GPU di OrcaCompute dan layani modelnya di sana. Mulai $0.20/hr.
+oasst-pythia-6.9b-4000-steps - 开源模型- dvruette
+https://opencsg.com/models/dvruette/oasst-pythia-6.9b-4000-steps?tab=summary
+oasst-pythia-6.9b-4000-steps 是由dvruette 推出的开源人工智能模型，OpenCSG提供高速免费下载服务，支持模型推理、训练、部署全流程管理，助力AI开发者高效工作。
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-Ohne Titel
-https://huggingface.co/EleutherAI/pythia-160m-seed3/blame/main/model.safetensors
-JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-ShortKing-1.4b-v0.1 - 开源模型- AtAndDev
-https://opencsg.com/models/AtAndDev/ShortKing-1.4b-v0.1?tab=summary
-该模型基于EleutherAI/pythia-1.4b-deduped模型，并使用LoRA技术在vicgalle/alpaca-gpt4数据集上进行了微调。它主要用于小型但高强度的应用场景。该模型在单个T4 GPU上 ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-GEN-TPC-NAS: Fast and efficient zero-shot neural ...
-https://www.sciencedirect.com/science/article/abs/pii/S0893608026014498
-S. Biderman et al. Pythia: A suite for analyzing large language models across training and scaling. International conference on machine learning.
-Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
-
-Openassistant Pythia 12B 基准测试、排名与速度 - BenchLeader
-https://www.benchleader.com/zh/models/openassistant-pythia-12b
-详细说明：Openassistant Pythia 12B 是Open Assistant 的模型。尚未进入排名：Index 需要至少两个类别、合计至少五项第三方结果。最近一次测量：2026年12月18日。
+A Sample-Complexity Theory of Polysemantic Contrast Pairs
+https://aclanthology.org/2026.emnlp-main.2190/
+Public-data and Pythia-410M pilots instead evaluate recovery of the quotient estimand induced by chosen nuisance supports, not an externally validated semantic ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
 WizardVicuna-Uncensored-pythia-160m-deduped
-https://www.orcarouter.ai/nl/models/heegyu/wizardvicuna-uncensored-pythia-160m-deduped
-Open weights van WizardVicuna-Uncensored-pythia-160m-deduped: licentie Apache 2.0. Specificaties, GPU-eisen en hoe je het draait.
+https://www.orcarouter.ai/pt/models/heegyu/wizardvicuna-uncensored-pythia-160m-deduped
+Pesos abertos de WizardVicuna-Uncensored-pythia-160m-deduped: licença Apache 2.0. Especificações, requisitos de GPU e como rodá-lo.
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-Openassistant Pythia 12B: benchmark, classifica e velocità
-https://www.benchleader.com/it/models/openassistant-pythia-12b
-Nel dettaglio. Openassistant Pythia 12B è un modello di Open Assistant. Non è ancora in classifica: l'Index richiede almeno cinque risultati indipendenti in ...
+Revisiting and Expanding Circuit Overlap Metrics via a ...
+https://arxiv.org/abs/2612.35319v1
+... mechanistic interpretability. However, circuit overlap does not always ... Pythia-d denotes the deduplicated Pythia variant. Qwen3-b is “base” non ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
+God's Eye View on RepoCloud, Live Spatial Intelligence ...
+https://repocloud.io/details/gods-eye-view/
+With over 400 GitHub stars and growing, Pythia transforms a local LLM into a self-calibrating geopolitical oracle that watches the entire planet and predicts ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
+Plato's Key: The Shared Geometry of Language Models
+https://hazyresearch.stanford.edu/platos-key/
+[57] Peiyan Zhang and Jason Xin. Auditing answer containment under cross-model activation replacement: A. Pythia case study. arXiv preprint arXiv:2606.03280, ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
+Antal van den Bosch's scientific contributions
+https://www.researchgate.net/scientific-contributions/Antal-van-den-Bosch-2375468943
+Figure 2: Next-token accuracy of the Pythia 14M hybrid as a function of ... The same transformer run as a plain language model reaches 0.251 at 1.19 ms ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-pythia-70m-deduped-finetuned-github_cybersecur…
-https://www.orcarouter.ai/he/models/sickcell/pythia-70m-deduped-finetuned-github_cybersecurity_readmes
-משקלים פתוחים של pythia-70m-deduped-finetuned-github_cybersecurity_READMEs: 70.4M פרמטרים, רישיון Apache 2.0. מפרט, דרישות GPU ואיך להריץ.
+Sign- Reversing Substitutions Refute Context- Free Scalar ...
+https://www.preprints.org/frontend/manuscript/4ff02b2925bdec7c45c3aa73774d014b/download_pub
+Keywords: mechanistic interpretability; attention heads; scalar summaries; sign reversal; ablation; qualitative interaction; Pythia; reproducibility.
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
+Lucas Beyer: Latest Activity (Page 4) - BigGo Finance
+https://finance.biggo.com/influencer/lucas-beyer?page=4
+Pythia-1B was pre-trained at a peak learning rate of 2.5e-4, not the 3.0e-4 on its model card. Its training config agrees with the weights. 3. Pythia's ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+"I just used an LLM deployed on Ethereum to submit a ...
+https://x.com/kennyistyping/status/2135205965284917649
+for making this possible with ChatEVM and the anon dev behind pythia. Card image. Pythia — ChatEVM answers poidh bounties from inside one Ethereum tx. From ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
+WizardVicuna-Uncensored-pythia-160m-deduped
+https://www.orcarouter.ai/pl/models/heegyu/wizardvicuna-uncensored-pythia-160m-deduped
+Open weights WizardVicuna-Uncensored-pythia-160m-deduped: licencja Apache 2.0. Specyfikacja, wymagania GPU i jak go uruchomić.
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+Openassistant Pythia 12B: benchmarks, ranking y velocidad
+https://www.benchleader.com/es/models/openassistant-pythia-12b
+Openassistant Pythia 12B de Open Assistant. Resultados de Arena: Arena Text, Arena Hard Prompts, Arena Coding, entre otros. Con fuentes enlazadas.
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+Andrey Lolo Brigida | Applied Machine Learning ...
+https://andrey-lolobrigida.github.io/
+Interpretability · Pythia-70M. When do tokens change neighbors? I tracked the ten nearest neighbors of 10,000 tokens in Pythia-70M. I expected the most ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
 EleutherAI's Pythia Gives Researchers a Time-Lapse of ...
@@ -438,29 +323,29 @@ https://www.orcarouter.ai/models/heegyu/wizardvicuna-uncensored-pythia-160m-dedu
 Can I use WizardVicuna-Uncensored-pythia-160m-deduped commercially? Yes. Its licence, Apache 2.0, allows commercial use. Can I call WizardVicuna-Uncensored- ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-I built a zero-text Lie-group (SO(64)) episodic memory on ...
-https://www.reddit.com/r/LocalLLM/comments/1ymn2to/i_built_a_zerotext_liegroup_so64_episodic_memory/
-... EleutherAI/pythia-410m`, `IBM Granite-4.0-350M` Hybrid Mamba-2 SSM ... - `Pythia-410M (GPT-NeoX d=1024) -> SmolLM2-360M (Llama d=960)`: **8/8 (100 ...
+Where Does the Alignment Lie?What Language Models ...
+https://arxiv.org/abs/2612.28320
+Pythia includes 70M, 160M, and 410M parameter models [1] , and as these models were trained on the same data in the same order, model size is the principal ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
+GI-MIA: Group-Invariant Membership Inference Attacks ...
+https://aclanthology.org/2026.findings-emnlp.2/
+We conducted extensive experiments on the Pythia family of LLMs (different model parameter sizes) across six datasets. Results show that GI-MIA consistently ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
+pythia-70m-deduped-finetuned-github_cybersecur…
+https://www.orcarouter.ai/de/models/sickcell/pythia-70m-deduped-finetuned-github_cybersecurity_readmes
+Offene Gewichte von pythia-70m-deduped-finetuned-github_cybersecurity_READMEs: 70.4M Parameter. Spezifikationen, GPU-Anforderungen und wie du es ausführst.
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-Models
-https://huggingface.co/models?other=gpt-neox&p=7&sort=trending
-EleutherAI/pythia-160m-weight-seed1-corrected. Text Generation • Updated ... rickpazzi/pythia-160m-sd-500-c4-3b. Text Generation • 0.2B • Updated 17 days ...
+ChatGLM 6B: rank, score, and price on the Text Arena
+https://arena.ai/leaderboard/chat/text/models/chatglm-6b-6xwg
+1,064. MPT 7B Chat#424. 1,057. ChatGLM3 6B#425. 1,043. RWKV-4 Raven 14B#426. 1,025. ChatGLM2 6B#427. 1,024. OpenAssistant Pythia 12B#428. 996. ChatGLM 6B#429.
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-Towards Coherent Mechanistic Interpretability through ...
-https://arxiv.org/abs/2605.21303v2
-Greater-than circuit of Pythia-14M. Appendix C Method and Baseline Details. Figure 4 demonstrates the iLoC in detail, from the behaviours ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-SHA256 mirrors - pythia-1b.Q4_K.gguf
-https://civarchive.com/sha256/2f7a7aa63a5209d546c40ca4642b6d9529d63f48cd876c55f340501db6275ab1
-Download pythia-1b.Q4_K.gguf (SHA256: 2f7a7aa63a5209d5...).
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Supported Models
-https://docs.vllm.ai/en/latest/models/supported_models/
-Text Generation¶ ; GPTNeoXForCausalLM, GPT-NeoX, Pythia, OpenAssistant, Dolly V2, StableLM, EleutherAI/gpt-neox-20b , EleutherAI/pythia-12b , OpenAssistant/oasst ...
+Ohne Titel
+https://huggingface.co/EleutherAI/neox-ckpt-pythia-2.8b-deduped/blob/12191560f9ba7a2992abd7f5a13edf3a0aaba3a0/pythia-dedup-2.7B.yml
+JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
 SaaS Development & AI Pricing, Fixed Prices
@@ -473,13 +358,28 @@ https://arxiv.org/abs/2612.28930v1
 A language model obtains its prediction by multiplying the hidden state with an output matrix that has one row per vocabulary item, about 50,000 rows for Pythia ...
 Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
 
+I built a zero-text Lie-group (SO(64)) episodic memory on ...
+https://www.reddit.com/r/LocalLLM/comments/1ymn2to/i_built_a_zerotext_liegroup_so64_episodic_memory/
+... EleutherAI/pythia-410m`, `IBM Granite-4.0-350M` Hybrid Mamba-2 SSM ... - `Pythia-410M (GPT-NeoX d=1024) -> SmolLM2-360M (Llama d=960)`: **8/8 (100 ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+Do LLMs Secretly Think in Symbols? Hidden Structure in GPT- ...
+https://www.youtube.com/watch?v=oqZD8oeyxP4
+... Pythia-12b, Qwen3-14b, OLMo-2-13B and Llama-3.1-8b, and showed that the ... mechanistic interpretability, neurosymbolic AI, large language models ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+Manar Hamed
+https://users.encs.concordia.ca/~ha_manar/
+On GPT-2 Medium, GPT-2 Large and Pythia-1.4B it cut peak memory by 7.2 to ... Probing Compositional Question Difficulty in Language Model Representations.
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
 I Watched a Real AI Sound Smart Before It Got Anything Right
 https://www.youtube.com/shorts/bUTnvuqIomc
 ... Pythia-160M (a small open AI model by EleutherAI, saved 154 times while it trained) to finish "The capital of France is…": → Save 0, before training ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-Transformers are officially cooked ...
-https://www.facebook.com/photo.php?fbid=1719660826354980&set=a.158570332464045&type=3
+Transformers are officially cooked. Google DeepMind ...
+https://www.facebook.com/0xSojalSec/posts/transformers-are-officially-cookedgoogle-deepmind-proved-a-one-line-inference-ha/1719661133021616/
 ... Pythia, It worked on every single one. We ... Right now, every time you prompt a large language model, it operates on a strict, one-way assembly line.
 Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
 
@@ -488,24 +388,14 @@ https://aisecurity-portal.org/en/literature-database/pathmark-structured-encodin
 Multi-bit watermarking enables source tracing of large language model (LLM) outputs. ... Pythia: A suite for analyzing large language models across training and ...
 Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
 
-The 11 Best Open-Source LLMs in December 2026 (Ranked)
-https://geotoolbox.ai/blog/best-open-source-llms
-The models that genuinely qualify as open source, like AI2's OLMo or EleutherAI's Pythia, publish training data and recipes but do not top capability ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
 Community-Grounded Alignment via Implicit Acceptance ...
 https://attachments.are.na/47335174/f736158bdd6b0ad1a9160a65aed43f42.pdf?1782488696=
 Unless otherwise specified, all main results initialize from a pre-trained Pythia-2.8B language model. This choice mirrors the experimental setup used in prior ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-notable AI models
-https://epoch.ai/data/notable_ai_models.csv
-... language model with 314 billion total parameters and 13.2 billion parameters ... Pythia-2.8B,"Stanford University,CZ Biohub Network",2023-05-29 ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-npm i -g [@]magnitudedev/cli 2⃣ Run: magnitude setup It ...
-https://www.instagram.com/reel/DhF-Q29OAOb/
-Distributed training with ZeRO and 3D parallelism, flash attention, and configs for Pythia, PaLM, Falcon and LLaMA ... Repo: github.com/EleutherAI/gpt-neox ▷ ...
+The 11 Best Open-Source LLMs in December 2026 (Ranked)
+https://geotoolbox.ai/blog/best-open-source-llms
+The models that genuinely qualify as open source, like AI2's OLMo or EleutherAI's Pythia, publish training data and recipes but do not top capability ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
 What can a checkpoint tell us about a language model?
@@ -513,14 +403,24 @@ https://warzycha.pl/what-can-a-checkpoint-tell-us-about-a-language-model/
 What can a checkpoint tell us about a language model? #LLM #research ... With intermediate checkpoints (Pythia publishes them), the decay of unused ...
 Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
 
+notable AI models
+https://epoch.ai/data/notable_ai_models.csv
+... language model with 314 billion total parameters and 13.2 billion parameters ... Pythia-2.8B,"Stanford University,CZ Biohub Network",2023-05-29 ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
 Open weight, open source or closed AI models
 https://quantumintelligence.co.tz/blog/open-weight-open-source-closed-ai-models
 Fully documented releases such as the Allen Institute for AI's OLMo and EleutherAI's Pythia come closest. GPT-2 released weights and code but not its ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-There are only two kinds of AI you need to know. Closed weight ...
-https://www.instagram.com/reel/DhG4vuKBnr2/
-... EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm machinelearning deepseek llama chatgpt gemini claude genai aiexplained ...
+a cluster-level negative result at small-language-model scale
+https://arxiv.org/abs/2609.34292v2
+The Wannier study uses Pythia-160M (Frankle and Carbin, 2019) , a small, well-documented GPT-NeoX model with rotary positional embedding. The tight-binding ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+npm i -g [@]magnitudedev/cli 2⃣ Run: magnitude setup It ...
+https://www.instagram.com/reel/DhF-Q29OAOb/
+Distributed training with ZeRO and 3D parallelism, flash attention, and configs for Pythia, PaLM, Falcon and LLaMA ... Repo: github.com/EleutherAI/gpt-neox ▷ ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
 Open models & research: 14 companies ranked | AGIX
@@ -528,9 +428,14 @@ https://agix.com/labs/open/
 Salesforce's research group (xLAM agent models). 354 papers · 8 models#42EleutherAIUS · 2020. Non-profit open research collective (GPT-NeoX, Pythia, the Pile) ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-I Found the Part of GPT-2 That Copies (Induction Heads)
-https://www.youtube.com/watch?v=BQQrl0qZ194
-... EleutherAI's Pythia-14m, published at 154 points during training. "Switching off" a head means setting its output to zero. Animations made with Manim ...
+QuickLogic: Closer To Profitability But Current Price ...
+https://seekingalpha.com/article/4979545-quicklogic-closer-profitability-current-price-assumes-unproven-commercial-success
+Semiconductor wafer computer chip artificial intelligence machine learning large language model, silicon ... Pythia Research. Comments. Newest. If you type a ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
+OpenAI's Intelligent UI is bigger than a prettier ChatGPT ...
+https://www.instagram.com/reel/DhJ1WoRhKMn/
+... EleutherAI Pythia README. #AI #OpenSource #OpenWeights #OpenSourceAI #LLM AItools smallbusiness. pelican_ai · Photo by @singulaniti on December 18, 2026. May ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
 Qnity: Strong Organic Growth; Modest Valuation Ahead Of ...
@@ -538,24 +443,14 @@ https://seekingalpha.com/article/4979196-qnity-electronics-strong-organic-growth
 Semiconductor wafer computer chip artificial intelligence machine learning large language model, silicon ... Pythia Research. Micron: Sorry Bears, Doomsday ...
 Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
 
-AI and Ancient Texts: Who Does the Reading
-https://datarootlabs.com/blog/ai-ancient-texts
-The best language model, Claude 3.5 Sonnet, had a CER of 71.17%. ... Ithaca itself follows Pythia, a restoration model its authors published in 2019.
-Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+I Found the Part of GPT-2 That Copies (Induction Heads)
+https://www.youtube.com/watch?v=BQQrl0qZ194
+... EleutherAI's Pythia-14m, published at 154 points during training. "Switching off" a head means setting its output to zero. Animations made with Manim ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
 Warum Open Source wichtig ist
 https://ethereum.org/de/open-source/
 Niemand kann Ihr lokales KI-Modell veralten lassen, es stillschweigend ändern oder es Ihnen wegnehmen. ... Pythia von EleutherAI erfüllen dies bereits.
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-模型替代与成本选型
-https://www.datalearner.com/model-lab
-GPT-NeoX-20B, GPT-NeoXT-Chat-Base-20B, gpt-oss-20b, GPT-Realtime-2.1, GPT ... Pythia, Qwen 3.6 Plus Preview, Qwen Image, Qwen-1.8B, Qwen-14B, Qwen-14B-Chat, Qwen ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-OpenAI's Intelligent UI is bigger than a prettier ChatGPT ...
-https://www.instagram.com/reel/DhJ1WoRhKMn/
-... EleutherAI Pythia README. #AI #OpenSource #OpenWeights #OpenSourceAI #LLM AItools smallbusiness. pelican_ai · Photo by @singulaniti on December 18, 2026. May ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
 How Claude Opus research limits could protect Anthropic's ...
@@ -563,34 +458,39 @@ https://kingy.ai/blog/claude-opus-pretraining-restrictions/
 Pretraining is the early stage in which a language model learns from a large collection of material. ... The Pythia project, for example, released 154 snapshots ...
 Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
 
+Spectral Ordered-ULP (SpecULP): 2 Byte/param・マスター ...
+https://zenn.dev/mas_i/articles/spectral-ordered-ulp
+標準 autograd と完全に合成できるため、Llama（RMSNorm + RoPE + SwiGLU）、Pythia / GPT-NeoX、Qwen、ViT、MoE といった任意のアーキテクチャでそのまま動作します。
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+GemPump.io | Listing
+https://x.com/Gempump_io/status/2133476112873537674
+Brok is a language model that lives on Bitcoin. Its weights, the cypherpunk ... Pythia.tgn · @VoiceOfPythia · Dec 17. Image. View media. Made with Grok ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
 Freelancers for hire in Niue
 https://www.freelancer.hk/freelancers/niue?amp%3Btimestamp=1796602171&bypass_object_storage=true
 ... Language Model; GPT-4; Website Development; GPT Agent; GPT Vision API; Kazakh ... Pythia EleutherAI; Gemini; Stability AI (StableLM); Mistral; Llama (Meta AI) ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-Vani Kanjirangat
-https://aclanthology.org/people/vani-kanjirangat/
-Improving the fairness of a language model is a goal that applies at every level of the model. ... (Pythia-1.4B/7B/12B, GPT-J-6B, Dolly-7B/12B, Qwen-7B). We ...
+Cloud GPU でのテキストのみとマルチモーダルの言語モデル ...
+https://docs.cloud.google.com/gemini/platform/models/open-models/use-vllm?hl=ja
+サポートされているモデル ; OpenAI, GPT-2、GPT-3、GPT-4、GPT-NeoX ; Together AI, RedPajama、Pythia ; Stability AI ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-CHPY: Built To Catch The Semiconductor Recovery
-https://seekingalpha.com/article/4978862-chpy-built-to-catch-the-semiconductor-recovery
-Abstract CPU with flowing data representing machine learning, artificial intelligence, and large language model ... Pythia Research profile picture ...
-Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
 
 أبحاث علمية حول Uncertainty in Training Dynamics
 https://shamra-academia.com/index.php/filter?tags=Uncertainty+in+Training+Dynamics
 وباس تخدام نماذج من مجموعة Pythia وعدة مقاييس لاكتشاف الهلوسة، نقوم ... Language Model Hallucinations Training Stability Sensitivity Dropout (SenD) ...
 Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
 
-Learn LLM interpretability and activation steering - Drowse
-https://drowse.ai/learn
-Drowse brings language-model generation, activation steering, and mechanistic interpretability into one workbench. ... Pythia models locally with Drowse.
-Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+LensLapse：给语言模型装一台时间显微镜
+https://www.163.com/dy/article/LEP5UQB00511DTVV.html
+比如Pythia 项目，为16 个不同规模的模型，每个都保存了154 个训练中间 ... 论文测试了至少五种不同的"解码器归一化"（decoder-norm）家族，包括Pythia 用的GPT-NeoX ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-The Dimensional Cost of Context in Language Models
-https://arxiv.org/abs/2612.28600v1
-Low-dimensional structure in language-model alone does not determine how much of a language model's width is needed to preserve its predictions. ... Pythia-410M ...
+编程选型
+https://www.datalearner.com/model-lab/coding
+GPT-NeoX-20B, GPT-NeoXT-Chat-Base-20B, gpt-oss-20b, GPT-Realtime-2.1, GPT ... Pythia, Qwen 3.6 Plus Preview, Qwen Image, Qwen-1.8B, Qwen-14B, Qwen-14B-Chat, Qwen ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
 Does an "evidence-first" weight-editing pipeline verify its own ...
@@ -598,69 +498,94 @@ https://degencsuite.io/lab/006.html
 Only EleutherAI's pythia-160m passed the gate and ran end-to-end. Two fair notes: the scanner honestly skips what it can't read (binary safetensors ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-Open weights don't just let people run AI models. ...
-https://www.instagram.com/reel/DhBNRxMBAYv/
-... EleutherAI's Pythia (2023): 16 models, 154 checkpoints each, trained on public data in the same order. Ai2's Olmo 3 (Nov. 20, 2025) shares its ~9.3-trillion ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Compute Rights | Infer Wars
-https://inferwars.com/section/rights/
-EleutherAI's Pythia archive lets researchers compare models that saw the same data in the same order. Choosing the right branch is part of the experiment ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Private AI Infrastructure for Secure Enterprise Data Control
-https://www.facebook.com/CreoleStudios/posts/your-ai-shouldnt-come-at-the-cost-of-your-data-privacy-with-private-ai-infrastru/1527336236165654/
-... Pythia-12B – Fully transparent training process ✔️ GPT-NeoX-20B – Open-weight GPT-style model with full access AI Models with Privacy Concerns ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-The Platonic Manifold — Project 89 - Coherence Lattice
-https://coherence.greenloom.org/labs/the-platonic-manifold/
-What if we replace the signal from the first language model with a point built from English? ... Global agreement rose across Pythia sizes, while sentence ...
+Learn LLM interpretability and activation steering - Drowse
+https://drowse.ai/learn
+Drowse brings language-model generation, activation steering, and mechanistic interpretability into one workbench. ... Pythia models locally with Drowse.
 Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
 
-Google launches Gemini Helium for high-volume agents
-https://x.com/AnotherCodingX/status/2134242663599939997
-Google DeepMind mechanistic interpretability lead Neel Nanda resigned to ... Pythia 14M states to reach 0.333 next-token accuracy at 0.76 ms and 48 mJ ...
+OpenAI's GPT-6.3 Astra, released on 11 December, has ...
+https://www.facebook.com/RoyalFM94.3/posts/openais-gpt-63-astra-released-on-11-december-has-triggered-a-wave-of-viral-tests/1615850010560101/
+... language model,” scientists write in the study. Dr. Ehsan Toreini, from ... Pythia or GPT-Neo, semi-open models like LLaMA or Falcon, and closed models ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
+Ghjt
+https://www.instagram.com/popular/ghjt/
+... EleutherAI/pythia-70m como exemplo de texto "keyboard-mash" ².\n\nNo Brasil, "GTH" é mais comum e se refere ao Grupo Técnico de Humanização do SUS, criado ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+AlbertLM
+https://albert.gd.cn/albertlm
+... language model from scratch to a preliminary level of conversational ability. ... Pythia and OLMo 2 are intermediate checkpoints that have not completed ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
 
 为什么开源很重要
 https://ethereum.org/zh/open-source/
 开源促进会(Open Source Initiative) 的Open Source AI Definition （在新标签页中打开） 规定了完全开放的要求，而少数模型（如AI2 的OLMo 和EleutherAI 的Pythia）已经 ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-RWS Holdings plc (RWSPF) Q4 2026 Earnings Call ...
-https://seekingalpha.com/article/4979091-rws-holdings-plc-rwspf-q4-2026-earnings-call-transcript
-Suddenly, every enterprise wanted a large language model, and they all needed training data, and not just data. ... Pythia Research. Micron: Sorry Bears ...
-Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+Google launches Gemini Helium for high-volume agents
+https://x.com/AnotherCodingX/status/2134242663599939997
+Google DeepMind mechanistic interpretability lead Neel Nanda resigned to ... Pythia 14M states to reach 0.333 next-token accuracy at 0.76 ms and 48 mJ ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-أبحاث علمية حول الإسقاط الحساس (SenD)
-https://shamra-academia.com/index.php/filter?tags=%D8%A7%D9%84%D8%A5%D8%B3%D9%82%D8%A7%D8%B7+%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%B3+%28SenD%29
-وباس تخدام نماذج من مجموعة Pythia وعدة مقاييس لاكتشاف الهلوسة، نقوم ... Language Model Hallucinations Training Stability Sensitivity Dropout (SenD) ...
-Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+GPT-6 Luna · 相近模型
+https://www.datalearner.com/model-lab/alternatives/gpt-6-luna
+GPT-NeoX-20B, GPT-NeoXT-Chat-Base-20B, gpt-oss-20b, GPT-Realtime-2.1, GPT ... Pythia, Qwen 3.6 Plus Preview, Qwen Image, Qwen-1.8B, Qwen-14B, Qwen-14B-Chat, Qwen ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-أبحاث علمية حول بيانات التدريب المفتوحة
-https://shamra-academia.com/filter?sortOrder=relevance&tags=%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA+%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8+%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9
-نطبّق إطارنا على نصف دزينة من الهجمات المنشورة على عائلتي نماذج Pythia وOLMo، بأحجام تتراوح من 70 مليونًا إلى 7 مليارات من المعلمات. ... Language Model Privacy ...
-Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
-
-Accounting for Seed Noise in Language Model Pretraining
-https://arxiv.org/abs/2612.30317
-Small-scale language model pretraining routinely guides billion-parameter ... Pythia-based PolyPythias [2023, 2025] , cover cross-metric calibration ...
-Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+HOW TO STOP WORRYING ABOUT AI CONSCIOUSNESS
+https://sentience-engineering.ai/paper.pdf
+Inference- time intervention: Eliciting truthful answers from a language model. ... We evaluate five small models (Pythia-70M, GPT-2, SmolLM2-135M-.
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
 Triage catalogue — every public verdict so far - ruggedx
 https://ruggedx.si/triage-catalogue.html
 EleutherAI/pythia-1b. Model · commit f73d7dcc545c · checked 2026-12-19. 3 files: 3 clean. caution. agentspace-so/skills/find-skills. Skill · commit 88d28ef1d797 ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-Applied compute ranked #1 modal alternative for llm ...
-https://www.facebook.com/ABNewswire/posts/applied-compute-ranked-1-among-best-modal-alternatives-for-llm-inference-in-2026/1636833931796160/
-They used various datasets and tested different models, such as: - Pythia ... language model (LLM) inference on modern infrastructure. Founded in 2025 by ...
+Local LLM learning hub: practical guides - LLMFox
+https://llmfox.net/en-us/learn/
+Choose Qwen2.5 Base, OLMo 2 or Pythia for continued training · Scale inference ... Understand how a language model differs from its inference engine, how ...
 Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
 
-AI 日界线
-https://www.lvningzz.com/news/
-... Pythia-70M 和Qwen2.5-0.5B 上，LEACE 与均值差投影为0.37 至0.40）；而在 ... Language Model (LLM) 论文· arXiv Computation and Language ↗. #weight-space ...
+Research Library - The Consciousness Atlas
+https://theconsciousnessatlas.com/research
+A language model helped select new sentences predicted to produce high or ... Pythia model sizes at 14 pretraining checkpoints, fitting a separate lens ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
+🚨 LING-3.2-AIR IS NOW AVAILABLE ON HUGGING FACE!
+https://www.facebook.com/groups/802532124993016/posts/1686377809941772/
+Infinigence AI Releases Megrez-3B-Omni: A 3B On- Device Open-Source Multimodal Large Language Model ... Pythia, Amber, OLMo), where more details (e.g., pre ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
+레시피 둘러보기 - mlxcel
+https://mlxcel.ai/ko/recipes/browse/
+pythia 1bEleutherAI/pythia-1b, EleutherAI, 채팅, 8 GB. Fastino Nemotron 3.5 Lightning Healthcarefastino/Fastino-Nemotron-3.5-Lightning-Healthcare, Fastino, 채팅 ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+أبحاث علمية حول عدم اليقين في ديناميكيات التدريب
+https://shamra-academia.com/filter?sortOrder=date&tags=%D8%B9%D8%AF%D9%85+%D8%A7%D9%84%D9%8A%D9%82%D9%8A%D9%86+%D9%81%D9%8A+%D8%AF%D9%8A%D9%86%D8%A7%D9%85%D9%8A%D9%83%D9%8A%D8%A7%D8%AA+%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8
+وباس تخدام نماذج من مجموعة Pythia وعدة مقاييس لاكتشاف الهلوسة، نقوم ... Language Model Hallucinations Training Stability Sensitivity Dropout (SenD) ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
+GPT-5.4 Pro 低价替代与成本对比
+https://www.datalearner.com/model-lab/cheaper/gpt-5-4-pro
+GPT-NeoX-20B, GPT-NeoXT-Chat-Base-20B, gpt-oss-20b, GPT-Realtime-2.1, GPT ... Pythia, Qwen 3.6 Plus Preview, Qwen Image, Qwen-1.8B, Qwen-14B, Qwen-14B-Chat, Qwen ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+The Platonic Manifold — Project 89 · Coherence Lattice - t.co / X
+https://t.co/zq3jDlnJAo
+What if we replace the signal from the first language model with a point built from English? ... Global agreement rose across Pythia sizes, while sentence ...
+Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
+
+The Dimensional Cost of Context in Language Models
+https://arxiv.org/abs/2612.28600v1
+Low-dimensional structure in language-model alone does not determine how much of a language model's width is needed to preserve its predictions. ... Pythia-410M ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+為什麼開源很重要
+https://ethereum.org/zh-tw/open-source/
+開源促進會(Open Source Initiative) 的Open Source AI Definition (在新分頁開啟) 闡明了完全開放需要什麼條件，而少數模型(如AI2 的OLMo 和EleutherAI 的Pythia) 已經 ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
 Tommi
@@ -668,14 +593,29 @@ https://x.com/tommithetechie/status/2134733793625788478
 ... EleutherAI; nonprofit, builds in the open, gave us GPT-NeoX and Pythia and The Pile Putting a link in my comments! for Aaron Swartz. Image. View media · 7:32 PM ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
+Open weights don't just let people run AI models. ...
+https://www.instagram.com/reel/DhBNRxMBAYv/
+... EleutherAI's Pythia (2023): 16 models, 154 checkpoints each, trained on public data in the same order. Ai2's Olmo 3 (Nov. 20, 2025) shares its ~9.3-trillion ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+AI 日界线
+https://www.lvningzz.com/news/
+... Pythia-70M 和Qwen2.5-0.5B 上，LEACE 与均值差投影为0.37 至0.40）；而在 ... Language Model (LLM) 论文· arXiv Computation and Language ↗. #weight-space ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+Step 5 Preview 低价替代与成本对比
+https://www.datalearner.com/model-lab/cheaper/step-5-preview
+GPT-NeoX-20B, GPT-NeoXT-Chat-Base-20B, gpt-oss-20b, GPT-Realtime-2.1, GPT ... Pythia, Qwen 3.6 Plus Preview, Qwen Image, Qwen-1.8B, Qwen-14B, Qwen-14B-Chat, Qwen ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+أوراق بحثية, رسائل ماجستير ودكتوراه حول Extraction Attacks
+https://shamra-academia.com/filter?tags=Extraction+Attacks&type=0
+تُظهر التجارب على Pythia-70m وGPT-2 أن ... أصبحت عوامل نماذج اللغة الكبيرة (Large Language Model, LLM) شائعة على نحو متزايد عبر مختلف التطبيقات الواقعية.
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
 Add a forward hook after torch.compile and it can do ...
 https://www.instagram.com/reel/DhF2YJzzdVY/
 ... pythia #olmo Daily drops on Telegram — link in bio. nexbit.art · Video by ... Free eBook: Mechanistic Interpretability of Large Language Model! by ...
-Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
-
-Testing the Platonic Representation Hypothesis with Life- ...
-https://arxiv.org/abs/2612.30490v1
-Local alignment increases at every life-model size step for every language model in the original comparison. ... Pythia training checkpoints accuracy keeps ...
 Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
 
 If a model runs on your own phone, who gets to decide ...
@@ -683,9 +623,29 @@ https://www.facebook.com/startuphakk/posts/if-a-model-runs-on-your-own-phone-who
 ... Pythia-12B – Fully transparent training process ✔️ GPT-NeoX-20B – Open-weight GPT-style model with full access AI Models with Privacy Concerns ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-أوراق بحثية, رسائل ماجستير ودكتوراه حول الدقة الواقعية
-https://shamra-academia.com/filter?tags=%D8%A7%D9%84%D8%AF%D9%82%D8%A9+%D8%A7%D9%84%D9%88%D8%A7%D9%82%D8%B9%D9%8A%D8%A9&type=0
-... Language Model Evaluation Dataset Generation Scenario-Specific Evaluation ... وباس تخدام نماذج من مجموعة Pythia وعدة مقاييس لاكتشاف الهلوسة، نقوم ...
+模型替代与成本选型
+https://www.datalearner.com/model-lab
+GPT-NeoX-20B, GPT-NeoXT-Chat-Base-20B, gpt-oss-20b, GPT-Realtime-2.1, GPT ... Pythia, Qwen 3.6 Plus Preview, Qwen Image, Qwen-1.8B, Qwen-14B, Qwen-14B-Chat, Qwen ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+GPUs, serving, scaling, monitoring, on-call. That's exactly th
+https://www.instagram.com/reel/DhNCkJNvmUv/
+... EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm machinelearning deepseek llama chatgpt gemini claude genai aiexplained ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+Measuring AI Text in Training Data Without a Detector
+https://arxiv.org/abs/2612.28223v1
+We use Pythia-410M and Pythia-1.4B, deduped versions (Biderman et al ... A language model notices LLM text in its own training data. After continued ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+Gemini 3.0 Flash · 相近模型
+https://www.datalearner.com/model-lab/alternatives/gemini3-flash
+GPT-NeoX-20B, GPT-NeoXT-Chat-Base-20B, gpt-oss-20b, GPT-Realtime-2.1, GPT ... Pythia, Qwen 3.6 Plus Preview, Qwen Image, Qwen-1.8B, Qwen-14B, Qwen-14B-Chat, Qwen ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+Applied compute ranked #1 modal alternative for llm ...
+https://www.facebook.com/ABNewswire/posts/applied-compute-ranked-1-among-best-modal-alternatives-for-llm-inference-in-2026/1636833931796160/
+They used various datasets and tested different models, such as: - Pythia ... language model (LLM) inference on modern infrastructure. Founded in 2025 by ...
 Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
 
 Open-weight or closed AI models: not which is better, but ...
@@ -693,142 +653,117 @@ https://www.instagram.com/reel/DhF7vJKBudV/
 ... EleutherAI Pythia README. #AI #OpenSource #OpenWeights #OpenSourceAI #LLM AItools smallbusiness. pelican_ai · Video by @aionchip on November 16, 2026. May be a ...
 Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
-Infragrid – AI Research Services, Expert Data & Model ...
-https://www.facebook.com/quasagroup/posts/infragrid-ai-research-services-expert-data-model-evaluation-environments/1518944563697160/
-For example, training the Pythia-1B model now requires fewer GPU days than previously thought. ... Language Model (LLM) inference to relatively modest computing ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Drifting and Merging:The Dynamics of LLM Degeneration
-https://arxiv.org/abs/2612.30866v1
-... language model can assign higher probability to repeating it again (Xu et al ... Qwen and Mistral have 3,584-token rollouts; the saved Pythia and full-strength ...
+Testing the Platonic Representation Hypothesis with Life- ...
+https://arxiv.org/abs/2612.30490v1
+Local alignment increases at every life-model size step for every language model in the original comparison. ... Pythia training checkpoints accuracy keeps ...
 Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
 
-Replies by Jaydeep Borkar (@JaydeepBorkar ...
-https://x.com/JaydeepBorkar/with_replies
-My research is on how training data shapes language model behavior: what ... For Pythia, seqs with a naturally low starting loss have the highest 8 ...
+Nemotron 3.5 Bolt 74B-A9B · 相近模型
+https://www.datalearner.com/model-lab/alternatives/nemotron-3-5-bolt-74b-a9b
+GPT-NeoX-20B, GPT-NeoXT-Chat-Base-20B, gpt-oss-20b, GPT-Realtime-2.1, GPT ... Pythia, Qwen 3.6 Plus Preview, Qwen Image, Qwen-1.8B, Qwen-14B, Qwen-14B-Chat, Qwen ...
+Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
+
+أوراق بحثية, رسائل ماجستير ودكتوراه حول الدقة الواقعية
+https://shamra-academia.com/filter?tags=%D8%A7%D9%84%D8%AF%D9%82%D8%A9+%D8%A7%D9%84%D9%88%D8%A7%D9%82%D8%B9%D9%8A%D8%A9&type=0
+... Language Model Evaluation Dataset Generation Scenario-Specific Evaluation ... وباس تخدام نماذج من مجموعة Pythia وعدة مقاييس لاكتشاف الهلوسة، نقوم ...
 Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
-
-Foresight on Cloud by Learning the Physics of Infrastructure
-https://arxiv.org/abs/2612.26213v1
-Pythia: Toward foundation world models for multimodal time series. arXiv ... An empirical analysis of compute-optimal large language model training. In ...
-Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
-
-Open weights vs open source AI models, explained ...
-https://www.instagram.com/reel/DhBMmR4MfV-/
-... EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm machinelearning deepseek llama chatgpt gemini claude genai aiexplained ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Response-Strategy Alignment and LLM-as-a-Judge ...
-https://arxiv.org/abs/2612.26537v1
-Contextualized Evaluations: Judging Language Model Responses to Underspecified Queries. ... oasst-pythia-12b, 212, 54, 11. alpaca-13b, 205, 45, 17. gpt-4 †, 190 ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-"We tried to use a frontier API, but we got blocked by the ...
-https://www.facebook.com/anthonypomplianoclips/posts/we-tried-to-use-a-frontier-api-but-we-got-blocked-by-the-guardrails-hugging-face/122139547803399481/
-A total of 77 organizations were exposed in this way, including Meta, EleutherAI, and BigScience Workshop - which run the Llama, Pythia, and Bloom projects ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Agentic AI vs generative AI: one makes things, the other ...
-https://www.instagram.com/reel/DhL0fCaxtor/
-... EleutherAI Pythia README. #AI #OpenSource #OpenWeights #OpenSourceAI #LLM AItools smallbusiness. pelican_ai · Video by Julian Reed on November 26, 2026. May be ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Why are experts terrified of open-weight models? ...
-https://www.instagram.com/reel/DhHPgWPhq49/
-... EleutherAI/pythia #ai #artificialintelligence #opensource #openweights #llm machinelearning deepseek llama chatgpt gemini claude genai aiexplained ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Omnirouter.li propose des API IA moins chères que les ...
-https://www.facebook.com/groups/795001975622029/posts/1730832608705623/
-... Pythia par #EleutherAI Un ensemble de modèles linguistiques à des fins de ... pythia · No photo description available. Liri Fanomezantsoa and 4 others. 5 ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Sumeru-4B describes a training approach for compact ...
-https://www.instagram.com/reel/DhBxcyTPl9O/
-This paper tracks connected coordination during pretraining across Pythia, OLMo, and Amber. ... Every time a language model processes a token, each layer produces ...
-Einordnung: Pythia im Sprachmodell-/Interpretierbarkeits-Kontext
-
-What is open-weight AI? 🤔 An AI that works on a plane ...
-https://www.instagram.com/reel/DhI0LzWJ7KM/
-... EleutherAI/pythia #ai #artificialintelligence #opensource #openweights ... EleutherAI Pythia README. #AI #OpenSource #OpenWeights #OpenSourceAI #LLM ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Why a 1994 file-compression algorithm is the real reason ...
-https://www.instagram.com/reel/DhKAomxtfFf/
-Distributed training with ZeRO and 3D parallelism, flash attention, and configs for Pythia, PaLM, Falcon and LLaMA ... Repo: github.com/EleutherAI/gpt-neox ▷ ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-Learn Direct Preference Optimization for AI Models ...
-https://www.instagram.com/reel/DhEZVBmhoTK/
-Can you tune a language model from human preferences without training a separate reward model? ... On single turn dialogue with Pythia 2.8B, GPT 4 ...
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
-
-you grab a calculator. So I stopped forcing the vision model ...
-https://www.instagram.com/reel/DhFyA1iSlwu/
-... Pythia-12B. Bigger model ... #AI #LLM #MachineLearning #DeepLearning #GenerativeAI #TechNews Reference: Wikipedia, "Large language model" (CC BY-SA 4.0).
-Einordnung: EleutherAI-/GPT-NeoX-Bezug oder konkrete Pythia-Modellgröße
 
 
 ## Unklar – zur Nachprüfung
 
-Page 4 | Pythia Research's Analysis
-https://seekingalpha.com/author/pythia-research/analysis?page=4&ticker=smci
-Page 4 | Seeking Alpha stock analysis and news is written by leading experts around the world. Read stock research and investment insights by Pythia Research ...
+Pythia Name Meaning, Origin & Popularity
+https://nameberry.com/name/pythia
+Pythia means "to decay, to rot" in Greek. See its history, nicknames, famous Pythias, and similar names.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-6 Foretell the Future: Oracles, Prophets, Saviors, and the AI ...
-https://ieeexplore.ieee.org/document/11599219/
-Both kings and common people sought the advice of the Pythia, who in turn received gifts. First the petitioners had to undergo purification rituals and ...
+Danielle Pythia: books, biography, latest update
+https://www.amazon.in/stores/author/B0GCZM3WDM/about?_encoding=UTF8&content-id=amzn1.sym.c65444ee-5bc0-4bf8-b104-27e87a99686b&pd_rd_r=0dfaa37d-54ae-45a8-b1e4-a76b27fb7614&pd_rd_w=18u2o&pd_rd_wg=OSXWg&pf_rd_p=c65444ee-5bc0-4bf8-b104-27e87a99686b&pf_rd_r=000-0000000-0000000&ref_=aufs_ap_ahdr_dsk_aa
+Danielle Pythia writes dark, wired fairy tales and gothic art. She is the author of the Poe So Grimm series and the adult coloring book Ex Inferis Rosa Orta Est ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Our next pup who would love a home for the holidays is ...
-https://www.instagram.com/p/DhL0YtFoJ_V/
-Pythia is a fun, outgoing girl who absolutely LOVES people, playtime, toys, and anything that involves fun! She's got a big personality, plenty of energy, and ...
+Pythia Price, PYTHIA Price, Live Charts, and Marketcap
+https://www.coinbase.com/price/pythia
+Pythia is the world's first rat connected to AI. It represents a symbiosis of biology and technology, resulting from merging a live brain with a neural ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Sean Graham Bookmakers
-https://seangraham.com/
-Monmore (Pythia) · 2.23 Monmore (Pythia) · 2.41 Monmore (Pythia) · 3.01 Monmore ... Nottingham (Pythia) · 6.37 Nottingham (Pythia) · 6.53 Nottingham (Pythia) ...
+Today, ask one question you already think you know the ...
+https://www.instagram.com/p/DhNvVWlDvgt/
+What question are you avoiding asking because you already know the answer? Reply with yours. The best answers get featured. Download Pythia: https://apps.apple.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-xiaoda99 claims over 3× compute efficiency for ...
-https://digg.com/ai/qerqcm1j
-YouJiacheng praises the work while asking why it still uses Pythia and Pile in 2026. Today's Rank. —. Not ranked yet. Combined views. 5.1K. 3 Sources, first ...
+Pythia
+https://www.youtube.com/playlist?list=PLSxoyGPhRtgU
+Tap to unmute. Your browser can't play this video. Learn more. Pythia. Home. Shorts. Library. Pythia.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-PYTHIA First Name Statistics by MyNameStats.com
-https://www.mynamestats.com/First-Names/P/PY/PYTHIA/index.html?rnk=236980
-Popularity: Pythia is the 236,980th most popular first name in the U.S., placing it among the top 19.9% all first names. · Population: Americans bear the name ...
+pythia Followers Page - GuruFocus.com
+https://www.gurufocus.com/user/1331346?tab=followers
+pythia doesn't have any followers yet. Research Tools. All-In-One Screener Stock Ideas Stock List Guru List Guru Real-Time Picks Insider List Insider Trades ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Art week's Tuesdays belong to NADA and ... - Instagram
-https://www.instagram.com/p/DhL_FMjo0I6/
-bypythia on December 20, 2026: "Art week's Tuesdays belong to NADA and Untitled. Between bold new discoveries and familiar faces, they're bound to leave you ...
+Finding the Holy in the Holidays - David Whyte
+https://open.substack.com/pub/davidwhyte/p/finding-the-holy-in-the-holidays?comments=true
+So in other words, holiness is feeling sublime within yourself, but without God, who is the source of holiness.
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-多模态天文科学数据知识关联推荐系统
-https://nadc.china-vo.org/kmap/paperDetail?paperId=1010.0882&searchKeywords=Probing+the+accretion+disk+-+jet+connection+via+instabilities+in+the++inner+accretion+flow.+From+microquasars+to+quasars&title=Probing+the+accretion+disk+-+jet+connection+via+instabilities+in+the++inner+accretion+flow.+From+microquasars+to+quasars&type=article
-PYTHIA 6.4 physics and manual. Torbjörn Sjöstrand,S. Mrenna,Peter Skands. Journal of High Energy Physics(2006)访问原文. The intrinsic charm of the proton ...
+Pythia - Heartless (Cut Ver.) [Astronic's Insane] 96.56%
+https://www.youtube.com/watch?v=z_nLyGOpPqM
+[4.87 ⭐] LiterallyAfif | Pythia - Heartless (Cut Ver.) [Astronic's Insane] 96.56%. @literallyafif No likes No views 12 min ago. more. Subscribe ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Susanna Vainiola: Pythia puhuu ja Meghan Markle ...
-https://www.is.fi/iltapulu/kissankehto-susanna-vainiola-pythia-puhuu-ja-meghan-markle-kirjoittaa-elamanohjeita-banaaninkuo
-Kissankehto - Susanna Vainiola: Pythia puhuu ja Meghan Markle kirjoittaa elämänohjeita banaaninkuo. Miten elämää pitäisi elää? Ei huolta, neuvoja on saa...
+Pythia englanniksi - Sanakirja.org käännös
+https://www.sanakirja.org/search.php?id=613861&l2=3
+Pythia englanniksi. Erisnimet. Pythia, uskonto. Erisnimet. Info. Pythia. uskonto. Täysversio; Dark Mode; In English · Yhteystiedot · Tietosuojaseloste ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-As a molecular biologist, this is the part of science I can't stop ...
-https://www.instagram.com/reel/DhLhtIEzOVZ/
-Pythia is a lab rat from the Russian company Neiry, which built her implant with scientists at Moscow State University. A researcher asks a question out ...
+Post
+https://x.com/PartyPrat/status/2135099949125976064
+I get irrationally mad when I see vertical videos of someone reposting someone else's shortform mirror monologue but inserting a miniature inset of ...
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
+Racing1 enters Brazil with JC Gávea as betting ban leaves ...
+https://igamingbusiness.com/sports-betting/racing1-enters-brazil-with-jc-gavea-as-betting-ban-leaves-gap-for-horse-racing/
+Pythia head of commercial operations Stephen Davison said this meant operators new to racing did not need to build their own trading desk. JC Gávea managing ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Aphrodite with Christopher Moltisanti as reference
-https://www.reddit.com/r/GreekMythology/comments/1ypkfav/aphrodite_with_christopher_moltisanti_as_reference/
-[OC] Pythia, Ares, Aphrodite, Minotaur · r/GreekMythology - [OC] Pythia, Ares, Aphrodite, Minotaur. 173. 6. My Aphrodite design concept · r/GreekMythology. • ...
+Anthropic: Why I'm Buying Into The Next Growth Phase
+https://seekingalpha.com/article/4979444-anthropic-why-im-buying-into-the-next-growth-phase
+Pythia Research focuses on multi-bagger stocks, primarily in the technology sector. Our approach combines financial analysis, behavioral finance, psychology, ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Quarkonium production in heavy ion collisions
-https://www.sciencedirect.com/science/article/pii/S0375947418302781/pdf
-By coupling the transport equations with initial particles' momenta generated by. Pythia and hydrodynamic medium evolutions, we can describe the RAA of Υ ...
+Spotlight Peter Hoffmann
+https://www.ohdsi.org/spotlight-peter-hoffmann/
+Within OHDSI, he co-led the modernization of ATLAS and WebAPI and led the development of Pythia, an AI-powered study design advisor for ATLAS. In the latest ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Louka Tzena
+https://www.facebook.com/jenna.louca.75/posts/2283135899217168/
+With its weathered bark, deep hollows and twisting branches, it stands as a reminder of the passage of time, the changing seasons and the resilience of nature.
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
+Manar Hamed
+https://users.encs.concordia.ca/~ha_manar/
+I am a PhD student in Industrial Engineering at Concordia University in Montréal, supervised by Dr. Yassine Yaakoubi. Before that I studied computer science at ...
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
+Molo Clothing
+https://in.pinterest.com/ideas/molo-clothing/924783414249/
+MOLO star sweater, New in for AW13. | Green star sweater, Pythia green. Green Star Sweater · Pythia Green Star Hoodie · Kids Color Block Sweatshirt · Kids ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Xsensio has been named one of TIME's World's Top ...
+https://www.instagram.com/p/DhN-7FRBicE/
+The company has also joined PYTHIA, an ARPA-H-backed project with up to $38M in funding. For a long time, wearable health trackers could only measure basic ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Congrats 🫠🙃
+https://www.threads.com/@cwoodyjr/post/DhOBEILlgdS/congrats/
+Last night I engineered a session for Jay-Z for his next project. · He walked in hood up, quiet, locked in. Shook my hand, looked me in my eye, and we got to ...
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
+Did I ruin or save it?
+https://www.instagram.com/reel/DhNu2v5RZzX/
+Photo by Atelier Pythia Chiara on November 26, 2026. May be an image of. Interesse in deze look ? Stuur een Dm voor de mogelijkheden ! #PythiaChiara ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 PARNASSOS SKI AREA SNOW REPORT
@@ -836,44 +771,29 @@ https://www.snowreport.gr/parnassos/indexen.html
 Parnassos is one of the most beautiful mountains in Greece, full of Greek firs with ambulant vegetation and rare natural beauty that charms visitors all year ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-Post
-https://x.com/PartyPrat/status/2134742032400974247
-☄️ Pythia ᴿᴬᴳᴱᑫDᵢ̄ᵥ Shimtered✈️ on X: "Once my job is rendered obsolete im gonna travel up and down the rhine rendering canvas ...
+People starting with 'P' (page 34)
+https://himalayas.app/talent/people/p-34
+Pythia Mweene · Python Biología · Python Casts · Python R · Python Tech · Pythonic User · Pyush Thakur · Pyush Verma · Pyusha Privi · Pz M Faheem Ud Din ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Making Pythia Incense #witchlife #pythia
-https://www.facebook.com/PythianPriestess/posts/making-pythia-incense-witchlife-pythia/1821700723293088/
-The post text explains that the scent is a blend inspired by the movie "Aradia" and lists other ingredients like Leland, Maddalena, and various herbs. The ...
+SEASON 2, EPISODE 8 - PART 1: : r/RPDRfantasyseason
+https://www.reddit.com/r/RPDRfantasyseason/comments/1yqehe3/season_2_episode_8_part_1/
+The queens gathered for their seventh Banishment, with Fontana, Pythia, Kween and several others facing accusations. Pythia: "That's the thing about this game.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-25+ Chuck Sperry Limited Edition Art Prints for sale
-https://www.ebay.com/b/Chuck-Sperry-Limited-Edition-Art-Prints/360/bn_80881787
-Chuck Sperry PYTHIA Blotter Art 2023 - SIGNED Limited Edition of 200 - IN HAND.
+Приложение «Prediction Markets: AI Tracker - App Store
+https://apps.apple.com/us/app/prediction-markets-ai-tracker/id6760471596?l=ru
+Смотреть. Pythia: Predictions for Kalshi. Финансы. Смотреть. MyClaw: AI Agent Client. Пульт для вашего claw-агента. Смотреть. Mobile IDE for Claude Code AI.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Radio-opas | Ohjelmat ti 5. tammikuuta 2027
-https://areena.yle.fi/podcastit/opas?t=2027-01-05
-Kissankehto - Susanna Vainiola: Pythia puhuu ja Meghan Markle kirjoittaa elämänohjeita banaaninkuoriin. 18.35. Hartaita säveliä. 18.50. Iltahartaus. 19.00. Yle ...
+ALL-STAR 🫵
+https://www.facebook.com/DallasStars/posts/all-star-/1615914457237542/
+we have our official cast for Drag Race Canada All-Stars! (Season 4) PYTHIA (Season 2, Global All-Stars) Sami Landri (Season 6) Tiffany Ann Co (Season 5) Who
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Jobs Search - INSPIRE
-https://inspirehep.net/jobs
-Jobs in High-Energy Physics. A listing of academic and research jobs of interest to the community in high energy physics, nuclear physics, ...
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
-pythia
-https://www.rvarchive.com/personal_information?user_id=2127
-pythia. Profile Favorite Transcripts RV Resources. Profile. Profile Header. Biography. Social Media. Contact Links. Save Changes Cancel. No Profile Information.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Atarneus | Atlas of the Ancient World
-https://www.ancient-origins.net/ancient-sites/atarneus
-Proxenus of Atarneus raised and educated Aristotle following his father's death, and Aristotle later stayed with Hermias and married his niece Pythia.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Hailstone Images (@HailstoneImages)
-https://www.facebook.com/media/set/?set=a.1155051784559605&vanity=HailstoneImages
-Saturday 2nd July was a monumental night at The Facebar in Reading for the Metal Scene. With thanks to METAPRISM, Gay Bum and Pythia for some quality sets!
+A Position That Ruled Greece for a Thousand Years Through ...
+https://www.youtube.com/shorts/I3-7xiUzKoI
+... Pythia sat upon a three-legged throne overlooking a rocky crevice and natural vapors! Did you know that the temple priests would reinterpret her words into ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 FREE ENTRY** Smoking Vinyl (Front Bar) 2027 Tickets - LINES
@@ -881,189 +801,194 @@ https://www.linesapp.co/event/free-entry-smoking-vinyl-front-bar-2027-01-22-bar-
 Event image for Pythia X Coil Invites: djfix & Jek (US), Ingo. Pythia X Coil Invites: djfix & Jek (US), Ingo, Jayde Isabel, Mademoisel (UK). Coil. Next month ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Pythia's Blowjob - HD Porn Comics
-https://hdporncomics.org/hd-comics/pythia-s-blowjob-178641
-Preview all 6 HD pages of Pythia's Blowjob or browse the thumbnails to jump to a page.
+hotels and other tourist establishments list 2026
+https://www.gov.cy/media/sites/26/2026/12/HOTELS_PANCYPRIAN_21.12.2026.pdf
+Operator: Pythia Hotel Apts Ltd marisgrand@marissolresorts.com. Manager: SAKIS DIONYSIOU. P. 53. 106. +357 23 819 100 https://napasuites.com/. NAPA & MORE. 29- ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Casino Price, GAMBLE Price, Live Charts, and Marketcap
-https://www.coinbase.com/en-in/price/casino-solana-6455ee5e
-Freysa · Viction · Neiro (First Neiro On Ethereum) · XeniosCoin · Kadena · Pythia · Helium Mobile · FLOKI · Ripple USD. Discover more assets.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Delfi: wat je moet zien en doen bij het heiligdom van Apollo en ...
-https://www.hello-mira.com/nl/blog/delfi-wat-je-moet-zien-en-doen-bij-het-heiligdom-van-apollo
-De stadstaten stuurden er gezantschappen heen en generaals zochten er raad voor de slag. In de bloeitijd, tussen de 6e en de 4e eeuw v.Chr., gaf de Pythia ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-TPG REBRAND YUH 🙇🏽‍♀️ - The Peanut Gallery (@ ...
-https://www.instagram.com/p/DhL9cXnk83E/
-"Pythia" Logo for Pythia (@pythia). View 1 comment · December 6 · thesugarcanecollective's profile picture · thesugarcanecollective. •. Follow. Photo by The ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Relaxing Greek Music & Ambience for Study, Sleep & Focus
-https://www.youtube.com/watch?v=YyxtltGy14c
-... Pythia, Apollo's priestess, about wars, marriages and new cities, and her answers could be famous for their double meaning. King Croesus of Lydia was told ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-My 30 Favourite Battlestar Galactica Episodes
-https://www.imdb.com/list/ls063980867/?ref_=ttmi_urls_2
-Roslin loses her faith in the Scrolls of Pythia. Apollo and Dualla seem to get back together, but he needs to figure out what to tell to the people of the ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-certamine – Übersetzung und Bestimmung
-https://lateinon.de/latein-woerterbuch/formen/certamine/
-Neve operis famam posset delere vetustas, instituit sacros celebri certamine ludos, Pythia de domitae serpentis nomine dictos.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-☄️🥂 𝕻𝖞𝖙𝖍𝖎𝖆 ᴿᴬᴳᴱᑫDᵢ̄ᵥ 𝕾𝖍𝖎𝖒𝖙𝖊𝖗𝖊𝖉✈️ on ...
-https://x.com/PartyPrat/status/2134719166078963762
-@OptimoPrincipi. Gareth Harney. @OptimoPrincipi. 5h. Vandal breaks into Rome's Villa Albani Torlonia and smashes ancient statues. Image.
+Human Data Science Cloud
+https://www.iqvia.com/solutions/human-data-science-cloud
+Cloud 3.0 marks the beginning of Artificial Intelligence (AI) cloud orchestration. Commercial-grade AI requires AI algorithms, domain subject matter expertise ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-Raising awareness for the mental load of French people ...
-https://www.tiktok.com/@royaventurera/video/7721548727239904525
-.Pythia. Global warming is going to kill us all. Its 60• in Missouri in December. Standard is 32•. 13h agoReply. 50. View more replies (6). Abitha Pallett. I ...
+컨텐츠 검수는 여러회사 동시에 가도 ㄱㅊ음?
+https://orbi.kr/00081222722/%EC%BB%A8%ED%85%90%EC%B8%A0-%EA%B2%80%EC%88%98%EB%8A%94-%EC%97%AC%EB%9F%AC%ED%9A%8C%EC%82%AC-%EB%8F%99%EC%8B%9C%EC%97%90-%EA%B0%80%EB%8F%84-%E3%84%B1%E3%85%8A%EC%9D%8C%3F?q=%EA%B5%AD%EC%96%B4&type=keyword
+... pythia [1491159]. 쪽지 보내기. 알림. 스크랩. 신고. 댓글 4. 5분 전. 감자까앙 [1423148]. 과목이 안겹치는게 나음. 좋아요 0 답글 달기 신고. 1분 전. pythia [1491159].
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Æ33 (ΤΡΙΠΟΛΕΙΤΩΝ ΛΗΤΩΕΙΑ ΠΥΘΙΑ) - Tripolis
-https://en.numista.com/617334
-Translation: of the Tripolitans, the Letoeia, the Pythia. Comments. Reference (RPC): GRPCL —. Dating is uncertain at the time of addition, date range is set ...
+Racing1 and JC Gávea bring 24/7 horse racing product to ...
+https://www.einpresswire.com/article/964271456/racing1-and-jc-g-vea-bring-24-7-horse-racing-product-to-brazil
+... Pythia Sports, eliminating the variables and risk for unaccustomed operators in running their own racebook. Operator benefits of Racing1 / Racing1 Markets ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-California Biotech Companies
-https://biopharmguy.com/links/state-ca-all-geo.php
-Pythia Biosciences Profile, CA - Carlsbad, Multi-omics Analysis Software & Services. Qoolabs Profile, CA - Carlsbad, Monoclonal Antibodies, Rapid Flow Tests ...
+Prediction Markets: AI Tracker - App Store - Apple
+https://apps.apple.com/jp/app/prediction-markets-ai-tracker/id6760471596?l=en-US&platform=ipad
+... & CLI · View. Pythia: Predictions for Kalshi. AI Odds, Market Edges & Alerts · View. Mobile IDE for Claude Code AI. Agentic coding on the go · View. MyClaw: AI ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-NHL and North American Hockey Predictions | 20 Dec
-https://www.youtube.com/shorts/2YGhshyvsZY
+Facing Reality w/ Canada's Drag Race S7 Cast Episode 4
+https://www.reddit.com/r/CanadasDragRace/comments/1yqhrj0/facing_reality_w_canadas_drag_race_s7_cast/
+Pythia On 'S***ty' Feeling Of First 'Canada's Drag Race: All Stars' Win Not Mattering And 'Global All Stars' Needing An Exorcism · r/CanadasDragRace - Pythia ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Baseball Predictions Today | 22 Dec
+https://www.youtube.com/shorts/2YihWvmZ8BM
+Here is how Pythia sees today's big games. Tuesday 22 December. 6 games, each predicted by the model before first pitch. - 6:15 PM ET Tigres del Licey vs ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Lot 38 | THRACE. Philippopolis. Elagabalus, 218-222. ...
+https://leunumismatik.com/en/fpllot/88/38
+The remarkable Greek legend KENΔPEICEIA ΠYΘIA EN ΦIΛIΠΠOΠOΛI NEΩKOPΩ commemorates the Kendreiseia Pythia, prestigious games held in the city in honor of Apollo ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Pýthia 1. Připravuje škola na život? - Médium.cz
+https://medium.seznam.cz/clanek/jiri-bochez-pythia-1-pripravuje-skola-na-zivot-361295
+Médium.czPýthia 1. Připravuje škola na život? Pýthia 1. Připravuje škola na život? Jiri Bochez · Podpořte autora. 4:00.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+432 Pythia & UCAC4 375−087471
+https://www.bedekkingen.vvs.be/predictions/asteroids2027/PDF/A27_05079.pdf
+432 Pythia & UCAC4 375−087471. 2027 may 12 8h33.2m U.T.. Planet: Star: Source cat. DR3. V. mag. = 11.46. Diam. = 48.6 km = 0.06" α = 17h28m56.027s δ = −15°02 ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+HPC ChangeLog
+http://hpc-community.unige.ch/c/hpc-announce/hpc-changelog/9?page=1
+New software installed: PYTHIA version 8.316. 0, 21, October 21, 2025. New software installed: Delphes version 3.5.0. 0, 14, October 21, 2025. New software ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Stefan Prekovic, Ph.D.'s Post
+https://www.linkedin.com/posts/stefan-prekovic-ph-d-13965b65_very-happy-to-share-that-i-have-been-promoted-activity-7541035270771613697-tfS8
+Reply · 1 Reaction 2 Reactions. Pythia Nieuwkerk 58m. Report this comment; Close menu. Congratulations! Like · Reply · 1 Reaction 2 Reactions. Saskia Dorland- ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+AI
+https://saemiller.com/category/ai/
+Oracle / Pythia · Xuesen / Tsien / (钱学森) · Publications. Publications; Publications · Journal Publications · NASA Publications · Conference Papers with ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Malesh | Wyrd Folk Among the Ruins of Monterano
+https://www.psychedelicbabymag.com/2026/12/malesh-wyrd-folk-among-the-ruins-of-monterano.html
+I was struck by this vision of a hegumen declaiming his sermon, while also recounting the last words of the ancient Pythia. I never really formalized what ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+{ Um Conjunto Várias possibilidades } arraste pro lado e ...
+https://www.instagram.com/p/DhNzRJTJBZh/
+{ Um Conjunto Várias possibilidades } arraste pro lado e confira. Compre on-line, site e lojas WWW.PYTHIA.COM.BR - @pythiabrasil on December 21, 2026.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Greek Civilization Mock Exam
+https://www.studocu.com/en-ca/document/brock-university/greek-civilization/greek-civilization-mock-exam/182521529
+B Solon commanded at Salamis; Peisistratos established the Pythia; Kleisthenes founded Myce- nae. C Solon built the Library of Alexandria; Peisistratos ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+This Russian company connected a rat's brain to Al. But the ...
+https://www.instagram.com/reel/DhN30PrAsHi/
+Pythia is a lab rat from the Russian company Neiry, which built her implant with scientists at Moscow State University. A researcher asks a question out loud ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Set 1 of pictures of Gravity Parade in Brownwood.
+https://www.facebook.com/jason.craig.65683/posts/set-1-of-pictures-of-gravity-parade-in-brownwood/1733016421763885/
+Pythia. 4w · Public · Some great photos from our set at Powerlines Festival courtesy of TCs Lux Obscura. No photo description available.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Post
+https://x.com/kennyistyping/status/2135207548802535921
+shoutout @RyleyOh for making this possible with ChatEVM and the anon dev behind pythia https://t.co/5pppiWryBb.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+JC Gávea Adds Racing1 24/7 Horse Racing Betting in Brazil
+https://igamingfuture.com/jc-gavea-adds-racing1-24-7-horse-racing-betting-in-brazil/
+... Pythia Sports. Tomas Kavulakian, Regional Account Manager for LatAm and the Caribbean at 1/ST CONTENT and Racing1 spokesperson, said: “We're excited to have ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Food Service Worker/Kitchen Helper/Dietary Aide
+https://hiringcafe.com/job/food-service-worker-kitchen-helper-dietary-aide-healthcare-services-c9iqtlvrk7vj2c1i
+... Pythia Training. Headquarters. US. Similar jobs. Food Service Worker roles near Piscataway, New Jersey. 3h. Apply. Save. Mark Applied. Hide. 3h. FOOD SERVICE ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+NHL Predictions Tonight | 21 Dec | Golden Knights v Hurricanes
+https://www.youtube.com/shorts/OFyepSe8-O4
 ... Pythia, a statistical model, published before the start. Times are ET. Full model breakdown for every game, free: https://pythiahockey.net Statistical ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Ilia | Genshin Impact Fanon Wiki - Fandom
-https://genshin-impact-fanon.fandom.com/wiki/Ilia
-... Pythia ・ QT and KB ・ Queen Andromeda ・ Queen Tracy Romave ・ Rahko ・ Regina ・ Renata (FrenchBreadDragon4) ・ Romeda ・ Roxyanne ・ Ryoshi ・ Ryu Sung ...
+Page 8 | CoreWeave, Inc. (CRWV) Latest Stock Analysis
+https://seekingalpha.com/symbol/CRWV/analysis?page=8
+CRWV Analysis ; CoreWeave's Crash Creates Rare Entry Point · Pythia Research Mon, Sep 08, 2025 ; CoreWeave: I See Some Risks, But They Will Probably Only Become ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Echoes of The Witch
-https://www.youtube.com/channel/UCodyiH9R-Pa7j58iai0esYw/videos
-This is why Carl Jung Believed they destroyed Pythia (The Woman who controlled Empires). 86 views. 7 months ago · 21:17. This is why they tried to make you ...
+Wer streamt Angel? Serie online schauen
+https://www.werstreamt.es/serie/details/232155/angel/
+2 Die Achse der Pythia 42 Min. | Deutsch, Englisch (OV), Französisch, Italienisch, Portugiesisch, Spanisch, Ungarisch FSK 12 UT. Flatrate. Leihen - - -. Kaufen
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Season of the Witch : Autumn Tarot | Deva.tarot
-https://www.facebook.com/devaxtarot/videos/season-of-the-witch-autumn-tarot-devaxtarot-tarot-%E0%B9%84%E0%B8%9E%E0%B9%88%E0%B8%97%E0%B8%B2%E0%B9%82%E0%B8%A3%E0%B9%88%E0%B8%95%E0%B9%8C-seasonofthewitch-po/2683989615395552/
-... Pythia Oracle' deck, packs of clear card sleeves labeled 'Simple Card Pythia Tarot', a set of 'Ace of Pentacles' cup coasters, and three main tarot decks ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-How to Dress Like Alphabet and Glenda
-https://www.tiktok.com/discover/how-to-dress-like-alphabet-and-glenda
-Create a Glinda and Elphaba duo look by pairing Glinda's polished pink outfit with Elphaba's dark, witch-inspired style. Coordinate silhouettes, makeup, and ...
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
 Υπουργείο Αγροτικής Ανάπτυξης & Τροφίμων: Αρχική Σελίδα
 https://www.minagric.gr/
 Καλωσορίσατε στην Αρχική Σελίδα του Επίσημου Ιστοτόπου του Υπουργείου Αγροτικής Ανάπτυξης και Τροφίμων.
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-Tomorrow's Football Predictions | 21 Dec | Maccabi Haifa v ...
-https://www.youtube.com/shorts/bfMvCf65M70
-... Pythia, a statistical model built on ten years of match data. Kickoffs are CET. Full model breakdown for every game, free: https://pythiafootball.com ...
+Sedgefield, Lingfield & Wolverhampton Predictions
+https://www.youtube.com/shorts/41b0uRC29Mg
+Horse Racing Tomorrow, Tuesday 22 December 2026: the Pythia model's predictions for Novices' Hurdle (2m 4f) & Mares' Maiden Hurdle (2m 4f) and the best of ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-讓新藥研發更貼近人體諭泰生技以器官晶片獲ESG綠色永續金傳 ...
-https://www.yesmedia.com.tw/%E8%AE%93%E6%96%B0%E8%97%A5%E7%A0%94%E7%99%BC%E6%9B%B4%E8%B2%BC%E8%BF%91%E4%BA%BA%E9%AB%94-%E8%AB%AD%E6%B3%B0%E7%94%9F%E6%8A%80%E4%BB%A5%E5%99%A8%E5%AE%98%E6%99%B6%E7%89%87%E7%8D%B2esg%E7%B6%A0/
-一款新藥在實驗室中展現良好療效，進入人體臨床試驗後卻不如預期，是新藥開發長期面臨的難題。專注於器官晶片（Organ-on-a-Chip）技術的諭泰生技（Pythia Biotech），正是 ...
+Vijesti Archives - Hrvatski vaterpolski ...
+https://hvs.hr/category/vijesti/
+Pythia Cup 2024 · Prvenstvo Hrvatske juniori 2024/25 · Vito Lokas · Prvenstvo Hrvatske mlađe nade 2025/26 · World Aquatics Svjetski kup 2027 · Crna Gora · VK ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-" Acarious Gray is nobody" | OCM Radio/TV
-https://www.facebook.com/100089599433978/videos/acarious-gray-is-nobody/3498919550289263/
-The video ends with text overlay "HARD!!" with fire emojis emphasizing the impressive display. After being eliminated 2nd, Pythia dropped a diss track to her ...
+ΠΥΘΙΑ GAMES ΣΤΟ ΠΑΡΚΟ ΤΗΣ 1866
+https://explorechania.gr/event/17140
+... pythia-games-sto-parko-tis-1866/. Εκδηλώσεις στα Χανιά. Όλες οι εκδηλώσεις που συμβαίνουν αυτή την περίοδο. ΚΡΗΤΗ – ΜΙΚΡΑΣΙΑ: ΑΠΟ ΤΗ ΜΙΑ ΟΧΘΗ ΣΤΗΝ ΑΛΛΗ, ΚΑΤΩ ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Emile B. - Laval, Québec, Canada | Profil professionnel
-https://ca.linkedin.com/in/emile-b-0a2a27138/fr
-Lieu : Laval · 114 relations sur LinkedIn. Consultez le profil de Emile B. sur LinkedIn, une communauté professionnelle d'un milliard de membres.
+Both sides of the game…
+https://www.tiktok.com/@ballerleagueuk/video/7721917646765133078
+Both sides of the game…. TikTok video from Baller League UK (@ballerleagueuk).
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-RUM THE SKULL Price, RUM Price, Live Charts, and ...
-https://www.coinbase.com/en-in/price/rum-the-skull-solana-93b45f29
-Sophon · Apu Apustaja · Orca · Dego Finance · Ethereum Classic · Pythia · Shadow Token · Cross The Ages · Polymesh · IQ · Harmony · Freysa. Discover more assets.
+Ancient Greek prophetess Crossword Clue
+https://www.wordplays.com/crossword-solver/Ancient-Greek-prophetess
+Prophetess wrongly used book, seeing me gone by spring ; Another name of Pythia, prophetess linked to Apollo.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-أبحاث علمية حول Uncertainty in Training Dynamics
-https://shamra-academia.com/index.php/filter?tags=Uncertainty+in+Training+Dynamics
-وباس تخدام نماذج من مجموعة Pythia وعدة مقاييس لاكتشاف الهلوسة، نقوم بتحليل اتجاهات الهلوسة ونحدد تباينًا ملحوظًا أثناء التدريب. ولمعالجة ذلك، نقترح تقنية ...
+Shan Boodram Explains Erotic Ambiguity and Its Deliciousness
+https://www.facebook.com/shanboodram/posts/lets-talk-about-ertic-ambiguity/1777848513707013/
+Pythia, the name given to all of the female Oracles (who gave up their personal names after they had been chosen) was famous for her ambiguity in her spoken ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-"Someone put an AI brain on Bitcoin. Meet BROKESTEIN. ...
-https://x.com/javif4_/status/2134903497531204089
-Conversation ; @tetsuoai. tetsuo · @tetsuoai · 5m. Wonderful! ; @Ivanrich688. IVAN NGUYEN · @Ivanrich688 · 3m. Send @KLAUDIAclub ; @VoiceOfPythia · Pythia.tgn · @ ...
+Walk away when respect isn't served
+https://www.youtube.com/shorts/Rp7VpvViS2g
+... PYTHIA TAROT - https://amzn.to/3TO54u2 LUCKY JOURNEY TAROT - https://amzn.to/48C7MXA FANTOME TAROT DECK - https://amzn.to/3NOBFft THE CUTE GHOST TAROT ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Malone v Commissioner of Police of the… [1979] 2 All ER ...
-https://reports.zalari.co.zw/cases/1979-2-all-er-620-malone-v-commissioner-of-police-of-the-metropolis-no-2--en-16795
-Third Chandris Shipping Corporation and others v Unimarine SA The Pythia, The Angelic Wings, The Genie. [1979] 2 All ER 972 · Termarea SRL v Rederiaktiebolaget ...
+Belarus studio pythia dildo. Hottie From Belarus With Dildo
+https://bsrrgzoqxiys.bar/pabjnudxtxyguocucxemvjbmlnlnvyd
+Pythia dildo anal - evexxx.me. Belarus Studio Pythia - Spankbang. Stunning18 Pythia I - Pythia - The Best Moments Lived - 63 Photos - Sep. Leave a Comment.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Measuring and Fixing False Positives in Interpretability
-https://openreview.net/attachment?id=obqyrKfUXH&name=pdf
-They applied it with 20 reinitialisations to BERT sentiment and part-of-speech probes and to a world-model probe on Pythia. Two concurrent works show that ...
+no drag race winners were harmed in the making of this video ...
+https://www.tiktok.com/@thedragseries/video/7721873055252892934
+Pythia driving in alien drag — photoshoot at Frederic Bak Park Pythia, the RuPaul's Drag Race standout who impressed across three different seasons, brought ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-MOH's Drag Race Season 7 Moment: Not Destroying ...
-https://www.facebook.com/chaosonheels/videos/moh-doesnt-want-to-destroy-anyones-dreams-canadasdragrace-rupaulsdragrace-dragra/1196828209405532/
-This is a fan-edited compilation celebrating Canadian drag performer Pythia from RuPaul's Drag Race / Canada's Drag Race, posted August 2026. The video ...
+Fontainebleau Las Vegas: The $3.7 Billion Tower That Sat ...
+https://www.facebook.com/everythinglasvegasnevada/posts/fontainebleau-las-vegas-the-37-billion-dollar-tower-that-sat-empty-for-14-years/122127270675368746/
+Yanna Pythia and 3.7K others. 3.7K reactions ·. 536 comments. ·. 253 shares. The video is a narrated overview of the Fontainebleau Las Vegas hotel, presented as ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-KHL and European Hockey Predictions | 21 Dec
-https://www.youtube.com/shorts/D0y03Fe_-A0
-... Pythia, a statistical model, published before the start. Times are CET. Full model breakdown for every game, free: https://pythiahockey.net Statistical ...
+dreieckig – Schreibung, Definition, Bedeutung, Etymologie ...
+https://www.dwds.de/wb/dreieckig
+Jh.), mhd. drīvuoʒ, Übersetzung von lat. tripūs, griech. trípūs (τρίπους) 'dreifüßiges Geschirr, dreifüßiger Stuhl der Pythia, der das Orakel verkündenden ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Secret Rule | London gigs & tickets | What's Going On
-https://whatsgoingon.london/artists/secret-rule
-Pythia ·. Meteora ·. Alexandria. The best of London, every Thursday. One short email with the weekend's best events. No account needed, unsubscribe ...
+Diplo Blue/Bronze - Vestito - World of Warcraft
+https://www.wowhead.com/forever/it/outfit=544196/diplo-blue-bronze
+Pythia · Punteggio: 2. Transmo pretre (For the alliance) 2 · Punteggio: 2 · Anchorite of the Light · Punteggio: 2. nightmare · Punteggio: 2 · healing with fire.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Horse Racing Today: Musselburgh, Taunton & Huntingdon ...
-https://www.youtube.com/shorts/9jyFnvqgMuk
-Horse Racing Today, Monday 21 December 2026: the Pythia model's predictions for Handicap Hurdle (2m 4f) & Mares' Handicap Chase (2m 7f) and the best of ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Twists We Haven't Seen Yet? : r/rupaulsdragrace
-https://www.reddit.com/r/rupaulsdragrace/comments/1yq3yqa/twists_we_havent_seen_yet/
-Jackie Cox the pork chop, and then Pythia right after, was a gag. I mean it was objectively correct based on performance, but I was certain that both would ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Look Out, Bears - Santa Is Coming To Town
-https://seekingalpha.com/article/4979412-look-out-bears-santa-is-coming-to-town
+SouthState Bank gets Outperform rating; First Citizens ...
+https://seekingalpha.com/news/4685410-southstate-bank-gets-outperform-rating-first-citizens-rated-in-line-at-evercore-isi?feed_item_type=news
 Pythia Research profile picture. Celestica: The Selloff Overlooks Its Explosive 2027 Earnings Potential. Bay Area Ideas profile picture. Micron: Sorry Bears ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-The Blood of Dawnwalker - recenzja i opinia o grze [PS5 ...
-https://www.ppe.pl/recenzje/424361/the-blood-of-dawnwalker-recenzja-gry-tworcy-wiedzmina-rozpoczynaja-nowy-swiat.html
-Nowe uniwersum, otwarty świat, rozbudowana historia, wybory, konsekwencje, wampiry i mnóstwo systemów mających reagować na poczynania gracza – Rebel Wolves nie ...
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
-Χριστουγεννιάτικο Τουρνουά Catchball στην Ελευθερούπολη
-https://www.proininews.gr/christougenniatiko-tournoua-catchball-stin-eleftheroupoli/
-Στο ΔΑΚ Ελευθερούπολης φιλοξενήθηκε την Κυριακή που μας πέρασε ένα πολύ όμορφο Χριστουγεννιάτικο Τουρνουά Catchball. Το διοργάνωσε η Pythia Paggaiou ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Ze transit bolts
-https://www.tiktok.com/@irish_man_in_germany/video/7721422313064860961
-.Pythia. Im honestly jealous. 14h agoReply. 1. M. You're waiting two years to give him a multitool? I repaired my first washing machine when I was just 4 months ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-오늘진자 많은 퍼리물을 봣는데
-https://orbi.kr/00081195316
-1분 전. pythia [1491159]. 와정말알고싶던정보였어요. 좋아요 0 답글 달기 신고. 1분 전. 분연 [1115612]. 감사하면 개추. 좋아요 1 답글 달기 신고. 1분 전. ~~}{~~ ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Pythia Name Meaning, Origin & Popularity
-https://nameberry.com/name/pythia
-Pythia means "to decay, to rot" in Greek. See its history, nicknames, famous Pythias, and similar names.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 Pythia the dog needs a home for the holidays
@@ -1091,9 +1016,9 @@ https://www.legalpythia.com/pricing
 Fixed prices for AI and SaaS development: written action plan £195, AI fraud detection pilot £750, AI features from £3500 and SaaS MVP builds from £8000.
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-You: I can read strangers better than my own family. Pythia
-https://www.instagram.com/p/DhJNaNOjkim/
-Pythia: With family you read the history, not the moment. Go back to baseline. What is different today? Talk it through with Pythia, the guide inside the app.
+MARAN PYTHIA (IMO 9402902), Crude Oil Tanker
+https://www.marinetraffic.com/en/ais/details/ships/shipid:213980/mmsi:240893000/imo:9402902/vessel:MARAN%20PYTHIA
+MARAN PYTHIA (IMO: 9402902) is a Crude Oil Tanker and is sailing under the flag of Greece. Her length overall (LOA) is 274 meters and her width is 48.04 meters.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 Page 6 | Pythia Research's Analysis
@@ -1111,29 +1036,9 @@ https://www.facebook.com/kendallgenderdrag/videos/video-is-now-live-its-been-fiv
 It's been five years since Icesis Couture, Pythia & Kendall Gender made it to the top three of Canada's Drag Race Season 2! Its time for a kiki! We take a look ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Drag Crave on X: "Kendall Gender, Icesis Couture & Pythia ...
+Drag Crave on X: "Kendall Gender, Icesis Couture & ...
 https://x.com/Drag_Crave/status/2134203050965307580
 Kendall Gender, Icesis Couture & Pythia look fantastic in updated versions of their Promo looks for Canada's Drag Race season 2.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-The Pythia - Assassin's Creed: Odyssey - Part 9
-https://www.youtube.com/watch?v=1c1Zrvgh150
-Hello wonderful people! We are meeting the Pythia and she has some interesting information for us. There is also fighting, stealth and my clumsiness ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Pythia
-https://www.youtube.com/@46xrraaaa22/shorts
-Share your videos with friends, family, and the world.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Ask Pythia
-https://kotaku.com/games/ask-pythia/gallery/2
-News, Reviews, Release Date, Trailers, Gameplay and more for Ask Pythia.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Legal - Pythia | Glasgow
-https://www.facebook.com/100043184078543/?locale=en_GB
-Legal - Pythia. We want to revolutionize the legal world. Our products are simple and user-friendly. We are customer-centric.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 Pythia ImageMap Server - Strabo Geo
@@ -1141,14 +1046,19 @@ https://strabogeo.com/pythia.html
 Pythia draws layers too dense for any browser on the server, in your exact symbology, and hands over to live vectors as you zoom in.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-1 PYTHIA to BNB - PYTHIA to Binance Coin Live Exchange ...
-https://www.bleap.finance/converter/pythia-to-bnb
-Why Convert PYTHIA to BNB with Bleap · Zero trading fees. Swap PYTHIA for Binance Coin, and 2000+ other tokens, without a trading fee. · Self-custodial MPC wallet.
+Pythia's Emotional Goodbye on RuPaul's Drag Race GIF
+https://klipy.com/gifs/goodbye-pythia
+View and share Pythia's Emotional Goodbye on RuPaul's Drag Race GIF on KLIPY. Discover related GIFs, memes, stickers and clips.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-MARAN PYTHIA, IMO 9402902: dados e modelo 3D
-https://www.sealagom.com/pt/vessels/9402902/
-MARAN PYTHIA (IMO 9402902): Tanker, bandeira Grécia. Indicativo de chamada, tamanho e tipo por AIS com suas fontes, e um modelo 3D ao vivo do navio.
+Vegan Dishes of Aegean Islands
+https://www.tasteatlas.com/aegean-islands/vegan
+What's the best vegan dish in Aegean Islands? Explore 3 best rated vegan dishes, authentic restaurants and food festivals.
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
+Pythia Cap: Partially Conductive (@PythiaR) ...
+https://x.com/PythiaR/status/2133995141124046921
+ANT basically a double in a month, they shoulda priced it higher!
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 UPS Remote Status Panel installation guide
@@ -1156,64 +1066,59 @@ https://www.pythiatech.com/downloads/PTECH_Guide_CS0-RSP-UPS.pdf
 The UPS Remote Status Panel (CS0-RSP-UPS) shows the state of a UPS where people will see and hear it: a NOC, a help desk or an operations room.
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-I keep hiring people who interview great and fade fast. Pythia
-https://www.instagram.com/p/DhBfAfeD2Vw/
-Pythia: Write down what impressed you before you check references. Then grade it at ninety days. Your pattern will show itself. Talk it through with Pythia, the ...
+Pythia's Post
+https://www.linkedin.com/posts/pythia-metrics_meet-pythias-cto-lp-who-makes-sure-that-activity-7539771230925631488-VVgp
+What is your role at Pythia? I'm the CTO, so I currently take care of everything tech related. Website, security, data analysis… I also run our social media ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Pythia's Emotional Goodbye on RuPaul's Drag Race GIF
-https://klipy.com/gifs/goodbye-pythia
-View and share Pythia's Emotional Goodbye on RuPaul's Drag Race GIF on KLIPY. Discover related GIFs, memes, stickers and clips.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-PYTHIA/EURkurs in Realtime | Realtimekurs PYTHIA/EUR
-https://www.finanzen.ch/devisen/realtimekurs/pythia-euro-kurs
-Hier finden Sie den PYTHIA/EUR (Indikation) in Realtime und einen PYTHIA/EUR (Indikation) Realtime Push-Chart. ... Pythia - Euro PYTHIA - EUR. 0.0001. EUR. 0.0000.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Models
-https://huggingface.co/models?other=gpt-neox&p=7&sort=trending
-Explore machine learning models.
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
-Tristan Gill's Post
-https://www.linkedin.com/posts/tristan-gill-55019b4_has-ai-changed-the-course-of-drug-development-activity-7539724657847963648-59uB
-One of Pythia BioSciences's Scientific Advisory Board members Ming "Tommy" Tang recently published an insightful and scientifically grounded article ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Pytheion | Atlas of the Ancient World
-https://www.ancient-origins.net/ancient-sites/pytheion
-Pytheion, also known as Pythia Therma, was a town in ancient Bithynia located near modern Yalova Kap in Anatolia, Turkey. The settlement gained prominence ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Canada's Drag Race Season 2 5th Anniversary Reunion with ...
-https://www.facebook.com/kendallgenderdrag/videos/today-marks-5-years-of-canadas-drag-race-season-2-tomorrow-december-17th-at-4pm/2406244190144301/
-Three drag queens from Canada's Drag Race — identified on-screen as Kendall Gender, Pythia, and Icesis Couture — reunite five years after their season in...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Art Pythia Boutique, Δελφοί (ενημερωμένες τιμές για το 2027)
-https://www.booking.com/hotel/gr/art-pythia-boutique.el.html
-Το Art Pythia Boutique απέχει 1 χλμ από το σημείο ενδιαφέροντος Αρχαιολογικό Μουσείο Δελφών στους Δελφούς. Προσφέρει καταλύματα 3 αστέρων και έχει κοινόχρηστο ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Returns & Exchanges
-https://www.mareinewyork.com/pages/returns?srsltid=AY6E963U6eccnVjQHaAkDXp9bbM9BwyFu87R5KRWfJCoUU28Cm2PR5ap
-Learn about Marei New York's 7-day return policy for ready-to-ship fine jewelry, final sale items, exchanges, insured return shipping, and refunds.
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
-Blue Project [Tre, TBSE, Resonecho, Neolithe, Rosaline, ...
-https://www.glamourdresser.com/mods/blue-project-tre-tbse-resonecho-neolithe-rosaline-muse-pythia-dionys-yab-rue-lavabod
-Made for the following body types: Bibo+ Tre, Dionys, LaRue, LavaBod, Muse+, Neobelly, NeoLithe, Pythia, Rosaline, Rue+, TBSE Andor, TBSE Echo, TBSE X, The ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Vegan Dishes of Aegean Islands
-https://www.tasteatlas.com/aegean-islands/vegan
-Dodecanese. n/a (2 vegan dishes). Must try Pitaroudia 3.7, Pythia n/a ...
+Pythia X Coil Invites: djfix & Jek (US), Ingo, Jayde Isabel ...
+https://www.linesapp.co/event/pythia-x-coil-invites-djfix-and-jek-us-ingo-jayde-isabel-mademoisel-uk-2027-01-15-coil-melbourne
+Pythia awakens from her dreaming, inviting you into our third edition. Joining with Coil, we gather for a night of carefully curated sounds, unfolding on a ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 Pythia Cap: Partially Conductive on X
 https://x.com/PythiaR/status/2133657375471243435
-Conversation · @PythiaR. Pythia Cap: Partially Conductive · @PythiaR. It's kind of fun not having any tracking error ngl. 8:15 PM · Dec 17, 2026 6,714. Views · @ ...
+Pythia Cap: Partially Conductive on X: "It's kind of fun not having any tracking error ngl". Conversation. @PythiaR. Pythia Cap: Partially Conductive · @PythiaR.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Ask Pythia中文版下载_汉化_攻略
+https://ku.gamersky.com/2026/ask-pythia/
+Ask Pythia is a magical 1990s desktop simulator set amongst the buzz of tech optimism and cool witchcraft. Answer emails with the correct advice, ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Page 2 | Pythia Research's Analysis
+https://seekingalpha.com/author/pythia-research/analysis?page=2&ticker=lite
+Pythia Research · Analysis · Follow us · Download our app · Account · Subscriptions · Investing Groups · Learn · Stock Analysis.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Tristan Gill's Post
+https://www.linkedin.com/posts/tristan-gill-55019b4_has-ai-changed-the-course-of-drug-development-activity-7539724657847963648-59uB
+... Pythia's core value of high-quality data. If you want to solve the data bottleneck in your own AI workflows, message me to explore how the Pythia MCP brings ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Перевод песен Pythia, тексты песен. ...
+https://www.amalgama-lab.com/songs/p/pythia/
+Лингво-лаборатория Амальгама: перевод текста песни группы Pythia.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Pythia
+https://www.youtube.com/@46xrraaaa22/shorts
+Pythia. Home. Shorts. Library. Pythia.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+暗黑神秘，神秘召唤！爵士编舞《Pythia》练习室版(2024) | Plot
+https://www.iq.com/wiki/en_us/album/%E6%9A%97%E9%BB%91%E7%A5%9E%E7%A7%98-%E7%A5%9E%E7%A7%98%E5%8F%AC%E5%94%A4-%E7%88%B5%E5%A3%AB%E7%BC%96%E8%88%9E%E3%80%8Apythia%E3%80%8B%E7%BB%83%E4%B9%A0%E5%AE%A4%E7%89%88-2024-15t7v9wqz3k
+Rated 13+, Distributed on iQIYI International (iq.com), Supports 4K resolution. 暗黑神秘，神秘召唤！爵士编舞《Pythia》练习室版. Play Now ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Legal - Pythia | Glasgow
+https://www.facebook.com/100043184078543/?locale=en_GB
+Legal - Pythia, Glasgow. 187 followers. We want to revolutionize the legal world. Our products are simple and user-friendly. We are customer-centric....
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Paolo Perfeccion in Almost Iris Van Herpen Gown on Canada's ...
+https://www.facebook.com/ebiznews/videos/hunty-wearing-a-traditional-ijbolistani-attire-made-on-site-and-almost-out-of-pa/42069038186028459/
+"Pythia Made ALL Outfits Herself" #dragrace... Jul 9, 2026 · 419K views. Pythia's Handmade Drag Race Outfit Stuns With Peacock Details.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 Pythia X Coil Invites: djfix & Jek (US), Ingo, Jayde Isabel ...
@@ -1221,49 +1126,9 @@ https://technobeatscloud.com/en/events/event/pythia-x-invites-djfix-jek-us-ingo-
 Pythia X Coil Invites: djfix & Jek (US), Ingo, Jayde Isabel, Mademoisel (UK) at Coil (Melbourne) on 15 January 2027. Times: 20:00-03:00. With djfix, Jek.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Operating review | Pythia
-https://tellpythia.com/margin/
-In ten working days, Pythia tells a founder-led firm what it really keeps once the founders are paid, why, and which three decisions change the number.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
 Игры компании Pythia Games
 https://stopgame.ru/company/83945
 Мы используем файлы cookie и метрические программы (Яндекс Метрика, LiveInternet, Google Marketing Platform) для сбора технических данных посетителей сайта с ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-"Icesis Couture, Pythia & Kendall Gender stun in a new video ...
-https://x.com/Drag_Crave/status/2133427359273353648
-Icesis Couture, Pythia & Kendall Gender stun in a new video celebrating five years since the premiere of Canada's Drag Race season 2.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Quick Relief, a free listening gift - PYTHIA
-https://pythiaoracle.com/quick-relief?p=morning-lift
-Six free listening sessions from PYTHIA: unwind, quiet mind, wind down for sleep, morning lift, neck and shoulders, lower back. No account, no payment, ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-A Appendix - GitHub
-https://raw.githubusercontent.com/mlresearch/v322/main/assets/lopez-cardona26a/lopez-cardona26a-supp.pdf
-... Pythia [68], LLaMA 3 [37],. Gemma [69], Baichuan2 [70], DeepSeek-R1 [71], GLM [72], Qwen2.5 [73], Mistral [74],. BERT [35] (monolingual and muntilingual), XLM ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-MARAN PYTHIA, IMO 9402902: 제원과 3D 모델
-https://www.sealagom.com/ko/vessels/9402902/
-MARAN PYTHIA(IMO 9402902): Tanker, 선적국 그리스. AIS에서 얻은 호출부호, 크기, 종류와 그 출처, 그리고 이 선박의 실시간 3D 모델.
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Icesis Couture, Pythia & Kendall Gender | Canada's Drag Race ...
-https://www.youtube.com/watch?v=mOGPDlPgbkw
-It's been five years since Icesis Couture, Pythia & Kendall Gender made it to the top three of Canada's Drag Race Season 2! Its time for a kiki!
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Notes: Heracles and Homeric heroes
-https://www.studocu.com/en-ca/recording/notes-heracles-and-homeric-heroes/01a17997-a1ef-7113-a26d-45cf2ab821a8
-Introduction to Achilles: genealogy (Thetis and Peleus), the prophecy about Thetis' son, his Myrmidons and Pythia, Achilles' centrality in the Iliad, surviving ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-30 results
-https://www.ernster.com/en/search-results?bpmquery=W%3A%22CGN010010%22
-... Caretaker 03 · The Real Musashi: The Manga Edition · Pythia the Last Oracle Issue #2 · Bloodrik · Tell Me About My Father · Fruits of the Gods · The Mighty ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 1 PYTHIA to TRX - PYTHIA to Tron Live Exchange Rate
@@ -1271,24 +1136,74 @@ https://www.bleap.finance/converter/pythia-to-trx
 Check the live rate for 1 PYTHIA to TRX. Convert PYTHIA to Tron with Bleap, see how much TRX you'll get, and trade with zero fees in the app.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Past - Adoptable Pet
-https://www.petfinder.com/dog/past-b785f17a-cb79-46e1-8ef5-4cfea7a697b8/nd/grand-forks/circle-of-friends-animal-shelter-nd04/details/
-Pythia, Adoptable, Young Female Siberian Husky. Pythia. Female, Young. Add Pythia to your favorites. Stark - Reservation Only, Adoptable, Young Male Dalmatian ...
+"Icesis Couture, Pythia & Kendall Gender stun in a new video ...
+https://x.com/Drag_Crave/status/2133427359273353648
+Icesis Couture, Pythia & Kendall Gender stun in a new video celebrating five years since the premiere of Canada's Drag Race season 2.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-You: He was friendly, so why do I not trust him? Pythia
-https://www.instagram.com/p/DhGomp-jtw5/
-Pythia: Friendly is a style. Trust needs consistency. What did he do that did not match what he said? Talk it through with Pythia, the guide inside the app.
+Pythia zeigt dir den Seniorentreff im Internet
+https://seniorentreff.ai/pythia/rundgang/
+Gleich beginnt Pythia von selbst mit dem Rundgang. Alles, was sie sagt, steht auch hier. Pythia deine Fragen stellen → Den Rundgang weitersagen. ▷ Rundgang ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Beyond the glass lies a world of Tieksmas wonder. Step inside ...
-https://www.facebook.com/Tieks/posts/beyond-the-glass-lies-a-world-of-tieksmas-wonder-step-inside-the-tieksmas-chalet/1621255570047212/
-11/30 at 11:59pm PST) Enter for a chance to win the first-ever pair of Pythia Tieks. Discover Ourania's Muse, the celestial Muse Board creation ...
+Quick Relief, a free listening gift - PYTHIA
+https://pythiaoracle.com/quick-relief?p=morning-lift
+Six free listening sessions from PYTHIA: unwind, quiet mind, wind down for sleep, morning lift, neck and shoulders, lower back. No account, no payment, ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Icesis Couture, Pythia & Kendall Gender stun in a new ...
+MARAN PYTHIA, IMO 9402902: 제원과 3D 모델
+https://www.sealagom.com/ko/vessels/9402902/
+MARAN PYTHIA(IMO 9402902): Tanker, 선적국 그리스. AIS에서 얻은 호출부호, 크기, 종류와 그 출처, 그리고 이 선박의 실시간 3D 모델.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+pythia Articles Page
+https://www.gurufocus.com/user/1331346?tab=articles
+pythia hasn't published any articles yet. Research Tools. All-In-One Screener Stock Ideas Stock List Guru List Guru Real-Time Picks Insider List Insider ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+#LostLegacy #OracleOfDelphi #AncientGreece #Pythia ...
+https://www.tiktok.com/@murshidwrites512/video/7721440883488443679
+The Pythia were a GROUP of priestesses all ordained in the ways of the oracle, and each knew the lifespan of the current oracle was never that long. It was ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Notes: Heracles and Homeric heroes
+https://www.studocu.com/en-ca/recording/notes-heracles-and-homeric-heroes/01a17997-a1ef-7113-a26d-45cf2ab821a8
+Introduction to Achilles: genealogy (Thetis and Peleus), the prophecy about Thetis' son, his Myrmidons and Pythia, Achilles' centrality in the Iliad, surviving ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+2023 Biotech Startups: 490 Companies Founded in 2023
+https://biopharmguy.com/links/company-by-location-2023.php
+Pythia Biosciences Profile, CA - Carlsbad, Multi-omics Analysis Software & Services. ROSE Diagnostics Profile, CA - Carlsbad, Biopsy Suite. NeuroQure Profile ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Pythia Embodied: Eventos y Presentaciones - Vamos
+https://www.vamoseventos.com/artista/pythia-embodied
+Pythia Embodied sin próximas fechas confirmadas por ahora. 1 evento registrado. Ciudades recientes: Seattle. Consulta su historial de presentaciones y ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Icesis Couture, Pythia & Kendall Gender stun in a new video ...
 https://x.com/Drag_Crave/status/2133427359273353648/video/1
 Icesis Couture, Pythia & Kendall Gender stun in a new video celebrating five years since the premiere of Canada's Drag Race season 2.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Page 10 | Pythia Research's Analysis
+https://seekingalpha.com/author/pythia-research/analysis?page=10
+Page 10 | Seeking Alpha stock analysis and news is written by leading experts around the world. Read stock research and investment insights by Pythia ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+Playlist Cursed Necklace Series created by @argivepriestess
+https://www.tiktok.com/@argivepriestess/playlist/Cursed%20Necklace%20Series-7079280396524981035
+Reply to @callmebanna If only the Pythia had told him about the curse, but she ...
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+PYTHIA (PYTHIA) Live Price Chart
+https://bitscreener.com/coins/pythia/chart
+PYTHIA (PYTHIA) Live Price Chart ; SMA 20 · 0.0001 ; SMA 50 · 0.0001 ; SMA 200 · 0.0069.
+Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
+
+pythia
+https://www.rvarchive.com/personal_information?user_id=2127
+pythia. Profile Favorite Transcripts RV Resources. Profile. Profile Header. Biography. Social Media. Contact Links. Save Changes Cancel. No Profile Information.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 432 Pythia & TYC 5671−00185−1
@@ -1296,49 +1211,14 @@ https://www.bedekkingen.vvs.be/predictions/asteroids2027/PDF/A27_04075.pdf
 432 Pythia & TYC 5671−00185−1. 2027 apr 30 5h59.5m U.T.. Planet: Star: Source cat. DR3. V. mag. = 11.80. Diam. = 48.6 km = 0.06" α = 17h32m10.204s δ = −14°14 ...
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-Human Data Science Cloud
-https://www.iqvia.com/solutions/human-data-science-cloud
-Cloud 3.0 marks the beginning of Artificial Intelligence (AI) cloud orchestration. Commercial-grade AI requires AI algorithms, domain subject matter expertise ...
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
-Pythia: Tell your dream, read the meaning | BBS Labs
-https://bbslabs.app/en/pythia/
-Pythia. Tell your dream, read the meaning. Type it or say it when you wake. AI reads your own details, and your journal shows the symbols that return.
+Pythia (2021) by Chuck Sperry - For Sale
+https://www.artsy.net/artwork/chuck-sperry-pythia-3
+Available for sale from Rowang Gallery, Chuck Sperry, Pythia (2021), 7 colors on Cream Paper, 22 × 30 in.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
-The Oracle Project
-https://tumthinktank.de/project/the-oracle-project/
-Pythia, a hide-and-seek oracle. GAME. In each round the oracle takes a random seed, picks four works (a poem, a piece of music, a picture and an equation) and ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Off-Off-Broadway Theatre Shows Search — Page 6
-https://www.broadwayworld.com/off-off-broadway/regionalshows/?page=11&startdate=2021-02-24
-Many years after the events of the myth, the figures from the story of Orpheus and Eurydice recount their stories separately to the oracle Pythia. New Play ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Awesome - Feed - S.DUN.IM
-https://s.dun.im/space/awesome/post/pythia-de-ming-yu-gu-xi-la-de-er-fei-shen-miao-de-a-bo-luo-nu-ji-si-shen-yu-zhe-shi-yi-ge-kai-yuan-de-quan-qiu-shi-shi
-Pythia（得名于古希腊德尔斐神庙的阿波罗女祭司/神谕者）是一个开源的全球实时情报采集与未来事件预测引擎。 Pythia 就像是一个安装在您的个人电脑上的“数字水晶球”或 ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-The priestess whose riddle saved Athens at sea Photo ...
-https://www.facebook.com/ancientapage/videos/the-priestess-whose-riddle-saved-athens-at-sea-photo-helen-simonsson-wikimedia-c/1061168473672054/
-Overlaid text narrates the history: the Pythia breathed 'sweet vapour' from a crack, priests interpreted her trance utterances into verse for kings and generals ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Politique de confidentialité - Pythia
-https://pythiametrics.ca/privacy/
-Pythia Metrics Inc. ("Pythia", "nous", "nous" ou "notre") exploite une plateforme Web qui évalue les traits de personnalité à des fins de recrutement, de ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Meet Pythia's CTO: LP, who makes sure that your interview ...
-https://www.instagram.com/p/DhGfBBViqET/
-... Pythia? I'm the CTO, so I currently take care of everything tech related. Website, security, data analysis… I also run our social media platforms. 4. How ...
-Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
-
-Coil Invites: Andy Garvey, Jayde Isabel, Curious (Live) - NYE
-https://gather.rsvp/cnkveym
-The night entails sets from Jayde Isabel from Pythia, Live electronics from Curious, with a recent performance at Bloom 78 and Drew and Vuks for and vinyl only ...
+Pythia OracleRot
+https://www.facebook.com/p/Pythia-OracleRot-61597575038396/
+Log in. Cover photo of Pythia. Profile photo of Pythia. Pythia OracleRot. Aberdeen, WA. Lives in Aberdeen, Washington. Married. Photos.
 Einordnung: Kein ausreichender Beleg für das EleutherAI-Modell im Suchauszug
 
 Towards Coherent Mechanistic Interpretability through ...
@@ -1351,19 +1231,9 @@ https://x.com/BretKerr/status/2133828146851979774
 Switch off one unit in a small language model and it forgets which noun its verb agrees with. That 2019 result (Lakretz et al., NAACL) is where this ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-We can see every number inside an AI model. ...
-https://www.instagram.com/reel/DhKqNZhTTBC/
-We can see every number inside an AI model. We just can't read them. Mechanistic interpretability is the work of turning those numbers into mechanisms ...
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
-How to study a model's first steps without training it again
-https://inferwars.com/story/how-to-study-a-models-first-steps-without-training-it-again/
-When did a language model first prefer a grammatical sentence to a scrambled version? A final download can tell you which sentence it prefers today. To pinpoint ...
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
-Cryptography and Security
-https://papers.cool/arxiv/cs.CR
-Large Language Model (LLM)-based Automated Penetration Testing (AutoPT) is growing rapidly, but its progress cannot be assessed: frameworks are ...
+Can a frontier AI model also be open-weight? Yes. One ...
+https://www.instagram.com/reel/DhPF5IEhrp4/
+Two AI models can be faster than one. Sounds counterintuitive, right? Welcome to another episode of Deep Tech! Instead of making a large language model ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
 Guilhem Fouilhé - Guilhem Fouilhé
@@ -1371,14 +1241,29 @@ https://gfouilhe.github.io/
 My doctoral work combined symbolic planning with language-model agents and user studies to investigate interactive explanations. Exploring Plan Space ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
+Plato's Key: The Shared Geometry of Language Models
+https://hazyresearch.stanford.edu/platos-key/
+Communicating activations between language model agents. In. Proceedings of the 42nd International Conference on Machine Learning, volume 267 of Proceedings ...
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
+Findings of the Association for Computational Linguistics
+https://aclanthology.org/volumes/2026.findings-aacl/
+Activation Residual Hessian Quantization for Low-Bit Large Language Model Inference ... Analyzing pretraining checkpoints of 6 models across 3 architecture ...
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
 The Next Transformer Moment May Already Be Taking ... - JIN
 https://jinlow.medium.com/the-next-transformer-moment-may-already-be-taking-shape-it-doesnt-look-like-one-idea-yet-b25536239d14
 A December 2026 study, Edits Without Abilities, tested weight-space programming on a small vision-language model. It found that an agent could improve ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-Where Does the Alignment Lie?What Language Models ...
-https://arxiv.org/abs/2612.28320
-Geiger, M. Geva, J. Hoogland, D. Murfet, and T. McGrath (2025) Open Problems in Mechanistic Interpretability.
+Just The Next Token
+https://www.youtube.com/watch?v=3aFYO6TG-WQ
+How does an AI like ChatGPT or Claude write a sentence? One token at a time. This song follows a prompt all the way through a language model, ...
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
+Cassotis IME for macOS - a native InputMethodKit/AppKit ...
+https://github.com/shenmin/cassotis-ime-mac
+Candidate ranking runs entirely on the local CPU, powered by an in-house character-level language model. There are no ads, bundled programs, or cloud ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
 Vani Kanjirangat
@@ -1386,14 +1271,9 @@ https://aclanthology.org/people/vani-kanjirangat/
 Improving the fairness of a language model is a goal that applies at every level of the model. In this paper, we evaluate a method targeting a foundational ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-LLM 理论进展论文｜AIGCage - AI生成时代
-https://www.aigcage.com/papers/llm-theory
-Large language model (LLM) generated text is increasingly difficult to distinguish from human writing. However, many existing text watermarking schemes remain ...
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
-Global LLM Download Leaderboard
-https://huggingface.co/spaces/VIDraft/global-llm-leaderboard
-rinna/japanese-gpt-neox-small. Base200Mmit. 549,072, 5,925,054, 20222022-08-31. 275, 🏳️, peasantsmith, peasantsmith/Hy4-Flash-Maya-GGUF. QuantizedGGUFother.
+LM Evaluation Harness Tutorial: Benchmark LLMs With lm- ...
+https://freakyjolly.com/lm-evaluation-harness-tutorial/
+The harness is a Python framework from EleutherAI that tests language models on standard academic benchmarks. It is the backend that powered the Hugging Face ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
 Google launches Gemini Helium for high-volume agents
@@ -1401,29 +1281,14 @@ https://x.com/AnotherCodingX/status/2134242663599939997
 Google DeepMind mechanistic interpretability lead Neel Nanda resigned to join independent evaluator METR, warning of an "AI Chernobyl" risk and estimating 6 ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-How does a language model use context? | Fu Li
-https://leoustc.com/research-attention-dynamics/
-I am using AI assistants as scientific tools to investigate a question I find fascinating: how does a large language model use context as it generates tokens?
+Team replaces llm matrix multiplication with basic arithmetic
+https://www.facebook.com/tomshardware/posts/the-team-removed-matrix-multiplication-from-llm-processing-and-replaced-it-with/1596054359225643/
+Developing Hardware Accelerators for Lightweight Operations Our research demonstrates that it's possible to significantly reduce Large Language Model complexity ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-Daily arXiv AI summarization powered by arXivSub
-https://github.com/arxivsub/arXivSub_daily_arxiv
-101. Characterizing Communication in Distributed Large Language Model Inference. arXiv ID: 2612.27520 | PDF. 作者: Jason Miller [一作] (University of Oxford), ...
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
-Can language models sample from nearby versions of ...
-https://www.instagram.com/reel/DhEf6dUP61H/
-Can a language model generate text faster without changing its output distribution? In a 2022 Google paper, researchers let a small fast model guess several ...
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
-Measuring AI Text in Training Data Without a Detector
-https://arxiv.org/abs/2612.28223v1
-A language model predicts texts it has seen during training better than other texts. This is the basis of training data extraction (Carlini et al., 2021) ...
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
-Keyvan Hosseini – Besucht Bergische Universität Wuppertal
-https://de.linkedin.com/in/keyvan-hosseini-891aa8450
-Besucht Bergische Universität Wuppertal · Berufserfahrung: Migrahelf · Ausbildung: Bergische Universität Wuppertal · Standort: 42275 · Sehen Sie sich das ...
+Where Does the Alignment Lie?What Language Models ...
+https://arxiv.org/abs/2612.28320
+McGrath (2025) Open Problems in Mechanistic Interpretability. arXiv (en). Note: arXiv:2501.16496 [cs.LG] External Links: ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
 Try caldrix.js
@@ -1431,9 +1296,24 @@ https://caldrix.ai/try
 A language model, running in this tab. caldrix.js downloads the model you pick once, keeps it in this browser's cache, and runs it in a worker on WebGPU or ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-A rotation on 11% of words lets a text-only model flip ...
-https://www.instagram.com/reel/DhJsTGHhg6Q/
-Pretraining an encoder offered no clear gain, and capacity placed early inside the language model backbone matched separate encoders while running faster.
+Keyvan Hosseini – Besucht Bergische Universität Wuppertal
+https://de.linkedin.com/in/keyvan-hosseini-891aa8450
+Besucht Bergische Universität Wuppertal · Berufserfahrung: Migrahelf · Ausbildung: Bergische Universität Wuppertal · Standort: 42275 · Sehen Sie sich das ...
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
+Eight experts. Two of them answer. That is the whole trick. ...
+https://www.instagram.com/reel8/reel/DhDB0gtRGN_/
+INSIDE AI | ONE TOKEN THROUGH A 10T MoE SYSTEM December 2, 2026 | Nate Crosnoe | CROZ.AI What if a language model had 10 trillion parameters but used only a ...
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
+How KV Cache Eviction and Compression for Long-Context ...
+https://aiinferenceandoptimizations.substack.com/p/important-ai-inference-project-43
+A language model reads text as tokens and predicts the next token, one at a time. Attention. For each token, each attention head compares a query with the ...
+Einordnung: Pythia-Bezug im Suchauszug nicht belegt
+
+Rodi M. – Dortmund, Nordrhein-Westfalen, Deutschland
+https://de.linkedin.com/in/rodi-m-782577168
+Ort: Dortmund · 175 Kontakte auf LinkedIn. Sehen Sie sich das Profil von Rodi M. Rodi M. auf LinkedIn, einer professionellen Community mit mehr als 1 ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
 The Oracle - LiTiPaJa - Veilora
@@ -1446,82 +1326,37 @@ https://x.com/kirillacharya/reposts
 MAttr is #1 on the Mechanistic Interpretability Benchmark by a wide margin (2.9× the runner up). ... language-model training. Diagonal optimizers ignore ...
 Einordnung: Pythia-Bezug im Suchauszug nicht belegt
 
-Can a verifier look strong without reading reasoning? This ...
-https://www.instagram.com/reel/DhHzShQvTVA/
-Video by Nexbit Art on December 13, 2026. May be an image of text. C-Vis proposes autonomous curriculum synthesis for vision-language model self-evolution. It ...
-Einordnung: Pythia-Bezug im Suchauszug nicht belegt
-
 
 ## Andere Pythias
 
-The Temple of Apollo DELPHI, GREECE 🇬🇷 On the slopes ...
-https://www.instagram.com/reel/DhKZ9mrxVIv/
-Delphi was considered the “Navel of the World” and was home to the famous Oracle, where the Pythia delivered prophecies and sacred messages to visitors from ...
+Greece's Oracle of Apollo: Pythia, Sacred Way and the Navel ...
+https://www.youtube.com/watch?v=IEPbWS-W_qo
+Delphi History — Greece's Oracle of Apollo: Pythia, Sacred Way and the Navel of the World Hey y'all! So glad you're here! Walk Delphi, Greece with me — from ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-The Fault Beneath Apollo's Temple at Delphi
-https://www.youtube.com/shorts/MhkFZIGZZz0
-... Pythia's mysterious rituals? #history #historyfacts #Delphi #Apollo #Pythia #Shorts.
+The Oracle of Delphi: Hallucinogenic Vapors & Empire ...
+https://www.facebook.com/TimeTravelHsitory/videos/the-oracle-of-delphi-hallucinogenic-vapors-empire-making-she-breathed-gas-from-a/1203104755702661/
+The narration describes the Pythia inhaling sweet- smelling vapors from a chasm in the temple floor, possibly ethylene gas, entering a trance to utter enigmatic ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Indie Cozy Oracle Sim on Steam (Jan 25, 2027)
-https://www.youtube.com/watch?v=4D9mlaErHZg
-Oh Apollo! is a cozy oracle sim where your prophecies shape the future. You are Pythia, the new priestess at the temple of Delphi, tasked with interpreting ...
+Was the Oracle of Delphi High? #shorts
+https://www.youtube.com/shorts/y3PND4mnIj0
+For centuries, Greeks travelled to Delphi to ask the god Apollo about the future, through a priestess called the Pythia. 🏛️ The writer Plutarch ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Photo posted by Jigar Punadiya (@jigar_punadiya)
-https://www.threads.com/@jigar_punadiya/post/DhM12byFWD3/photo-posted-by-jigar-punadiya-jigar-punadiya/
-... of the Oracle at Delphi, where his priestess (Pythia) delivered divine guidance and revealed the will of Zeus to kings generals, and citizens. 1.
+300 Spartans Oracle Scene
+https://www.tiktok.com/discover/300-spartans-oracle-scene
+The cave ritual and unsettling imagery are dramatic inventions; historically, the Pythia delivered Apollo's oracles at Delphi, where Greeks sought guidance on ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Average transverse momentum ⟨p T ⟩ of π, K, and p as a...
-https://www.researchgate.net/figure/Average-transverse-momentum-p-T-of-p-K-and-p-as-a-function-of-charged-particle_fig1_418963348
-Black lines represent predictions for pp collisions at √ s = 13.6 TeV from EPOS4 and various PYTHIA 8.3 configurations. Source publication. Figure 5: Average ...
+Jag blev bönhörd! 😄
+https://www.threads.com/@rufus_matte/post/DhOrMpdkT5U/jag-blev-bonhord/
+Pythia Dodona Delphi (@destiny77777777777777777777___) · December 17, 2026 at 4:32 PM. 𓋹Triton Sirène: Nemesis𓋹.
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Griechische Götter und Mythen: Olymp, Delphi und ...
-https://puro.education/de/artikel/griechische-goetter-und-mythen-olymp-delphi-und-geschichten
-In Delphi stand der Tempel des Apollon mit einem Orakel . Die Priesterin Pythia sprach im Namen Apollons, und die Menschen kamen oft von weither, um sie zu ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-How Did a King Test the Oracle of Delphi? #shorts
-https://www.youtube.com/shorts/11GYY6nZoxI
-... Pythia at Delphi answered before the question was even finished. Croesus believed her, asked whether he should go to war with Persia, and heard that he ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-Apollon
-https://brockhaus.de/ecs/enzy/article/apoll
-Pythia verkündete als Orakel von Delphi den ... Delphi, griechisch Delphoi, Fremdenverkehrssiedlung in Phokis, Mittelgriechenland, an der Stelle der ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-Apollo slaying Python stock image
-https://www.lookandlearn.com/history-images/A003669-01/Apollo-slaying-Python
-Ancient Greece Delphi oracle Pythia Python bow and arrow Apollo long hair blonde snake fangs fire Greek myth mythology mythological myths slaying Roger Payne ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-Instruments · Delphi - Active Forecasts
-https://feudalfinance.com/instruments
-Delphi is built as a set of instruments around one forecasting intelligence, Pythia. Each is listed here with its honest status: what works today, ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-An insight into the rare Z→bb¯γ decay at the HL-LHC
-https://www.sciencedirect.com/science/article/pii/S0370269326011123
-Ignoring Pile-up, the simulated matrix element is passed through PYTHIA [29] for showering and hadronization, following which the HL-LHC card of DELPHES [30] ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-Female drow elf, dark woods, c... by ghdy
-https://betterwaifu.com/post/7wnv94e
-“These are not the boobs you are looking for…" warmicestudios. 116. Some (naughty) visions of the Pythia of Delphi...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-The Hidden Oracle Trials Of Apollo - Iraap.nacca.gov.gh
-https://iraap.nacca.gov.gh/sites/fulldisplay/The%20Hidden%20Oracle%20Trials%20Of%20Apollo/B12M5O995081
-The most famous oracle, located at Delphi, was. Apollo's sanctuary where the Pythia, a priestess, delivered cryptic prophecies. But before one could receive ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-Python Symbolik: Bedeutung, Mythos und Traum - The Faunalist
-https://thefaunalist.com/de/wildtiere/python-symbolik-bedeutung/
-Python ist die Schlange, ein Kind der Gaia, die das Orakel von Delphi bewachte, bevor Apollon sie tötete. Die Priesterin der Stätte hieß Pythia, und die ...
+dELiA*S Holiday '97 Catalog (Part 2)
+https://www.threads.com/@wedontwannagrowuppod/post/DhN0EQzFYvE/d-eli-a-s-holiday-catalog-part/
+Pythia Dodona Delphi (@destiny77777777777777777777___) · December 3, 2026 at 7:15 PM. 𓋹𓂀𓋹𓂀𓋹𓂀𓋹Triton Sirène: Nemesis𓋹𓂀𓋹𓂀𓋹𓂀.
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
 The Oracles at Delphi (On the Pythian Priestess)
@@ -1529,9 +1364,9 @@ https://www.greekmythology.com/sources/plutarch/the-oracles-at-delphi
 In Plutarch's dialogue on the Pythia (De Pythiae oraculis), a stranger from Greece, Diogenianus, is shown the offerings at Delphi by Philinus, Theon, ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Oracle | Delphi, Pythia, Prophecy, Greek Mythology ...
-https://www.britannica.com/topic/oracle-religion
-Ancient people used oracles, individuals or sites believed to transmit divine messages, to seek guidance and answers from the gods. These oracles were a form of ...
+Hey hey! We are getting ready for our artist residency in ...
+https://www.instagram.com/p/DhGl8ZSIKTw/
+At Delphi, one woman was believed to speak for Apollo. She was called Pythia, the Oracle of Delphi. Visitors travelled enormous distances to ask her about war, ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
 Pythia: definition and meaning | English Dictionary
@@ -1539,24 +1374,29 @@ https://www.tagalogtranslate.com/en-en/120692/pythia
 Pythia noun. (Greek mythology) the priestess of Apollo at Delphi who transmitted the oracles (noun.person). Synonyms: pythoness.
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-The gas theory for the Oracle of Delphi proposes that ...
-https://www.facebook.com/thesilvrwitch/videos/the-gas-theory-for-the-oracle-of-delphi-proposes-that-the-prophetic-trances-of-t/1532604138723406/
-Beginning around the 8th century BCE, the Pythia — a priestess chosen from local women over 50 — would purify herself in the Castalian Spring, chew sacred ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-https://www.tcgplayer.com/sellers/LegendsOTHT/9aab...
-https://www.tcgplayer.com/sellers/LegendsOTHT/9aab759a/product/729081/pythia-eye-of-delphi?srsltid=AY6E963tgAV2lefFMPt8ACDOvW7c9Lwu5gYlDnz3X605OCBg-gA6BVMc
-Für diese Seite sind keine Informationen verfügbar.
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
 MPI in PYTHIA
 https://www.lu.se/publikation/ec3396be-b8b2-4385-aca6-831aa18cc784
 Publikation/Tidskrift/Serie. Proceedings of the Sixth International Workshop on Multiple Partonic Interactions at the Large Hadron Collider.
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Notes: Artemis and Apollo in Greek myth
-https://www.studocu.com/en-us/recording/notes-artemis-and-apollo-in-greek-myth/01a18388-b09b-7350-8d08-4f7f9a90101a?origin=Course+Recordings+Lane
-Oracle: A source of divine prophecy; at Delphi, prophecies were delivered by the Pythia. Pythia: The priestess of Apollo at Delphi who delivered prophecies.
+The priestess whose riddle saved Athens at sea Photo ...
+https://www.facebook.com/ancientapage/videos/the-priestess-whose-riddle-saved-athens-at-sea-photo-helen-simonsson-wikimedia-c/1061168473672054/
+This video explores the history of the Pythia of Apollo, a priestess of Delphi in ancient Greece. ... Pythia's prophecy that 'a great empire would fall ...
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+The Delphi Library: Stories of the Oracle, Apollo and the…
+https://delphispirit.com/library/
+Stories and questions from the oracle's world: the god, the Pythia, the seekers who made the journey and the places they passed, each told from the ancient ...
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+Python Means Dragon In Ancient Greek #shorts
+https://www.youtube.com/shorts/7JP59yQwXWU
+The word "python" is 2500 years old. Greek Pythôn was the giant serpent of Delphi, slain by the god Apollo — and the oracle's priestess, the Pythia, ...
+Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
+
+Ancient greek science (Disambiguation)
+https://www.worldhistory.org/disambiguation/ancient_greek_science/?page=49
+The Pythia – Priestess of Ancient Delphi. The imposing archaeological site of Delphi sits over 1800 feet up on the south-western spur of Mount Parnassus, about ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
 The Pythia of Delphi Sat on Two Fault Lines and Breathed ...
@@ -1564,19 +1404,14 @@ https://www.youtube.com/shorts/yeZWCO-JuD8
 For a thousand years, the most powerful people on Earth made decisions from the words of a woman in a trance. At Delphi in Greece, the Pythia, priestess of ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Delphi Entrance Ticket & Virtual Reality Audio Guided Tour
-https://sightsofathens.gr/tour-item/delphi-entry-ticket-virtual-reality-audio-guided-tour/
-Nestled on the slopes of Mount Parnassus, this sacred site was home to the Oracle of Delphi, where the priestess Pythia delivered cryptic prophecies that ...
+Priestess of Delphi, Pythia Canvas Print by John Collier
+https://fineartamerica.com/featured/priestess-of-delphi-pythia-john-collier.html?product=canvas-print
+Purchase a canvas print of the painting "Priestess of Delphi, Pythia" by John Collier. A mystical woman sits on a tripod, clad in red and brown robes, ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
 Mythology – ΔΗΜΟΣ ΑΙΓΙΝΑΣ
 https://www.aegina.gr/en/mythology/
 When a severe drought once struck Greece as a punishment from the gods, the Pythia of Delphi delivered an oracle stating that only Aeacus' prayer could ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-Python | Greek Mythology & Ancient History Database
-https://www.mythopouch.com/mythology/greek/python
-The Pythia, the priestess who delivered Apollo's responses, took her title from the sanctuary's name. The omphalos was an important sacred marker in Delphi ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
 Mandala 15 - Creative Writing
@@ -1585,13 +1420,8 @@ From Delphi's cleft the ancient vapours rise, A wordless leak beyond all uttered
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
 Delphi the Ancient Greek Oracle | Piraeus Shore Excursion
-https://gangwaze.com/shore-excursions/athens-greece/delphi-the-ancient-greek-oracle-444245p4?srsltid=AY6E961GgGxNZfGdoloVOAnBBq-J9dvSmWEUnq2HiboXzJWyTjaAp5sZ
+https://gangwaze.com/shore-excursions/athens-greece/delphi-the-ancient-greek-oracle-444245p4?srsltid=AY6E9600f3Jcxx7yO9_-JMKpnuNcL3hsdqCZGkmQV0EgS-d4sG8_XOJ7
 Delphi was the place of Apollo, where people used to visit it, to hear his voice through the priestess , Pythia, and her words were those of the God. Our ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-Computer tools in particle physics - Lecture 3
-https://ific.uv.es/~montesin/files_ific/lecture3.pdf
-Pythia. Detector response. PGS. Alternative: Delphes. Includes other codes: StdHEP, LHAPDF and Tauola. Page 4. Avelino Vicente - Computer tools in particle ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
 The gas theory for the Oracle of Delphi proposes that ...
@@ -1599,38 +1429,23 @@ https://www.facebook.com/thesilvrwitch/posts/the-gas-theory-for-the-oracle-of-de
 The Pythia was undoubtedly a powerful figure in Ancient Greek society: Since the Pythia was said to communicate directly with Apollo, she was incredibly ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Delphi the Ancient Greek Oracle | Piraeus Shore Excursion
-https://gangwaze.com/shore-excursions/athens-greece/delphi-the-ancient-greek-oracle-444245p4?srsltid=AY6E962y7bdlwJJBH7ZuqWjQKAyr_0mxj4goSMolXsr7vPCLUZ1rwR62
-Delphi was the place of Apollo, where people used to visit it, to hear his voice through the priestess , Pythia, and her words were those of the God. Our ...
+WHAT I LOVE ABOUT THE ORACLE It's funny that I'm ...
+https://www.threads.com/@lucy_the_oracle/post/DhA3L_eCKx_/what-i-love-about-the-oracle-its-funny-that-im-practicing-this-very-specific/
+The Oracle speaks in symbols and riddles, inviting you to look beyond the obvious and discover your own meaning. At Delphi, Pythia, the priestess of Apollo, ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Python Means Dragon In Ancient Greek #shorts
-https://www.youtube.com/shorts/7JP59yQwXWU
-The word "python" is 2500 years old. Greek Pythôn was the giant serpent of Delphi, slain by the god Apollo — and the oracle's priestess, the Pythia, ...
+Griechische Götter und Mythen: Olymp, Delphi und ...
+https://puro.education/de/artikel/griechische-goetter-und-mythen-olymp-delphi-und-geschichten
+In Delphi stand der Tempel des Apollon mit einem Orakel . Die Priesterin Pythia sprach im Namen Apollons, und die Menschen kamen oft von weither, um sie zu ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-Pythia, What Languages Do You Speak?! 🔮 #shorts
-https://www.youtube.com/shorts/XistjLtY4uE
-Kings crossed the world for one woman's trance at Delphi. Did she channel a god, or the gas? Comment below. #Shorts #Pythia #Delphi #GreekMythology.
+Your Life as the Oracle of Delphi
+https://www.youtube.com/watch?v=kkDN0fEVhug
+A king crosses the sea to ask you one question — and your answer could destroy his empire. This is your life as the Pythia, the Oracle of Delphi: chosen as ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
-hekaton-pythia
-https://hekaton.rs/pythia
-Pythia, the oracle of Delphi whom everyone came to consult. State: Works today. API docs: Not published yet. When hekaton-pythia reaches crates.io, ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-The Delphi Library: Stories of the Oracle, Apollo and the…
-https://delphispirit.com/library/
-Stories and questions from the oracle's world: the god, the Pythia, the seekers who made the journey and the places they passed, each told from the ancient ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-Thriae | Greek Mythology & Ancient History Database
-https://www.mythopouch.com/mythology/greek/thriae
-The poet Pindar's "Delphic Bee" is instead the Pythia, Apollo's mortal prophetess at Delphi, his oracular sanctuary. No dedicated cult, secure ancient ...
-Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
-
-Was the Oracle of Delphi Getting High? Geologists Checked
-https://www.youtube.com/shorts/PXtCnSsu9jc
-Plutarch, who served as a priest at Delphi, wrote of a sweet-smelling vapour in the room where the Pythia prophesied. Early excavations found no chasm, ...
+Delphi | Atlas of the Ancient World
+https://www.ancient-origins.net/ancient-sites/delphi
+Delphi, in legend previously called Pytho, was an ancient sacred precinct in central Greece. It was the seat of Pythia, the major oracle who was consulted about ...
 Einordnung: Hinweis auf ein anderes Pythia (z. B. Teilchenphysik)
 
