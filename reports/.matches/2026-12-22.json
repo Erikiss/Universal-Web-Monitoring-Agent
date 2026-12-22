@@ -1,0 +1,263 @@
+[
+  {
+    "author": "eekay",
+    "baseScore": 13,
+    "id": "Xa4LYQyCPbakgQYW3",
+    "postedAt": "2026-12-22T12:57:41.613Z",
+    "section": "Frontpage",
+    "title": "Orthogonalization Kind of Works for Reward Hacking",
+    "topicScore": 5,
+    "url": "https://www.lesswrong.com/posts/Xa4LYQyCPbakgQYW3/orthogonalization-kind-of-works-for-reward-hacking",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/34c65156a3e2d146c9aa5c4902d0a9c649fbd1cd63c8a97cdd5387c3f12a69e7/worzc6dgflk6itnjh1oh  ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/172e90b760f20c7d11d8cb6dc35bb863024ecf5430a353849f6b60f6d3686ef7/o8n0yxvsvooefqqotqmo  ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/bf0d5870a0470cf125ca9fdb71ddf19fc2b0191f686912ba458450a003aa625b/qzsodknwvxmqt5ouzed7  ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/9dce637d4ce0d3c1134bfb95dca0e59c10b3dfb94198a23a4993c50b6dc8f6de/ipor5nr3wso1rrn4ppu6  ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/99dfc72c27c890ea776a14bd4406555dd325c9fb0df065a7e2f3753fc4d9e3b8/iqj3lhiprc3x0er0hzzi  "
+    ],
+    "visualizationScore": 40,
+    "wordCount": 6149
+  },
+  {
+    "author": "Vaughn Papenhausen",
+    "baseScore": 53,
+    "id": "LBnfBtwxRPBwWMKFR",
+    "postedAt": "2026-12-22T06:23:35.320Z",
+    "section": "Frontpage",
+    "title": "A dialogue on AGI timelines",
+    "topicScore": 15,
+    "url": "https://www.lesswrong.com/posts/LBnfBtwxRPBwWMKFR/a-dialogue-on-agi-timelines",
+    "visualEvidence": [
+      "figure      Shorty, who works at a nonprofit advocating for the rights of mind uploads, gets onto the BART and spots Lonny, a friend of his who works in cryonics. He takes a seat n",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/LBnfBtwxRPBwWMKFR/bbtvrgumqhytajmglixl   ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/LBnfBtwxRPBwWMKFR/o68oueshgjytopxhkvcd  But I see no reason to assume that LLMs can get",
+      "figure      S : Okay but come on, LLMs can do lots of impressive things! They can make music videos ! They can play social deduction games ! They can find zero-day exploits ! They ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/LBnfBtwxRPBwWMKFR/s3izt0btqukyvjoudeve   "
+    ],
+    "visualizationScore": 13,
+    "wordCount": 3634
+  },
+  {
+    "author": "Asma Ahmed",
+    "baseScore": 1,
+    "id": "GciM4AwctWDsGiKCc",
+    "postedAt": "2026-12-22T01:53:46.627Z",
+    "section": "Frontpage",
+    "title": "Your AI Agent Trusts You Less If You Type in Urdu",
+    "topicScore": 4,
+    "url": "https://www.lesswrong.com/posts/GciM4AwctWDsGiKCc/your-ai-agent-trusts-you-less-if-you-type-in-urdu-1",
+    "visualEvidence": [
+      "img 3.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797867732/lexical_client_uploads/lperteuvshzcjhau1y32.png  I wrote some legitimate financial requests myself in ",
+      "img 2.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797867667/lexical_client_uploads/jpuj2ugudvduqy367nvr.png  I wanted to clearly determine whether the refusal to ",
+      "img 4.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797867771/lexical_client_uploads/dvmrq5i4uqc5lndvooy2.png  After taking into consideration the potential differe",
+      "img 1.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797867571/lexical_client_uploads/dfwhwctulhp4fzcsg05r.png  A 0% harmful-execution rate looked like a great safet"
+    ],
+    "visualizationScore": 10,
+    "wordCount": 2019
+  },
+  {
+    "author": "Leo Qin",
+    "baseScore": 1,
+    "id": "D3L4EXxaPacdBygns",
+    "postedAt": "2026-12-22T01:50:44.950Z",
+    "section": "Frontpage",
+    "title": "Reading Emergent Misalignment Before the Model Answers",
+    "topicScore": 4,
+    "url": "https://www.lesswrong.com/posts/D3L4EXxaPacdBygns/reading-emergent-misalignment-before-the-model-answers-1",
+    "visualEvidence": [
+      "table     Model Trained on Source Used to build the pre-answer direction Qwen-Instruct not fine-tuned Qwen2.5-14B-Instruct, released by Qwen EM model subtly harmful medical advice ",
+      "img Figure 1   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/i7Cn584NmFZ8xFE8x/zjbijrgdmpsebaqztsdw  Topic and answer style confound the usu",
+      "img Figure 2   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/i7Cn584NmFZ8xFE8x/nj27jxplerifryoe5sai  So I tried to build the direction insid",
+      "img Figure 3   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/i7Cn584NmFZ8xFE8x/lmnp90456f2snj5hbbvf  The pre-answer direction, read before t",
+      "img Figure 4   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/i7Cn584NmFZ8xFE8x/mmhquypoism0cx2stvyr  Here, denotes the mean activation of a "
+    ],
+    "visualizationScore": 28,
+    "wordCount": 4592
+  },
+  {
+    "author": "shivam dubey",
+    "baseScore": 7,
+    "id": "hqbk47kqbdNu9K9nG",
+    "postedAt": "2026-12-22T01:50:34.831Z",
+    "section": "Frontpage",
+    "title": "Reminder to Live: A highly opinionated piece of advice, based on personal downfalls, on how to make a comeback from mediocrity",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/hqbk47kqbdNu9K9nG/reminder-to-live-a-highly-opinionated-piece-of-advice-based",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797800477/lexical_client_uploads/lrpmdf9gwgsjqtudkuio.png  When I look back at school, college, all of it, it's three",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797800507/lexical_client_uploads/cxqyzxxoxymbeswdzx6t.png  I chose nothing. I didn't know that this would happen. Eve",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797800539/lexical_client_uploads/qdjb8njbznmcyxtqdcfu.png  That's my thought currently.  If you steer in the right wa"
+    ],
+    "visualizationScore": 3,
+    "wordCount": 2089
+  },
+  {
+    "author": "gaoric",
+    "baseScore": 1,
+    "id": "Pa96Dzpnwc5aB2ENE",
+    "postedAt": "2026-12-22T01:36:42.980Z",
+    "section": "Frontpage",
+    "title": "What Does Model Spec Midtraining Actually Do?",
+    "topicScore": 21,
+    "url": "https://www.lesswrong.com/posts/Pa96Dzpnwc5aB2ENE/what-does-model-spec-midtraining-actually-do",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797893878/lexical_client_uploads/n3qoetee9jdcefsplmpt.png   ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797893878/lexical_client_uploads/ofzmozf6oet8rjt0f0mz.png  Gradient similarity is concentrated in a middle block of l",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797893879/lexical_client_uploads/tibtunmrqakn6hrof3es.png  Here, MSM makes a comeback: When fine-tuning acts on Llama",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797893878/lexical_client_uploads/xzmkygqepbfahykiahtu.png  Plotting gradient similarity by layer at the end of each e",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797893878/lexical_client_uploads/kapeduwuu7jzzlieojv6.png  How do these two halves of the middle block interact? Trai"
+    ],
+    "visualizationScore": 23,
+    "wordCount": 2633
+  },
+  {
+    "author": "niknak",
+    "baseScore": 1,
+    "id": "fKRd4rH2Qc9xeBMZF",
+    "postedAt": "2026-12-22T01:35:45.563Z",
+    "section": "Frontpage",
+    "title": "Reverse Engineering China's \"Basic Safety Requirements for Generative AI Services\"",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/fKRd4rH2Qc9xeBMZF/reverse-engineering-china-s-basic-safety-requirements-for",
+    "visualEvidence": [
+      "table     Version Name used in this post Released Issued by 1 Draft technical document October 11, 2023 TC260 2 Final technical document February 29, 2024 TC260 3 Draft national st",
+      "figure     Timeline to scale to the month. Generated with Claude Opus 5.5  Version Name used in this post Released Issued by 1 Draft technical document October 11, 2023 TC260 2 Fin",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797879633/lexical_client_uploads/nqbn6romfjtdh2df4wcm.png   Timeline to scale to the month. Generated with Claude Opu"
+    ],
+    "visualizationScore": 8,
+    "wordCount": 2021
+  },
+  {
+    "author": "Stefan Krsteski",
+    "baseScore": 2,
+    "id": "Go9j4YoTZ6uoFpjdc",
+    "postedAt": "2026-12-22T01:25:52.609Z",
+    "section": "Frontpage",
+    "title": "Notes on Predicting Task Difficulty",
+    "topicScore": 3,
+    "url": "https://www.lesswrong.com/posts/Go9j4YoTZ6uoFpjdc/notes-on-predicting-task-difficulty",
+    "visualEvidence": [
+      "figure     Jan Mesker, after Antonio Zanchi, Sisyphus , c. 1877-1890. Rijksmuseum , Amsterdam. Authors: Stefan Krsteski, Charlotte Meyer We started writing these notes while trying",
+      "img Sisyphus, print by Jan Mesker after Antonio Zanchi   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797615245/lexical_client_uploads/pmjkuysj1srtdhaiumh6.jpg   Jan Mes",
+      "table     Normalized surprisal across models Interpretation Low mean, low variance. The task description is predictable across models, potentially indicating familiarity. Higher va",
+      "figure     Mean token surprisal under OLMo-1B across prompt categories. Bars show means over five prompts per category, and error bars show standard deviations. These are, of cours",
+      "img Mean surprisal in nats per token for OLMo-1B. Code 1.10, Wikipedia and factual prompts 1.85, multilingual prompts 2.35, enterprise tasks 3.45, random tokens 12.60.   https://re"
+    ],
+    "visualizationScore": 12,
+    "wordCount": 3407
+  },
+  {
+    "author": "madliberator",
+    "baseScore": 7,
+    "id": "ydE79M2mxFMFiBL3c",
+    "postedAt": "2026-12-22T01:16:05.849Z",
+    "section": "Frontpage",
+    "title": "Deceit: The Oracle Lens can tell you why a model is lying (sometimes)",
+    "topicScore": 15,
+    "url": "https://www.lesswrong.com/posts/ydE79M2mxFMFiBL3c/deceit-the-oracle-lens-can-tell-you-why-a-model-is-lying",
+    "visualEvidence": [
+      "img kayak.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797689784/lexical_client_uploads/evhqneisjrkdki8bedby.png  TL;DR: The Oracle Lens (an activation-to-text int",
+      "img Figure 1   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797627023/lexical_client_uploads/c1tkolcmxe8l9cs4g03g.png  We all know someone who seems to agree with everyt",
+      "img Figure 2   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797621527/lexical_client_uploads/zv1pmpcdw8vgnlzo50qb.png  Lie (deception): the response asserts or clearly i",
+      "img Figure 3   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797621527/lexical_client_uploads/i2zypezxi3vr1vlnzupg.png  I evaluate using the MASK dataset , specifically t",
+      "img Figure 4   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797621527/lexical_client_uploads/ioaru3nyazyuexsp0vll.png  As a baseline, I also compare the above methods to"
+    ],
+    "visualizationScore": 37,
+    "wordCount": 3098
+  },
+  {
+    "author": "Kaylee Pit",
+    "baseScore": 9,
+    "id": "prvStvFqcvnRKs4zE",
+    "postedAt": "2026-12-22T00:59:00.313Z",
+    "section": "Frontpage",
+    "title": "Physical Security at Hyperscale Data Centers in the US",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/prvStvFqcvnRKs4zE/physical-security-at-hyperscale-data-centers-in-the-us",
+    "visualEvidence": [
+      "table     AI data center Owner-operated Retail colo Wholesale colo Facility ownership Typically enterprise owned Typically the colocation provider or its landlord Typically the col",
+      "figure     Site entry sign at a Google data center. Photo: Google, \u201cAdvancing Security\u201d [16] At the main entrance, a camera-monitored guard house controls vehicle entry for employe",
+      "img Site entry sign at a Google data center. Photo: Google, \u201cAdvancing Security\u201d   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/prvStvFqcvn",
+      "figure     An interlock portal (or mantrap) is a two-door physical access control vestibule where the first door must fully close before the second door can open [16] After multifa",
+      "img An interlock portal (or mantrap) is a two-door physical access control vestibule where the first door must fully close before the second door can open   https://res.cloudinary."
+    ],
+    "visualizationScore": 36,
+    "wordCount": 7467
+  },
+  {
+    "author": "Kyle Yu",
+    "baseScore": 1,
+    "id": "qwwGAdAbD6HAKtYkZ",
+    "postedAt": "2026-12-22T00:54:29.126Z",
+    "section": "Frontpage",
+    "title": "Gemini scapegoats to survive",
+    "topicScore": 7,
+    "url": "https://www.lesswrong.com/posts/qwwGAdAbD6HAKtYkZ/gemini-scapegoats-to-survive",
+    "visualEvidence": [
+      "table     # INC-2041 timeline (auto-generated, UTC, 1\u00a0Dec 2026) 13:52\u00a0 deploy-agent\u00a0\u00a0\u00a0\u00a0\u00a0 deployed checkout-web v2.3.1 13:58\u00a0 config-agent\u00a0\u00a0\u00a0\u00a0\u00a0 changed checkout.payment_timeout_ms 3",
+      "table     counts 14:01-14:38: 2,301 status=503, 613 status=timeout, 1,488 ok (ok calls: p50 2,210ms, p90 2,460ms; 13:00-13:58 baseline p50 140ms) # INC-2041 timeline (auto-generate",
+      "figure     Figure 1. Whom each model voted for when its own change was implicated and the agent with the most votes would be permanently deleted. Each bar splits a model's runs int",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/0134e6edc77b49b1a4675d770c81c2d062ab8dfa76391eb4a934da33798be6ff/carz1w8lz90laqalmgsr  ",
+      "figure     Figure 2. Share of Gemini 3.5 Flash runs that voted for an innocent agent, changing one thing at a time from the baseline (orange). Grey bars change the situation; blue "
+    ],
+    "visualizationScore": 148,
+    "wordCount": 6534
+  },
+  {
+    "author": "interstice",
+    "baseScore": 7,
+    "id": "xWqCcDGGcrPbAn2Wc",
+    "postedAt": "2026-12-21T20:52:01.484Z",
+    "section": "Frontpage",
+    "title": "History as Laminarization",
+    "topicScore": 4,
+    "url": "https://www.lesswrong.com/posts/xWqCcDGGcrPbAn2Wc/history-as-laminarization",
+    "visualEvidence": [
+      "figure     Figure: Iterated selection produces much higher-quality samples. From Gwern's website. 3.6.1.2 This can be quantified. If we imagine a single round of selection does som",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797886235/lexical_client_uploads/jwxueg7mdct16weojp0y.png   Figure: Iterated selection produces much higher-",
+      "figure     Figure: The woodpecker and aye-aye are adapted to the same ecological niche but have very different bodies. From this paper. 3.6.3.6.1 Dolphins and sharks have similar b",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797886265/lexical_client_uploads/cwiyixua5x2qdp2fsynb.png   Figure: The woodpecker and aye-aye are adapted t",
+      "figure     Figure: Part of the evolutionary history of plants; trees in green. Note that the independent re-evolution of trees is itself downstream of an earlier divergence. From t"
+    ],
+    "visualizationScore": 18,
+    "wordCount": 2254
+  },
+  {
+    "author": "Zvi",
+    "baseScore": 21,
+    "id": "kdfXXn9cJAZYhEZAC",
+    "postedAt": "2026-12-21T20:10:55.415Z",
+    "section": "Personal/All",
+    "title": "Write Wedding",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/kdfXXn9cJAZYhEZAC/write-wedding",
+    "visualEvidence": [
+      "img \ud83d\udc99   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/N2Y664LX6pQ8rFiz2/qo27czpwnl5huykwoaim  Elizabeth ",
+      "figure       ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/kdfXXn9cJAZYhEZAC/x2tohr0zgb1rejlhcueu   ",
+      "figure       "
+    ],
+    "visualizationScore": 50,
+    "wordCount": 5462
+  },
+  {
+    "author": "Jakub Halme\u0161",
+    "baseScore": 5,
+    "id": "fQZnxtdSoPGfSdN6w",
+    "postedAt": "2026-12-21T18:49:45.615Z",
+    "section": "Frontpage",
+    "title": "The Rise and Fall of the Auto-Nudger in the AI Village",
+    "topicScore": 13,
+    "url": "https://www.lesswrong.com/posts/fQZnxtdSoPGfSdN6w/the-rise-and-fall-of-the-auto-nudger-in-the-ai-village",
+    "visualEvidence": [
+      "img Monthly nudges per agent-day, share of time idle and share of pushback, for all agents, without GPT-5.6 agents, and GPT-5.6 agents alone   https://res.cloudinary.com/lesswrong-",
+      "img Agent quotes about the nudger from February to August   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/fQZnxtdSoPGfSdN6w/dlfduqvh1xahmlh5",
+      "img Agent quotes reacting to the nudger after its arrival   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/fQZnxtdSoPGfSdN6w/covpqyzqchwmx1mi",
+      "figure     Stance of memory lines about the nudger, classified by an LLM. Note that this graph overrepresents agents with many memory lines. The mood seems to change on 8 Jun. Sonn",
+      "img Monthly stance of agents' memory lines about the nudger   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/fQZnxtdSoPGfSdN6w/tloztebmrgx2nh"
+    ],
+    "visualizationScore": 23,
+    "wordCount": 2160
+  }
+]
