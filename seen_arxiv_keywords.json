@@ -1083,5 +1083,68 @@
     "summary": "We propose ASPIRE, a mathematical framework for weight-space programming that uses the Schur complement to uncover and exploit functional redundancy in pretrained neural networks. Deep neural networks have long been regarded as black boxes, with their learned capabilities distributed and entangled across millions or billions of parameters. Even with full access to their weights, it remains difficult to determine where a new behavior can be written, how the corresponding weights should be modified, and how existing capabilities can be preserved. Our key insight is that even fully active neurons",
     "term": "weight-space programming",
     "title": "ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption"
+  },
+  "https://arxiv.org/abs/2612.31817": {
+    "authors": [
+      "Soheyl Massoudi",
+      "Nathan Corecco",
+      "Grégory Duthé",
+      "Mark Fuge"
+    ],
+    "first_seen": "2026-12-22",
+    "published": "2026-12-19",
+    "summary": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B-27B LLMs for programmatic CAD generation under a held-out evaluation protocol. Gradient-free weight editing fails to bootstrap new CAD skills from s",
+    "term": "weight-space programming",
+    "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift"
+  },
+  "https://arxiv.org/abs/2612.32829": {
+    "authors": [
+      "Erenkai Zhu",
+      "Yang Li",
+      "Xiaoxing Wang",
+      "Zehao Lin",
+      "Yuexian Li"
+    ],
+    "first_seen": "2026-12-22",
+    "published": "2026-12-20",
+    "summary": "Weight-Space Programming (WSP) repairs recurring LLM failure modes, such as overthinking loops, factual hallucination, and language/formatting errors, via localized weight edits. Yet early agent workflows use ad-hoc search without triage or auditability, lose stability beyond small models, and risk hidden regressions on unmonitored capabilities. We present ModelRx, a structured, auditable WSP framework. First, pre-edit checks test if non-weight controls suffice and failure states separate from healthy ones before editing. Second, to intervene conditionally without hooks, we compile each fix in",
+    "term": "weight-space programming",
+    "title": "ModelRx: A Structured and Auditable Weight-Space Programming Framework for LLM Repair"
+  },
+  "https://arxiv.org/abs/2612.35187": {
+    "authors": [
+      "John T. Halloran"
+    ],
+    "first_seen": "2026-12-22",
+    "published": "2026-12-21",
+    "summary": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybrid models by directly editing their weights, without any training. However, whether WSP may transfer the accuracy of reasoning to a model's non-thinking mode remains unexplored. To fill this gap, we ev",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding"
+  },
+  "https://arxiv.org/abs/2612.35333": {
+    "authors": [
+      "Christoph Metzl",
+      "Kianusch Vahid Yousefnia",
+      "Tobias Bölle"
+    ],
+    "first_seen": "2026-12-22",
+    "published": "2026-12-21",
+    "summary": "Large language model agents can read and edit the weights of a trained neural network directly, without any training. This concept, called weight-space programming, has drawn rapid attention and broad claims across multiple scientific fields. We therefore propose to investigate whether such edits can improve thunderstorm nowcasting. This study gives agents from three vendors a published convolutional network that nowcasts lightning 3~h ahead, under a protocol fixed in advance that excludes numerical optimization. One edit is selected and evaluated on an independent season. All three agents bui",
+    "term": "weight-space programming",
+    "title": "Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment"
+  },
+  "https://arxiv.org/abs/2612.35479": {
+    "authors": [
+      "Shenxi Wu",
+      "Zihe Ji",
+      "Xuansheng Wu",
+      "Guanting Dong",
+      "Yaojie Lu"
+    ],
+    "first_seen": "2026-12-22",
+    "published": "2026-12-21",
+    "summary": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We introduce $R^3$, a framework for recursive self-improvement (RSI) in which one model plays three nested roles -- it solves a task, improves the solver, and improves the improver. $R^3$ turns weight-space programming on itself, making the ability to improve models an explicit target of evolution. The editor that best repair",
+    "term": "weight-space programming",
+    "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver"
   }
 }
