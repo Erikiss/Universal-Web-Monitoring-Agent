@@ -215,6 +215,10 @@
     "title": "Interpretability Open-sourcing circuit tracing tools",
     "first_seen": "2026-07-28T18:51:16+00:00"
   },
+  "https://anthropic.com/research/oss-scanner-dec-2026": {
+    "title": "Oss Scanner Dec 2026",
+    "first_seen": "2026-12-22T20:07:10+00:00"
+  },
   "https://anthropic.com/research/persona-vectors": {
     "title": "Persona vectors: Monitoring and controlling character traits in language models",
     "first_seen": "2026-07-28T18:51:16+00:00"
@@ -258,6 +262,10 @@
   "https://anthropic.com/research/wellbeing-ai-use": {
     "title": "Wellbeing Ai Use",
     "first_seen": "2026-12-03T16:12:46+00:00"
+  },
+  "https://anthropic.com/research/will-claude-discover-dark-matter": {
+    "title": "Will Claude Discover Dark Matter",
+    "first_seen": "2026-12-22T20:07:10+00:00"
   },
   "https://anthropic.com/research/working-with-ai": {
     "title": "Working With Ai",
