@@ -1146,5 +1146,40 @@
     "summary": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We introduce $R^3$, a framework for recursive self-improvement (RSI) in which one model plays three nested roles -- it solves a task, improves the solver, and improves the improver. $R^3$ turns weight-space programming on itself, making the ability to improve models an explicit target of evolution. The editor that best repair",
     "term": "weight-space programming",
     "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver"
+  },
+  "https://arxiv.org/abs/2612.36214": {
+    "authors": [
+      "Nikolai Bolik",
+      "Artur Andrzejak"
+    ],
+    "first_seen": "2026-12-23",
+    "published": "2026-12-22",
+    "summary": "Takehi et al. (2026) have shown that frontier language models can read and edit the weights of small networks without gradient-based training. We ask which strategies agents use when they apply this ability to knowledge editing, a task with well established evaluation and established methods. We first examine whether general weight reading abilities only emerge with newer models. We then let agents edit in a gradient-free sandbox with the goal to change next-token predictions in Pythia-14M and furthermore insert counterfactual facts into GPT-2 XL. Despite their claimed ability to read weights,",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies"
+  },
+  "https://arxiv.org/abs/2612.37432": {
+    "authors": [
+      "Mohaiminul Al Nahian",
+      "Adnan Siraj Rakin"
+    ],
+    "first_seen": "2026-12-23",
+    "published": "2026-12-22",
+    "summary": "Weight-space programming (WSP), in which an LLM reads and rewrites another network's parameters directly with no gradients or training data, is a powerful and rapidly growing capability. It is also inherently dual-use: the same reasoning capability that enables model repair and improvement can also be exploited by adversaries. Previous work shows that large frontier LLMs can implant backdoors, but they typically do not account for post-hoc defenses those backdoored models may encounter (a defense-unaware setting). This leaves open whether such backdoors pose a practical threat or can be easily",
+    "term": "weight-space programming",
+    "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?"
+  },
+  "https://arxiv.org/abs/2612.37502": {
+    "authors": [
+      "Fabio Giampaolo",
+      "Stefano Izzo",
+      "Sara Amitrano",
+      "Francesco Piccialli"
+    ],
+    "first_seen": "2026-12-23",
+    "published": "2026-12-22",
+    "summary": "How precisely can a language agent control a learned association once it has identified the relevant weights? In weight-space programming (WSP), language agents inspect and directly modify the parameters of neural networks to alter their behavior. While identifying which weights to change is central to this process, less is known about how agents determine the strength of an intervention. Machine unlearning offers a natural setting for studying this question, since removing the influence of some training examples may require preserving an association supported by others. By varying the removal",
+    "term": "weight-space programming",
+    "title": "Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents"
   }
 }
