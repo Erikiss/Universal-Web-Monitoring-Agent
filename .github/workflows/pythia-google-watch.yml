@@ -85,6 +85,8 @@ jobs:
         env:
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY || secrets.SERPAPI_KEY }}
           PYTHIA_MAX_PAGES: ${{ vars.PYTHIA_MAX_PAGES || '10' }}
+          # Hard limit on API calls per run; empty = 3 x PYTHIA_MAX_PAGES.
+          PYTHIA_PAGE_BUDGET: ${{ vars.PYTHIA_PAGE_BUDGET }}
         run: |
           args=()
           if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
@@ -110,5 +112,5 @@ jobs:
       - name: Fail visibly on incomplete search coverage
         if: always() && steps.collect.outputs.error_count > 0
         run: |
-          echo 'Google search was incomplete. Discovered hits are preserved; the search watermark was not advanced. See the run summary.'
+          echo 'Google search was incomplete. Discovered hits and catch-up positions are preserved; the next run resumes there. See the run summary.'
           exit 1

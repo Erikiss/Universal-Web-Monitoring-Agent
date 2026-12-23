@@ -42,11 +42,36 @@ Die vorhandenen `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `SMTP_PASSWORD`,
   Sichtbarkeit von Modelltreffern zwischen andersartigen Pythia-Ergebnissen.
 - Google-Websuche, keine Beschränkung auf Google News, bestimmte Domains,
   Dateiformate oder Quellsprachen. Die Oberfläche ist auf Deutsch eingestellt.
-- Alle vom Anbieter angebotenen Folgeseiten werden abgefragt, standardmäßig
-  bis zehn Seiten **je Suche**. Bei noch vorhandenen Folgeseiten wird der Lauf
-  rot, die Zeitmarke bleibt stehen, bereits gefundene Treffer bleiben erhalten.
-  Das Limit kann mit der Repository-Variable `PYTHIA_MAX_PAGES` (1–100) erhöht
-  werden; zusätzlich schützt ein zwölfminütiges Abrufbudget vor Job-Timeouts.
+- **Hartes Abrufbudget je Lauf:** höchstens `PYTHIA_PAGE_BUDGET` API-Abrufe
+  (3–300), Wiederholungsversuche eingeschlossen. Ohne diese Repository-Variable
+  gilt `3 × PYTHIA_MAX_PAGES`, standardmäßig also 30. Die 24-Stunden-Suche nutzt
+  höchstens `PYTHIA_MAX_PAGES` (1–100) Seiten und höchstens ein Drittel des
+  Budgets, der Rest gehört der Nachholsuche. Zusätzlich gilt ein zwölfminütiges
+  Zeitbudget.
+
+### Fortsetzbare Nachholsuche
+
+Beide Nachholsuchen haben in `seen_pythia_google.json` unter `catchup` je eine
+eigene Zeitmarke (`covered_until`) und einen offenen Durchlauf (`pass`):
+
+- Reicht das Budget nicht, wird die nächste Position gespeichert. Der folgende
+  Lauf setzt dort fort und liest nur die letzte bekannte Seite erneut.
+- Erst am tatsächlichen Listenende rückt die Zeitmarke vor, und zwar auf den
+  **Beginn** des Durchlaufs. `last_success_at` ist die ältere der beiden Marken.
+  Mit dem restlichen Budget wird sofort der Zeitraum seit diesem Beginn gesucht.
+- Solange ein Durchlauf offen ist, bleibt die Untergrenze des Zeitraums fest.
+  Die Tageszahl steigt daher weiter, bis der Durchlauf abgeschlossen ist.
+- Der Lauf ist nur grün, wenn beide Nachholsuchen bis zum aktuellen Lauf
+  vollständig sind. Sonst nennt der Bericht Grund und nächste Position. Ein
+  Seitenlimit allein in der 24-Stunden-Suche ist dann nur ein Hinweis.
+- Ausfälle, HTTP 429 und Zeitüberschreitung behalten die Position. Liefert die
+  gespeicherte Position plötzlich nichts mehr oder scheitert sie dreimal an
+  ungültigen Daten, beginnt der Durchlauf neu; übersprungen wird nichts.
+
+Google sortiert nach Relevanz und kann zwischen Läufen umsortieren. Neue Treffer
+schieben ältere nach hinten und werden so nicht verpasst; größere Verschiebungen
+nach vorn kann die eine Überlappungsseite nicht vollständig ausgleichen. Ein vom
+Anbieter verkürzt geliefertes Listenende ist nicht sicher erkennbar.
 
 ## Relevanz
 
@@ -108,6 +133,7 @@ python -m unittest test_pythia_google_watch -v
 ```
 
 Offline getestet werden Relevanz, Physik-Abgrenzung, Datumsfenster, Pagination,
+Abrufbudget, Fortsetzung über mehrere Läufe, Übernahme alter Zustände,
 unvollständige Antworten, Secret-sichere Fehler, Duplikate, Ausfälle und
 Sammelversand (fünf Treffer → eine Mail), lange Listen und fehlgeschlagener
 Versand mit anschließendem erneutem Versuch. Ein grüner Offline-Test ersetzt keinen
