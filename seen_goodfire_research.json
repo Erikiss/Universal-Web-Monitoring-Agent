@@ -215,6 +215,10 @@
     "title": "Discovering Undesired Rare Behaviors via Model Diff Amplification",
     "first_seen": "2026-07-28T18:51:09+00:00"
   },
+  "https://goodfire.ai/research/neuron-based-attention-might-just-work": {
+    "title": "Neuron Based Attention Might Just Work",
+    "first_seen": "2026-12-24T02:32:05+00:00"
+  },
   "https://goodfire.ai/research/neuron-communities": {
     "title": "Discovering Neuron Communities in Language Models",
     "first_seen": "2026-11-18T03:40:52+00:00"
