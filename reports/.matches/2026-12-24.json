@@ -198,5 +198,24 @@
     ],
     "visualizationScore": 27,
     "wordCount": 1917
+  },
+  {
+    "author": "Zvi",
+    "baseScore": 11,
+    "id": "EksMGJ3ZLpwNMpz95",
+    "postedAt": "2026-12-24T14:00:54.913Z",
+    "section": "Personal/All",
+    "title": "AI #200: Inside the OODA Loop",
+    "topicScore": 16,
+    "url": "https://www.lesswrong.com/posts/EksMGJ3ZLpwNMpz95/ai-200-inside-the-ooda-loop",
+    "visualEvidence": [
+      "figure       ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/EksMGJ3ZLpwNMpz95/sy9nvar3anawpkccn1qi   ",
+      "figure       ",
+      "figure       "
+    ],
+    "visualizationScore": 97,
+    "wordCount": 19325
   }
 ]
