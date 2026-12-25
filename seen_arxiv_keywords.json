@@ -1181,5 +1181,33 @@
     "summary": "How precisely can a language agent control a learned association once it has identified the relevant weights? In weight-space programming (WSP), language agents inspect and directly modify the parameters of neural networks to alter their behavior. While identifying which weights to change is central to this process, less is known about how agents determine the strength of an intervention. Machine unlearning offers a natural setting for studying this question, since removing the influence of some training examples may require preserving an association supported by others. By varying the removal",
     "term": "weight-space programming",
     "title": "Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents"
+  },
+  "https://arxiv.org/abs/2612.41035": {
+    "authors": [
+      "Hankyeol Kim",
+      "Jinwoo Park",
+      "Woojun Lee",
+      "Jaeik Park",
+      "Pilsung Kang"
+    ],
+    "first_seen": "2026-12-25",
+    "published": "2026-12-24",
+    "summary": "In Weight Space Programming, a large language model writes a program that computes a weight update. To assess the potential of this approach for efficient and stable robot learning, we test how well edits transfer across tasks and which skills the robot retains. We study a program that edits one visual projection in a vision-language-action policy. It uses the projection's original output on a clean image as the target for a perturbed image of the same state. Our experiments with SmolVLA and X-VLA on LIBERO and Meta-World distinguish reuse of the editing rule from reuse of the update itself. U",
+    "term": "weight-space programming",
+    "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models"
+  },
+  "https://arxiv.org/abs/2612.41432": {
+    "authors": [
+      "Abdelrahman Elsayed",
+      "Ahmed Heakl",
+      "Abdelrahman Shaker",
+      "Fahad Khan",
+      "Salman Khan"
+    ],
+    "first_seen": "2026-12-25",
+    "published": "2026-12-24",
+    "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the lo",
+    "term": "weight-space programming",
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
   }
 }
