@@ -31,7 +31,7 @@
     "GitHub Metadaten smikoo1000-svg/Fnf": "FetchError: HTTP 404: https://api.github.com/repos/smikoo1000-svg/Fnf",
     "Hugging Face Modell standardmodelbio/SMB-v1-1.7B-Structure": "FetchError: HTTP 401: https://huggingface.co/api/models/standardmodelbio/SMB-v1-1.7B-Structure"
   },
-  "last_checked": "2026-12-24T15:02:54+00:00",
+  "last_checked": "2026-12-25T15:04:43+00:00",
   "observations": {
     "arxiv": {
       "links": [],
