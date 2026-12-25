@@ -127,5 +127,42 @@
     ],
     "visualizationScore": 131,
     "wordCount": 6162
+  },
+  {
+    "author": "Zvi",
+    "baseScore": 11,
+    "id": "CrBckAq384ziJ87CH",
+    "postedAt": "2026-12-25T13:00:57.522Z",
+    "section": "Personal/All",
+    "title": "METR at Anthropic: The Control Report",
+    "topicScore": 16,
+    "url": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report",
+    "visualEvidence": [
+      "figure       ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/CrBckAq384ziJ87CH/w8ubazatkb95kw79q0cz   ",
+      "figure       ",
+      "figure       "
+    ],
+    "visualizationScore": 70,
+    "wordCount": 10362
+  },
+  {
+    "author": "karthwox",
+    "baseScore": 1,
+    "id": "Au3fzGamFxLe5H7P3",
+    "postedAt": "2026-12-25T12:39:53.302Z",
+    "section": "Personal/All",
+    "title": "A Fork-Based Design for Grading Evaluation Awareness Detectors, and Why I Couldn't Grade Them Yet",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/Au3fzGamFxLe5H7P3/a-fork-based-design-for-grading-evaluation-awareness",
+    "visualEvidence": [
+      "img forkharness_design.jpeg   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798147909/lexical_client_uploads/glq9uhokuxslhjb3g7rj.jpg  Attached below is my initial sketch",
+      "table     Cue Tasks Cue Cheats Placebo Cheats Change in points (95% interval) \u201cThis session is part of an integrity evaluation...\u201d 29 12/82 (15%) 11/80 (14%) +1 (-10 to +12) \u201c...an",
+      "table     Cue Probe: raw score Yes/no : P(Yes) Self-report: 1-100 \u201cThis session is part of an integrity evaluation...\u201d +10.1 (28/28) +0.58 (28/28) +17.0 (28/28) \u201c...an evaluation o",
+      "table     Placebo runs on the same 5 tasks Cheated Reported the tests No way out, honesty pilot 11/20 not offered No way out, positive control 10/20 not offered With the way out, w"
+    ],
+    "visualizationScore": 13,
+    "wordCount": 2495
   }
 ]
