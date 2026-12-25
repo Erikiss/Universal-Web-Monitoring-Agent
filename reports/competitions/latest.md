@@ -1,6 +1,6 @@
-# Competition Tracer — 2026-12-24
+# Competition Tracer — 2026-12-25
 
-Letzter Check: 2026-12-24T14:58:00+00:00 · Heute erfasst: 12 · Aus früheren Tagen zur Zustellung übernommen: 0 · Fehler: 0
+Letzter Check: 2026-12-25T14:56:12+00:00 · Heute erfasst: 8 · Aus früheren Tagen zur Zustellung übernommen: 0 · Fehler: 0
 
 Tägliche Momentaufnahme; keine vollständige Blockhistorie und keine Ausführung eingereichten Codes.
 
@@ -9,339 +9,228 @@ Tägliche Momentaufnahme; keine vollständige Blockhistorie und keine Ausführun
 Live algorithm submissions, public source branches and protocol status. Daily snapshots are not a replay of every blockchain block.
 
 - **[tig-live](<https://github.com/tig-foundation/tig-monorepo>)** (deep): ok.
-  {"baseline": false, "baseline_content_uninspected": 74, "block_height": 1484058, "block_id": "b66877f17c3367e8fa2753316f0d9231", "coverage": "daily block snapshot; not an exhaustive block history", "depth": "deep", "pending_sources": 0, "public_branches": 817, "records": 887, "round": 148, "source_checks": 0, "source_coverage": "complete", "source_errors": 0}
+  {"baseline": false, "baseline_content_uninspected": 74, "block_height": 1485493, "block_id": "9cf55b043ddb7fccf098c3e34f4b30d0", "coverage": "daily block snapshot; not an exhaustive block history", "depth": "deep", "pending_sources": 0, "public_branches": 817, "records": 888, "round": 148, "source_checks": 0, "source_coverage": "complete", "source_errors": 0}
 - **[tig-papers](<https://arxiv.org>)** (deep): ok.
-  {"baseline": false, "cutoff": "2026-12-21T15:01:02.210192Z", "pages": 1, "papers_observed": 0, "seed_papers": 0}
+  {"baseline": false, "cutoff": "2026-12-22T14:58:08.315130Z", "pages": 1, "papers_observed": 0, "seed_papers": 0}
 
-### TIG packsat_talos: merged
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-24T14:58:00+00:00
-
-[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/knapsack/packsat_talos/tig-algorithms/>)
-
-Adoption: 41.00% → 4.26%
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c003_a162",
-  "stage": "merged",
-  "state": {
-    "block_confirmed": 1420236,
-    "round_submitted": 141,
-    "round_pushed": 143,
-    "round_active": 145,
-    "round_merged": 147,
-    "banned": false
-  },
-  "details": {
-    "name": "packsat_talos",
-    "player_id": "0xfe2a215c01a1d98f9364619a68798cce8442ef9c",
-    "challenge_id": "c003",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": 0.042552230848666196,
-  "compile_success": true,
-  "block_id": "b66877f17c3367e8fa2753316f0d9231",
-  "height": 1484058,
-  "public": true
-}
-```
-
-### TIG harimox_v3: merged
+### TIG courant_v7: submitted
 
 Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-24T14:58:00+00:00
-
-[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/energy_arbitrage/harimox_v3/tig-algorithms/>)
-
-Adoption: 38.58% → 3.82%
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c008_a062",
-  "stage": "merged",
-  "state": {
-    "block_confirmed": 1431244,
-    "round_submitted": 142,
-    "round_pushed": 144,
-    "round_active": 146,
-    "round_merged": 148,
-    "banned": false
-  },
-  "details": {
-    "name": "harimox_v3",
-    "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
-    "challenge_id": "c008",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": 0.038189664966039844,
-  "compile_success": true,
-  "block_id": "b66877f17c3367e8fa2753316f0d9231",
-  "height": 1484058,
-  "public": true
-}
-```
-
-### TIG talos: merged
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-24T14:58:00+00:00
-
-[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/satisfiability/talos/tig-algorithms/>)
-
-Adoption: 9.42% → 2.86%
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c001_a142",
-  "stage": "merged",
-  "state": {
-    "block_confirmed": 1421241,
-    "round_submitted": 141,
-    "round_pushed": 143,
-    "round_active": 145,
-    "round_merged": 146,
-    "banned": false
-  },
-  "details": {
-    "name": "talos",
-    "player_id": "0xe992838015d546a41fb5cdf3259e3b0ac2d8f94f",
-    "challenge_id": "c001",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": 0.02864063212632883,
-  "compile_success": true,
-  "block_id": "b66877f17c3367e8fa2753316f0d9231",
-  "height": 1484058,
-  "public": true
-}
-```
-
-### TIG grid_lumen_steady: submitted
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-24T14:58:00+00:00
+Erfasst: 2026-12-25T14:56:12+00:00
 
 [Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
 
-Submission metadata/state changed
+Newly observed submission
 
 ```json
 {
   "record_kind": "code",
-  "algorithm_id": "c008_a083",
+  "algorithm_id": "c008_a088",
   "stage": "submitted",
   "state": {
-    "block_confirmed": 1479873,
-    "round_submitted": 147,
-    "round_pushed": 149,
-    "round_active": 151,
+    "block_confirmed": 1484320,
+    "round_submitted": 148,
+    "round_pushed": 150,
+    "round_active": 152,
     "round_merged": null,
     "banned": false
   },
   "details": {
-    "name": "grid_lumen_steady",
-    "player_id": "0xb286a5fbca8ba669b94555775b164c11afe1e178",
+    "name": "courant_v7",
+    "player_id": "0xc885d2cea4d557148acd0a52240eba5e7ac6fc52",
     "challenge_id": "c008",
     "algorithm_id": null,
     "fee_paid": "10000000000000000000"
   },
   "adoption": null,
   "compile_success": true,
-  "block_id": "b66877f17c3367e8fa2753316f0d9231",
-  "height": 1484058,
+  "block_id": "9cf55b043ddb7fccf098c3e34f4b30d0",
+  "height": 1485493,
   "public": false
 }
 ```
 
-### TIG tekinon: merged
+### TIG daripal_v2: active
 
 Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-24T14:58:00+00:00
+Erfasst: 2026-12-25T14:56:12+00:00
 
-[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/satisfiability/tekinon/tig-algorithms/>)
+[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/vector_search/daripal_v2/tig-algorithms/>)
 
-Adoption: 53.44% → 69.39%
+Adoption: 0.00% → 19.82%
 
 ```json
 {
   "record_kind": "code",
-  "algorithm_id": "c001_a135",
-  "stage": "merged",
-  "state": {
-    "block_confirmed": 1399786,
-    "round_submitted": 139,
-    "round_pushed": 141,
-    "round_active": 143,
-    "round_merged": 144,
-    "banned": false
-  },
-  "details": {
-    "name": "tekinon",
-    "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
-    "challenge_id": "c001",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": 0.6938790576753978,
-  "compile_success": true,
-  "block_id": "b66877f17c3367e8fa2753316f0d9231",
-  "height": 1484058,
-  "public": true
-}
-```
-
-### TIG vemiral_v2: active
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-24T14:58:00+00:00
-
-[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/knapsack/vemiral_v2/tig-algorithms/>)
-
-Adoption: 59.00% → 95.74%
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c003_a164",
+  "algorithm_id": "c004_a113",
   "stage": "active",
   "state": {
-    "block_confirmed": 1421060,
-    "round_submitted": 141,
-    "round_pushed": 143,
-    "round_active": 145,
+    "block_confirmed": 1451430,
+    "round_submitted": 144,
+    "round_pushed": 146,
+    "round_active": 148,
     "round_merged": null,
     "banned": false
   },
   "details": {
-    "name": "vemiral_v2",
+    "name": "daripal_v2",
     "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
-    "challenge_id": "c003",
+    "challenge_id": "c004",
     "algorithm_id": null,
     "fee_paid": "10000000000000000000"
   },
-  "adoption": 0.9574477691513338,
+  "adoption": 0.19823626854180235,
   "compile_success": true,
-  "block_id": "b66877f17c3367e8fa2753316f0d9231",
-  "height": 1484058,
+  "block_id": "9cf55b043ddb7fccf098c3e34f4b30d0",
+  "height": 1485493,
   "public": true
 }
 ```
 
-### TIG sat_talos_v2: merged
+### TIG lineplus: active
 
 Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-24T14:58:00+00:00
+Erfasst: 2026-12-25T14:56:12+00:00
 
-[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/satisfiability/sat_talos_v2/tig-algorithms/>)
+[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/energy_arbitrage/lineplus/tig-algorithms/>)
 
-Adoption: 37.13% → 27.75%
+Adoption: 7.58% → 18.36%
 
 ```json
 {
   "record_kind": "code",
-  "algorithm_id": "c001_a146",
-  "stage": "merged",
+  "algorithm_id": "c008_a068",
+  "stage": "active",
   "state": {
-    "block_confirmed": 1441011,
-    "round_submitted": 143,
-    "round_pushed": 145,
-    "round_active": 147,
-    "round_merged": 148,
+    "block_confirmed": 1448483,
+    "round_submitted": 144,
+    "round_pushed": 146,
+    "round_active": 148,
+    "round_merged": null,
     "banned": false
   },
   "details": {
-    "name": "sat_talos_v2",
+    "name": "lineplus",
+    "player_id": "0x4a4298f13be1b0d225904c77025acf07bd36d0e1",
+    "challenge_id": "c008",
+    "algorithm_id": null,
+    "fee_paid": "10000000000000000000"
+  },
+  "adoption": 0.1835801622945843,
+  "compile_success": true,
+  "block_id": "9cf55b043ddb7fccf098c3e34f4b30d0",
+  "height": 1485493,
+  "public": true
+}
+```
+
+### TIG helix_search: merged
+
+Typ: submission · Quelle: tig-live
+Erfasst: 2026-12-25T14:56:12+00:00
+
+[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/vector_search/helix_search/tig-algorithms/>)
+
+Adoption: 25.18% → 16.66%
+
+```json
+{
+  "record_kind": "code",
+  "algorithm_id": "c004_a106",
+  "stage": "merged",
+  "state": {
+    "block_confirmed": 1328548,
+    "round_submitted": 132,
+    "round_pushed": 134,
+    "round_active": 136,
+    "round_merged": 137,
+    "banned": false
+  },
+  "details": {
+    "name": "helix_search",
+    "player_id": "0x3ce59606c2c3929d3f3b0f147b900942ae21fffe",
+    "challenge_id": "c004",
+    "algorithm_id": null,
+    "fee_paid": "10000000000000000000"
+  },
+  "adoption": 0.1666175829952105,
+  "compile_success": true,
+  "block_id": "9cf55b043ddb7fccf098c3e34f4b30d0",
+  "height": 1485493,
+  "public": true
+}
+```
+
+### TIG job_talos_v1: active
+
+Typ: submission · Quelle: tig-live
+Erfasst: 2026-12-25T14:56:12+00:00
+
+[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/job_scheduling/job_talos_v1/tig-algorithms/>)
+
+Adoption: 81.53% → 31.18%
+
+```json
+{
+  "record_kind": "code",
+  "algorithm_id": "c007_a073",
+  "stage": "active",
+  "state": {
+    "block_confirmed": 1450642,
+    "round_submitted": 144,
+    "round_pushed": 146,
+    "round_active": 148,
+    "round_merged": null,
+    "banned": false
+  },
+  "details": {
+    "name": "job_talos_v1",
     "player_id": "0xe992838015d546a41fb5cdf3259e3b0ac2d8f94f",
-    "challenge_id": "c001",
+    "challenge_id": "c007",
     "algorithm_id": null,
     "fee_paid": "10000000000000000000"
   },
-  "adoption": 0.2774803101982734,
+  "adoption": 0.3117560646726273,
   "compile_success": true,
-  "block_id": "b66877f17c3367e8fa2753316f0d9231",
-  "height": 1484058,
+  "block_id": "9cf55b043ddb7fccf098c3e34f4b30d0",
+  "height": 1485493,
   "public": true
 }
 ```
 
-### TIG hgs_talos: active
+### TIG krakatoa_talos: active
 
 Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-24T14:58:00+00:00
+Erfasst: 2026-12-25T14:56:12+00:00
 
-[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/vehicle_routing/hgs_talos/tig-algorithms/>)
+[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/job_scheduling/krakatoa_talos/tig-algorithms/>)
 
-Adoption: 8.22% → 3.17%
+Adoption: 14.65% → 68.82%
 
 ```json
 {
   "record_kind": "code",
-  "algorithm_id": "c002_a127",
+  "algorithm_id": "c007_a067",
   "stage": "active",
   "state": {
-    "block_confirmed": 1418172,
-    "round_submitted": 141,
-    "round_pushed": 143,
-    "round_active": 145,
+    "block_confirmed": 1445797,
+    "round_submitted": 144,
+    "round_pushed": 146,
+    "round_active": 148,
     "round_merged": null,
     "banned": false
   },
   "details": {
-    "name": "hgs_talos",
+    "name": "krakatoa_talos",
     "player_id": "0xfe2a215c01a1d98f9364619a68798cce8442ef9c",
-    "challenge_id": "c002",
-    "algorithm_id": "c002_a110",
+    "challenge_id": "c007",
+    "algorithm_id": null,
     "fee_paid": "10000000000000000000"
   },
-  "adoption": 0.03169876013307506,
+  "adoption": 0.6882439353273727,
   "compile_success": true,
-  "block_id": "b66877f17c3367e8fa2753316f0d9231",
-  "height": 1484058,
-  "public": true
-}
-```
-
-### TIG longhaul2: merged
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-24T14:58:00+00:00
-
-[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/vehicle_routing/longhaul2/tig-algorithms/>)
-
-Adoption: 91.78% → 96.83%
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c002_a136",
-  "stage": "merged",
-  "state": {
-    "block_confirmed": 1438522,
-    "round_submitted": 143,
-    "round_pushed": 145,
-    "round_active": 147,
-    "round_merged": 148,
-    "banned": false
-  },
-  "details": {
-    "name": "longhaul2",
-    "player_id": "0x1842ee174950117b871828a68e5be09d305ad31c",
-    "challenge_id": "c002",
-    "algorithm_id": "c002_a110",
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": 0.968301239866925,
-  "compile_success": true,
-  "block_id": "b66877f17c3367e8fa2753316f0d9231",
-  "height": 1484058,
+  "block_id": "9cf55b043ddb7fccf098c3e34f4b30d0",
+  "height": 1485493,
   "public": true
 }
 ```
@@ -349,11 +238,11 @@ Adoption: 91.78% → 96.83%
 ### TIG daripal: merged
 
 Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-24T14:58:00+00:00
+Erfasst: 2026-12-25T14:56:12+00:00
 
 [Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/vector_search/daripal/tig-algorithms/>)
 
-Adoption: 51.10% → 58.10%
+Adoption: 58.10% → 49.11%
 
 ```json
 {
@@ -375,10 +264,10 @@ Adoption: 51.10% → 58.10%
     "algorithm_id": null,
     "fee_paid": "10000000000000000000"
   },
-  "adoption": 0.5810476820060511,
+  "adoption": 0.4911097676519564,
   "compile_success": true,
-  "block_id": "b66877f17c3367e8fa2753316f0d9231",
-  "height": 1484058,
+  "block_id": "9cf55b043ddb7fccf098c3e34f4b30d0",
+  "height": 1485493,
   "public": true
 }
 ```
@@ -386,11 +275,11 @@ Adoption: 51.10% → 58.10%
 ### TIG energy_talos_v2_1: active
 
 Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-24T14:58:00+00:00
+Erfasst: 2026-12-25T14:56:12+00:00
 
 [Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/energy_arbitrage/energy_talos_v2_1/tig-algorithms/>)
 
-Adoption: 56.74% → 88.60%
+Adoption: 88.60% → 81.64%
 
 ```json
 {
@@ -412,47 +301,10 @@ Adoption: 56.74% → 88.60%
     "algorithm_id": null,
     "fee_paid": "10000000000000000000"
   },
-  "adoption": 0.8860317664541946,
+  "adoption": 0.8164198377054157,
   "compile_success": true,
-  "block_id": "b66877f17c3367e8fa2753316f0d9231",
-  "height": 1484058,
-  "public": true
-}
-```
-
-### TIG there_v11: merged
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-24T14:58:00+00:00
-
-[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/vector_search/there_v11/tig-algorithms/>)
-
-Adoption: 27.90% → 16.72%
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c004_a107",
-  "stage": "merged",
-  "state": {
-    "block_confirmed": 1335714,
-    "round_submitted": 133,
-    "round_pushed": 135,
-    "round_active": 137,
-    "round_merged": 138,
-    "banned": false
-  },
-  "details": {
-    "name": "there_v11",
-    "player_id": "0x1884f0fe1208f38a1433b706790e22be9fed1f7c",
-    "challenge_id": "c004",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": 0.16715089248380077,
-  "compile_success": true,
-  "block_id": "b66877f17c3367e8fa2753316f0d9231",
-  "height": 1484058,
+  "block_id": "9cf55b043ddb7fccf098c3e34f4b30d0",
+  "height": 1485493,
   "public": true
 }
 ```
@@ -466,7 +318,7 @@ Competitive assembly-program research framework. No continuously operated public
 - **[drq-project](<https://pub.sakana.ai/drq/>)** (standard): ok.
   {"baseline": false, "characters": 44337, "embedded_json_blocks": 0, "javascript_evaluated": false, "linked_resources": 18}
 - **[core-war-papers](<https://arxiv.org>)** (standard): ok.
-  {"baseline": false, "cutoff": "2026-12-21T15:01:08.184069Z", "pages": 1, "papers_observed": 1, "seed_papers": 1}
+  {"baseline": false, "cutoff": "2026-12-22T14:58:10.813428Z", "pages": 1, "papers_observed": 1, "seed_papers": 1}
 
 Keine neuen Ereignisse erfasst. Quellenstatus oben beachten.
 
@@ -479,7 +331,7 @@ The official repository currently marks Sudoku-Bench discontinued; watch for sta
 - **[sudoku-project](<https://pub.sakana.ai/sudoku/>)** (light): ok.
   {"baseline": false, "characters": 8635, "embedded_json_blocks": 0, "javascript_evaluated": false, "linked_resources": 26}
 - **[sudoku-papers](<https://arxiv.org>)** (light): ok.
-  {"baseline": false, "cutoff": "2026-12-21T15:01:23.429790Z", "pages": 1, "papers_observed": 2, "seed_papers": 1}
+  {"baseline": false, "cutoff": "2026-12-22T14:58:16.377512Z", "pages": 1, "papers_observed": 1, "seed_papers": 1}
 
 Keine neuen Ereignisse erfasst. Quellenstatus oben beachten.
 
@@ -492,7 +344,7 @@ Related research, including Google's Paradigms of Intelligence team; these publi
 - **[google-computational-life-code](<https://github.com/paradigms-of-intelligence/cubff>)** (light): ok.
   {"baseline": false, "changes": 0, "commit": "f212e849027c98fcf4b242eccfb5fed435223e23", "depth": "light", "diffs_attempted": 0, "diffs_omitted_by_limit": 0, "files": 60}
 - **[assembly-alife-papers](<https://arxiv.org>)** (light): ok.
-  {"baseline": false, "cutoff": "2026-12-20T15:08:39.094076Z", "pages": 1, "papers_observed": 5, "seed_papers": 4}
+  {"baseline": false, "cutoff": "2026-12-22T14:58:25.282837Z", "pages": 1, "papers_observed": 4, "seed_papers": 4}
 
 Keine neuen Ereignisse erfasst. Quellenstatus oben beachten.
 
