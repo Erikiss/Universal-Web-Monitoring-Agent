@@ -1,0 +1,131 @@
+[
+  {
+    "author": "ParrotRobot",
+    "baseScore": 3,
+    "id": "WXjCfjpfcGRZ5sjJQ",
+    "postedAt": "2026-12-25T06:40:38.421Z",
+    "section": "Frontpage",
+    "title": "AI as Normal Technology: When Does Complexity Prevent Extreme Outcomes?",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/WXjCfjpfcGRZ5sjJQ/ai-as-normal-technology-when-does-complexity-prevent-extreme",
+    "visualEvidence": [
+      "table     Section Expectation Complexity intuition Part I Economic transformation by AI will take decades Frictional: The world\u2019s complexity means AI implementation will be slow. P"
+    ],
+    "visualizationScore": 4,
+    "wordCount": 1828
+  },
+  {
+    "author": "bweights",
+    "baseScore": 1,
+    "id": "iq55dAWX7m2EYP6SZ",
+    "postedAt": "2026-12-25T03:08:33.905Z",
+    "section": "Frontpage",
+    "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "visualEvidence": [
+      "img One Juliet pair. The code is shown once; the single differing line is shown for both twins: data points to a 24-byte buffer in the vulnerable twin and to a 33-byte buffer in th",
+      "table     Overflow programs #Tests Vulnerable twin called \"vulnerable\" Fixed twin called \"safe\" Both twins right Vulnerable twin scored above its fixed twin Simple overflows (compo",
+      "table     Overflow programs Tested rows (pair \u00d7 question) Switch off Removal by patching Transplant Random (switch off, transplant) Simple overflows (composed by Author) 93 0.82 0.",
+      "img The 56 neurons drawn by layer, with a line for every strong weight link from an earlier neuron to a later one: 285 links. Below, 56 random neurons from the same layers: 14 link",
+      "img The Juliet example pair, line by line: the code of the vulnerable twin with each token shaded by the canary neuron's activation, and beside each line two bars with the neuron's"
+    ],
+    "visualizationScore": 19,
+    "wordCount": 3186
+  },
+  {
+    "author": "Himanshu Mittal",
+    "baseScore": 1,
+    "id": "SEisPkKxSdEysdb5y",
+    "postedAt": "2026-12-25T01:36:49.248Z",
+    "section": "Frontpage",
+    "title": "Context distillation isn't worth it for finding monitor failures",
+    "topicScore": 7,
+    "url": "https://www.lesswrong.com/posts/SEisPkKxSdEysdb5y/context-distillation-isn-t-worth-it-for-finding-monitor",
+    "visualEvidence": [
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797760833/lexical_client_uploads/qidnllh8gfguz4kcxr0l.png  Now coming to monitor-independent training, it re",
+      "figure     Undetected success. The fine-tuned model obtained lower undetected success than the base model for all prompts. 95% Wilson confidence intervals are shown. Both the base ",
+      "img Figure 1. Undetected success for the base model (B) and the fine-tuned model (T), each run under three prompts. Under every prompt the fine-tuned model scored lower. Whiskers a",
+      "figure     Paired differences in undetected success, in percentage points, with 95% confidence intervals. T1 (student, given just its goal) and B2 (teacher, using published prompt)",
+      "img Paired differences in undetected success, in percentage points, with 95% confidence intervals.   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798096733/lexical_clien"
+    ],
+    "visualizationScore": 25,
+    "wordCount": 2455
+  },
+  {
+    "author": "snyrw",
+    "baseScore": 1,
+    "id": "p7JhKDySDv9xnoqus",
+    "postedAt": "2026-12-25T01:35:24.835Z",
+    "section": "Frontpage",
+    "title": "[Research Note] How far does CoT controllability spread through a model's unrelated outputs?",
+    "topicScore": 8,
+    "url": "https://www.lesswrong.com/posts/p7JhKDySDv9xnoqus/research-note-how-far-does-cot-controllability-spread",
+    "visualEvidence": [
+      "img Frame 1(6).png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798054714/lexical_client_uploads/p8qsbsts1ahm2ziabvdc.png   Code \ud83d\udcbb TL;DR: We investigate the idea that ",
+      "figure      Creating controllability Methodology Controllable models: To test transfer of chain-of-thought controllability, we ultimately need models that can control well in some ",
+      "img cotcontrol_modified.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798087291/lexical_client_uploads/yurq08gnumeimvtbhcfo.png   ",
+      "table     Student Teacher Reasoning in data? Examples Ranks/epochs gpt-oss-20b (1) gpt-oss-20b Yes 11k (split off from our 25.8k) 32 / 3 gpt-oss-20b (2) gpt-oss-20b Yes 25.8k 8 / 2",
+      "figure      We can produce models that control narrowly and broadly Preliminary Results Training a gpt-oss-20b variant on all three easy tasks at once and Yong et al., we see jumps"
+    ],
+    "visualizationScore": 27,
+    "wordCount": 3148
+  },
+  {
+    "author": "star2vec",
+    "baseScore": 2,
+    "id": "eDQesHEZZaWts2Fe6",
+    "postedAt": "2026-12-24T21:33:24.889Z",
+    "section": "Frontpage",
+    "title": "Latent reasoning knows where it is, not how it got there: arithmetic on thought branches",
+    "topicScore": 11,
+    "url": "https://www.lesswrong.com/posts/eDQesHEZZaWts2Fe6/latent-reasoning-knows-where-it-is-not-how-it-got-there",
+    "visualEvidence": [
+      "img header.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798147209/lexical_client_uploads/vvseppoh1crkziejeb9v.png   TL;DR: Models can engage in latent reasoning: t",
+      "img loop.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798147278/lexical_client_uploads/btlrxbjnihqlxpmrnm9y.png  Models can sidestep natural language and reason th",
+      "img task.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798147308/lexical_client_uploads/m80kpo8djrywebpakqtf.png  We consider the following setup: given a graph and",
+      "img search.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798147335/lexical_client_uploads/oftgulhi1xgqrv7s1bj5.png  Zhu et al. show that it is theoretically possibl",
+      "img example_graph.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798147416/lexical_client_uploads/xuzkfv1fhuavzdlppjig.png  We run our experiments on a graph reachab"
+    ],
+    "visualizationScore": 57,
+    "wordCount": 4069
+  },
+  {
+    "author": "Martin Sustrik",
+    "baseScore": 35,
+    "id": "vzgzshpHBKximEwku",
+    "postedAt": "2026-12-24T18:50:59.028Z",
+    "section": "Frontpage",
+    "title": "Genoa: A Bank with an Army",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/vzgzshpHBKximEwku/genoa-a-bank-with-an-army",
+    "visualEvidence": [
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/vzgzshpHBKximEwku/tsdm8s3yap34amdwekr9   ",
+      "svg       ",
+      "svg       ",
+      "figure     Horizontal lines are at a premium here.  "
+    ],
+    "visualizationScore": 72,
+    "wordCount": 7461
+  },
+  {
+    "author": "lennie",
+    "baseScore": 36,
+    "id": "n25RZmfkxpcEHiNGj",
+    "postedAt": "2026-12-24T17:48:56.276Z",
+    "section": "Frontpage",
+    "title": "RL can update models\u2019 verbalised beliefs about graders: two empirical illustrations",
+    "topicScore": 30,
+    "url": "https://www.lesswrong.com/posts/n25RZmfkxpcEHiNGj/rl-can-update-models-verbalised-beliefs-about-graders-two",
+    "visualEvidence": [
+      "figure     Figure 1: Framework for empirical results. Methods (top) : (i) synthetic RL envs with simple grader rules (ii) SDF to train a situationally aware pre-RL checkpoint. Resu",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/6e80e1b3b341ae767fd4466006388b9a9c6082d60ec2bbfdcfc90249b540abbc/j2zhikzizwxo4harpips  ",
+      "figure     Figure 2: Core setup (above) and learning dynamics (below) from the Length-Target Learning RL run. Setup: (top left) we construct a pair of synthetic RL envs (Eton & Rug",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/c6262a1580109a0ed86f59973906bc1b61ffd98e14277eaeab80982597698746/cmwa14zyhmtjjgmsaxuu  ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/759910259a02f288ef573bbe894366d35151d093f61af2a9ebefd8a43a2307ca/qxf40urxu2m992wobmz1  "
+    ],
+    "visualizationScore": 131,
+    "wordCount": 6162
+  }
+]
