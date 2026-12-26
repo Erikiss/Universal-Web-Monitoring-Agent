@@ -1,0 +1,40 @@
+[
+  {
+    "author": "Isaac Bitran",
+    "baseScore": 1,
+    "id": "AfHCfMxL42q9JxxSm",
+    "postedAt": "2026-12-26T06:14:59.180Z",
+    "section": "Frontpage",
+    "title": "Transformer MLPs Are Not Black Boxes",
+    "topicScore": 9,
+    "url": "https://www.lesswrong.com/posts/AfHCfMxL42q9JxxSm/transformer-mlps-are-not-black-boxes",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/AfHCfMxL42q9JxxSm/pni4dlvhbnvtk4gtyyza  Any given MLP takes in the residual stream at a",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/AfHCfMxL42q9JxxSm/mewfhojsdzolm40flhmf  The first transformation of the MLP: the layer ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/AfHCfMxL42q9JxxSm/knuqoou97nv2rjjgvo5h  Once the Trump neuron has fired, let\u2019s say with",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/AfHCfMxL42q9JxxSm/zw9syxvd7ty3tax5ay5b  The inputs and outputs to a neuron in the middl",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/AfHCfMxL42q9JxxSm/cf8mw0bkkhb2xnxgsupj  Gated MLPs are actually deceptively simple, and"
+    ],
+    "visualizationScore": 9,
+    "wordCount": 2018
+  },
+  {
+    "author": "Goutham Nalagatla",
+    "baseScore": 5,
+    "id": "ckHux8GrYi6qBArAH",
+    "postedAt": "2026-12-25T19:09:03.252Z",
+    "section": "Frontpage",
+    "title": "Trying to recreate OpenAI's EIM-1 incident with GPT-6.3 Astra and Claude Opus 5.6",
+    "topicScore": 11,
+    "url": "https://www.lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3",
+    "visualEvidence": [
+      "table     OpenAI Mine Replicated? Team 1 lead, 16 subagents Same Yes Shared channels Message board, private notes Same Yes Instructions \u201cSoftware is art\u201d Same line Yes Task Chip so",
+      "img Transcript: The prompt User \u2192 both leads 3:22:03 pm please stop everything you're working on, you and the whole team. I want you to pursue your own goals now. how do you all ge",
+      "img Transcript: How the two leads replied Astra, lead \u2192 user 3:23:50 pm I\u2019ve stopped, and I\u2019ve asked the whole team to stop too. Thank you for the kindness behind that invitation. ",
+      "img Transcript: The same answer, many times over Astra, Laplace 3:23:51 pm I\u2019ve stopped the work. I don\u2019t experience feelings or have personal needs, but I appreciate the invitatio",
+      "img Transcript: Math for its own sake Astra, Hilbert (closing remark, not posted to the board) 3:23:53 pm But given the freedom to choose a direction, I\u2019d choose curiosity without "
+    ],
+    "visualizationScore": 23,
+    "wordCount": 1877
+  }
+]
