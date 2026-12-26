@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-26",
+  "checked_at": "2026-12-26T14:18:59+00:00",
+  "competitions": [
+    {
+      "id": "tig",
+      "name": "The Innovation Game",
+      "description": "Live algorithm submissions, public source branches and protocol status. Daily snapshots are not a replay of every blockchain block.",
+      "checks": [
+        {
+          "source_id": "tig-live",
+          "depth": "deep",
+          "status": "ok",
+          "url": "https://github.com/tig-foundation/tig-monorepo",
+          "stats": {
+            "baseline": false,
+            "block_id": "ae1bf50311b496b4a3efc82fa01bbb4d",
+            "block_height": 1486893,
+            "round": 148,
+            "records": 888,
+            "depth": "deep",
+            "coverage": "daily block snapshot; not an exhaustive block history",
+            "source_checks": 0,
+            "pending_sources": 0,
+            "public_branches": 817,
+            "source_errors": 0,
+            "baseline_content_uninspected": 74,
+            "source_coverage": "complete"
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "tig-papers",
+          "depth": "deep",
+          "status": "ok",
+          "url": "https://arxiv.org",
+          "stats": {
+            "baseline": false,
+            "pages": 1,
+            "papers_observed": 0,
+            "cutoff": "2026-12-23T14:56:19.836758Z",
+            "seed_papers": 0
+          },
+          "warnings": [],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "sakana-core-war",
+      "name": "Sakana AI — Core War / Digital Red Queen",
+      "description": "Competitive assembly-program research framework. No continuously operated public submission leaderboard has been verified.",
+      "checks": [
+        {
+          "source_id": "drq-code",
+          "depth": "standard",
+          "status": "ok",
+          "url": "https://github.com/SakanaAI/drq",
+          "stats": {
+            "files": 653,
+            "baseline": false,
+            "depth": "standard",
+            "commit": "6b2f4459f9dc53f3e533ed5f1263129df71067d7",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "drq-project",
+          "depth": "standard",
+          "status": "ok",
+          "url": "https://pub.sakana.ai/drq/",
+          "stats": {
+            "baseline": false,
+            "characters": 44337,
+            "javascript_evaluated": false,
+            "embedded_json_blocks": 0,
+            "linked_resources": 18
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "core-war-papers",
+          "depth": "standard",
+          "status": "ok",
+          "url": "https://arxiv.org",
+          "stats": {
+            "baseline": false,
+            "pages": 1,
+            "papers_observed": 1,
+            "cutoff": "2026-12-23T14:56:22.320666Z",
+            "seed_papers": 1
+          },
+          "warnings": [],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "sakana-sudoku",
+      "name": "Sakana AI — Sudoku-Bench research and status",
+      "description": "The official repository currently marks Sudoku-Bench discontinued; watch for status changes, benchmark updates and new research.",
+      "checks": [
+        {
+          "source_id": "sudoku-repository",
+          "depth": "deep",
+          "status": "ok",
+          "url": "https://github.com/SakanaAI/Sudoku-Bench",
+          "stats": {
+            "files": 1,
+            "baseline": false,
+            "depth": "deep",
+            "commit": "48fd26702ecedbecfe1ffdd3edc91a346c1137e8",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "sudoku-project",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://pub.sakana.ai/sudoku/",
+          "stats": {
+            "baseline": false,
+            "characters": 8635,
+            "javascript_evaluated": false,
+            "embedded_json_blocks": 0,
+            "linked_resources": 26
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "sudoku-papers",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://arxiv.org",
+          "stats": {
+            "baseline": false,
+            "pages": 1,
+            "papers_observed": 1,
+            "cutoff": "2026-12-23T14:56:27.536191Z",
+            "seed_papers": 1
+          },
+          "warnings": [],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "assembly-alife",
+      "name": "Assembly, program evolution and artificial life",
+      "description": "Related research, including Google's Paradigms of Intelligence team; these publications are not Sakana competition entries.",
+      "checks": [
+        {
+          "source_id": "google-poi-publications",
+          "depth": "deep",
+          "status": "ok",
+          "url": "https://github.com/paradigms-of-intelligence/.github",
+          "stats": {
+            "files": 1,
+            "baseline": false,
+            "depth": "deep",
+            "commit": "836952fa24feaf492c3c4e7d9c063267a0a1b75a",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "google-computational-life-code",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://github.com/paradigms-of-intelligence/cubff",
+          "stats": {
+            "files": 60,
+            "baseline": false,
+            "depth": "light",
+            "commit": "f212e849027c98fcf4b242eccfb5fed435223e23",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "assembly-alife-papers",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://arxiv.org",
+          "stats": {
+            "baseline": false,
+            "pages": 1,
+            "papers_observed": 4,
+            "cutoff": "2026-12-23T14:56:35.979542Z",
+            "seed_papers": 4
+          },
+          "warnings": [],
+          "errors": []
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "tig:submission:code:c004_a113:8e853a44f23f3589621d",
+      "kind": "submission",
+      "title": "TIG daripal_v2: active",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/vector_search/daripal_v2/tig-algorithms/",
+      "detail": "Adoption: 19.82% → 73.81%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c004_a113",
+        "stage": "active",
+        "state": {
+          "block_confirmed": 1451430,
+          "round_submitted": 144,
+          "round_pushed": 146,
+          "round_active": 148,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "daripal_v2",
+          "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
+          "challenge_id": "c004",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.7380910903436978,
+        "compile_success": true,
+        "block_id": "ae1bf50311b496b4a3efc82fa01bbb4d",
+        "height": 1486893,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-26T14:18:59+00:00",
+      "key": "tig-live:tig:submission:code:c004_a113:8e853a44f23f3589621d"
+    },
+    {
+      "id": "tig:submission:code:c008_a068:bf1778328552923da946",
+      "kind": "submission",
+      "title": "TIG lineplus: active",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/energy_arbitrage/lineplus/tig-algorithms/",
+      "detail": "Adoption: 18.36% → 43.20%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c008_a068",
+        "stage": "active",
+        "state": {
+          "block_confirmed": 1448483,
+          "round_submitted": 144,
+          "round_pushed": 146,
+          "round_active": 148,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "lineplus",
+          "player_id": "0x4a4298f13be1b0d225904c77025acf07bd36d0e1",
+          "challenge_id": "c008",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.4320110281326536,
+        "compile_success": true,
+        "block_id": "ae1bf50311b496b4a3efc82fa01bbb4d",
+        "height": 1486893,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-26T14:18:59+00:00",
+      "key": "tig-live:tig:submission:code:c008_a068:bf1778328552923da946"
+    },
+    {
+      "id": "tig:submission:code:c004_a106:652b15225289ec754794",
+      "kind": "submission",
+      "title": "TIG helix_search: merged",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/vector_search/helix_search/tig-algorithms/",
+      "detail": "Adoption: 16.66% → 7.36%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c004_a106",
+        "stage": "merged",
+        "state": {
+          "block_confirmed": 1328548,
+          "round_submitted": 132,
+          "round_pushed": 134,
+          "round_active": 136,
+          "round_merged": 137,
+          "banned": false
+        },
+        "details": {
+          "name": "helix_search",
+          "player_id": "0x3ce59606c2c3929d3f3b0f147b900942ae21fffe",
+          "challenge_id": "c004",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.07360131295955402,
+        "compile_success": true,
+        "block_id": "ae1bf50311b496b4a3efc82fa01bbb4d",
+        "height": 1486893,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-26T14:18:59+00:00",
+      "key": "tig-live:tig:submission:code:c004_a106:652b15225289ec754794"
+    },
+    {
+      "id": "tig:submission:code:c007_a073:c15972c0f2d84ea0ca7b",
+      "kind": "submission",
+      "title": "TIG job_talos_v1: active",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/job_scheduling/job_talos_v1/tig-algorithms/",
+      "detail": "Adoption: 31.18% → 5.79%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c007_a073",
+        "stage": "active",
+        "state": {
+          "block_confirmed": 1450642,
+          "round_submitted": 144,
+          "round_pushed": 146,
+          "round_active": 148,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "job_talos_v1",
+          "player_id": "0xe992838015d546a41fb5cdf3259e3b0ac2d8f94f",
+          "challenge_id": "c007",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.0578572693286788,
+        "compile_success": true,
+        "block_id": "ae1bf50311b496b4a3efc82fa01bbb4d",
+        "height": 1486893,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-26T14:18:59+00:00",
+      "key": "tig-live:tig:submission:code:c007_a073:c15972c0f2d84ea0ca7b"
+    },
+    {
+      "id": "tig:submission:code:c007_a067:6288f565d908d0f7fd6e",
+      "kind": "submission",
+      "title": "TIG krakatoa_talos: active",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/job_scheduling/krakatoa_talos/tig-algorithms/",
+      "detail": "Adoption: 68.82% → 94.21%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c007_a067",
+        "stage": "active",
+        "state": {
+          "block_confirmed": 1445797,
+          "round_submitted": 144,
+          "round_pushed": 146,
+          "round_active": 148,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "krakatoa_talos",
+          "player_id": "0xfe2a215c01a1d98f9364619a68798cce8442ef9c",
+          "challenge_id": "c007",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.9421427306713211,
+        "compile_success": true,
+        "block_id": "ae1bf50311b496b4a3efc82fa01bbb4d",
+        "height": 1486893,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-26T14:18:59+00:00",
+      "key": "tig-live:tig:submission:code:c007_a067:6288f565d908d0f7fd6e"
+    },
+    {
+      "id": "tig:submission:code:c004_a111:64abded715544a6f0f2f",
+      "kind": "submission",
+      "title": "TIG daripal: merged",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/vector_search/daripal/tig-algorithms/",
+      "detail": "Adoption: 49.11% → 5.61%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c004_a111",
+        "stage": "merged",
+        "state": {
+          "block_confirmed": 1399935,
+          "round_submitted": 139,
+          "round_pushed": 141,
+          "round_active": 143,
+          "round_merged": 148,
+          "banned": false
+        },
+        "details": {
+          "name": "daripal",
+          "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
+          "challenge_id": "c004",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.05605729198298178,
+        "compile_success": true,
+        "block_id": "ae1bf50311b496b4a3efc82fa01bbb4d",
+        "height": 1486893,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-26T14:18:59+00:00",
+      "key": "tig-live:tig:submission:code:c004_a111:64abded715544a6f0f2f"
+    },
+    {
+      "id": "tig:submission:code:c008_a067:7ab5c79630da3eb15bdb",
+      "kind": "submission",
+      "title": "TIG energy_talos_v2_1: active",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/energy_arbitrage/energy_talos_v2_1/tig-algorithms/",
+      "detail": "Adoption: 81.64% → 53.99%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c008_a067",
+        "stage": "active",
+        "state": {
+          "block_confirmed": 1443359,
+          "round_submitted": 144,
+          "round_pushed": 146,
+          "round_active": 148,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "energy_talos_v2_1",
+          "player_id": "0xe992838015d546a41fb5cdf3259e3b0ac2d8f94f",
+          "challenge_id": "c008",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.5398616282947601,
+        "compile_success": true,
+        "block_id": "ae1bf50311b496b4a3efc82fa01bbb4d",
+        "height": 1486893,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-26T14:18:59+00:00",
+      "key": "tig-live:tig:submission:code:c008_a067:7ab5c79630da3eb15bdb"
+    }
+  ],
+  "error_count": 0
+}
