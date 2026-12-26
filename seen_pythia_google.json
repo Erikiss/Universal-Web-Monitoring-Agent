@@ -5,7 +5,7 @@
       "pass": {
         "next_start": 197,
         "q": "pythia (EleutherAI OR \"GPT-NeoX\" OR \"language model\" OR Sprachmodell OR \"mechanistic interpretability\")",
-        "runs": 3,
+        "runs": 4,
         "stalls": 0,
         "started_at": "2026-12-23T14:24:13+00:00"
       }
@@ -15,7 +15,7 @@
       "pass": {
         "next_start": 210,
         "q": "pythia",
-        "runs": 3,
+        "runs": 4,
         "stalls": 0,
         "started_at": "2026-12-23T14:24:13+00:00"
       }
@@ -5081,11 +5081,11 @@
       "url": "https://zhuanlan.zhihu.com/p/2096482642027983491"
     }
   },
-  "last_attempt_at": "2026-12-25T14:19:36+00:00",
+  "last_attempt_at": "2026-12-26T13:45:51+00:00",
   "last_errors": [
-    "24 Stunden: Seitenlimit erreicht (10), weitere Treffer vorhanden",
-    "Überlappung/Nachholen: 9 Tage: Such-API: HTTP 429; Suche nicht vollständig; Fortsetzung ab Position 210; Zeitmarke bleibt erhalten",
-    "Ergänzende Modellsuche: 9 Tage: Such-API: HTTP 429; Suche nicht vollständig; Fortsetzung ab Position 197; Zeitmarke bleibt erhalten"
+    "24 Stunden: Such-API: HTTP 429; Suche nicht vollständig",
+    "Überlappung/Nachholen: 10 Tage: Such-API: HTTP 429; Suche nicht vollständig; Fortsetzung ab Position 210; Zeitmarke bleibt erhalten",
+    "Ergänzende Modellsuche: 10 Tage: Such-API: HTTP 429; Suche nicht vollständig; Fortsetzung ab Position 197; Zeitmarke bleibt erhalten"
   ],
   "last_success_at": "2026-12-19T12:48:25+00:00",
   "pending": {},

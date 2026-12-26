@@ -1,0 +1,57 @@
+{
+  "catchup": {
+    "model": {
+      "covered_until": "2026-12-19T12:48:25+00:00",
+      "pass": {
+        "next_start": 197,
+        "q": "pythia (EleutherAI OR \"GPT-NeoX\" OR \"language model\" OR Sprachmodell OR \"mechanistic interpretability\")",
+        "runs": 4,
+        "stalls": 0,
+        "started_at": "2026-12-23T14:24:13+00:00"
+      }
+    },
+    "web": {
+      "covered_until": "2026-12-19T12:48:25+00:00",
+      "pass": {
+        "next_start": 210,
+        "q": "pythia",
+        "runs": 4,
+        "stalls": 0,
+        "started_at": "2026-12-23T14:24:13+00:00"
+      }
+    }
+  },
+  "checked_at": "2026-12-26T13:45:51+00:00",
+  "errors": [
+    "24 Stunden: Such-API: HTTP 429; Suche nicht vollständig",
+    "Überlappung/Nachholen: 10 Tage: Such-API: HTTP 429; Suche nicht vollständig; Fortsetzung ab Position 210; Zeitmarke bleibt erhalten",
+    "Ergänzende Modellsuche: 10 Tage: Such-API: HTTP 429; Suche nicht vollständig; Fortsetzung ab Position 197; Zeitmarke bleibt erhalten"
+  ],
+  "last_success_at": "2026-12-19T12:48:25+00:00",
+  "new_count": 0,
+  "notes": [],
+  "pending_count": 0,
+  "pending_results": [],
+  "queries": [
+    {
+      "label": "24 Stunden",
+      "q": "pythia",
+      "tbs": "qdr:d"
+    },
+    {
+      "label": "Überlappung/Nachholen: 10 Tage",
+      "q": "pythia",
+      "tbs": "qdr:d10"
+    },
+    {
+      "label": "Ergänzende Modellsuche: 10 Tage",
+      "q": "pythia (EleutherAI OR \"GPT-NeoX\" OR \"language model\" OR Sprachmodell OR \"mechanistic interpretability\")",
+      "tbs": "qdr:d10"
+    }
+  ],
+  "requests": {
+    "limit": 30,
+    "used": 3
+  },
+  "results": []
+}
