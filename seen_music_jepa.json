@@ -31,7 +31,7 @@
     "GitHub Metadaten smikoo1000-svg/Fnf": "FetchError: HTTP 404: https://api.github.com/repos/smikoo1000-svg/Fnf",
     "Hugging Face Modell standardmodelbio/SMB-v1-1.7B-Structure": "FetchError: HTTP 401: https://huggingface.co/api/models/standardmodelbio/SMB-v1-1.7B-Structure"
   },
-  "last_checked": "2026-12-26T14:24:45+00:00",
+  "last_checked": "2026-12-27T14:45:16+00:00",
   "observations": {
     "arxiv": {
       "links": [],
@@ -1702,12 +1702,16 @@
       "exact_paper": false,
       "links": [
         "https://github.com/Rtwotwo/CoAI",
+        "https://github.com/Rtwotwo/CoAI.git",
+        "https://github.com/Rtwotwo/docs/live.md",
         "https://github.com/Rtwotwo/docs/quickstart.zh-CN.md",
+        "https://github.com/Rtwotwo/docs/recipes.md",
         "https://github.com/Rtwotwo/docs/vision_language.md",
+        "https://github.com/Rtwotwo/docs/wan.md",
         "https://github.com/Rtwotwo/examples/README.md"
       ],
       "related": true,
-      "stamp": "cc45c5843726df9c746be198797a9baf6293974cc84739d492c25e97171b9ea4"
+      "stamp": "98e9499a42debb4707b12f4b1e1f4cdcd84803df0c19ffaa3591cf44b64026b1"
     },
     "Softjey/Mysiv_nosql_2": {
       "exact_paper": false,
