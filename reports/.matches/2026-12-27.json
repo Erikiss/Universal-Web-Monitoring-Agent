@@ -1,0 +1,93 @@
+[
+  {
+    "author": "Index",
+    "baseScore": 1,
+    "id": "nYAqPmFcvXfvbWkpd",
+    "postedAt": "2026-12-27T13:40:09.555Z",
+    "section": "Personal/All",
+    "title": "The Impact of Looped Transformer on the Capability of Multimodal Models in Physical Prediction",
+    "topicScore": 4,
+    "url": "https://www.lesswrong.com/posts/nYAqPmFcvXfvbWkpd/the-impact-of-looped-transformer-on-the-capability-of",
+    "visualEvidence": [
+      "table     glimmer Accuracy AUROC No loop 70.00% 0.76630 No loop, adjusted threshold 73.00% 0.76630 L19-28, \u03b1 = 0.5 73.50% 0.76680 On the test set, Glimmer's L19-28 Looping increase",
+      "img shift.en.svg   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798378686/lexical_client_uploads/wcma017czvtnfcu5vkis.svg  The output results show that the scores of 182",
+      "table     nemotron Accuracy AUROC No loop 58.50% 0.63670 L5\u201314, \u03b1 = 0.1 58.75% 0.63755 L12\u201321, \u03b1 = 0.5 58.75% 0.66700 While on Nemotron, I chose L5-14, \u03b1 = 0.1 and L12-21, \u03b1 =0.5 a",
+      "table     Nemotron, retest 200 questions Accuracy AUROC No loop, threshold 0 54.50% 0.56360 No loop, threshold \u22120.893229 54.50% 0.56360 No loop, threshold \u22121.28125 55.00% 0.56360 L",
+      "img ranking.en.svg   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798378708/lexical_client_uploads/c7hu0blfy7jvscpmrvsr.svg  Nemotron, retest 200 questions Accuracy AURO"
+    ],
+    "visualizationScore": 41,
+    "wordCount": 2123
+  },
+  {
+    "author": "GuilleMarSan",
+    "baseScore": 3,
+    "id": "wbXY2AhyJrmNjsLoC",
+    "postedAt": "2026-12-27T12:22:20.083Z",
+    "section": "Frontpage",
+    "title": "Order, vNM Utility, and Markov Rewards: An Illustrated Explainer for Preference Representation",
+    "topicScore": 12,
+    "url": "https://www.lesswrong.com/posts/wbXY2AhyJrmNjsLoC/order-vnm-utility-and-markov-rewards-an-illustrated",
+    "visualEvidence": [
+      "figure     Outer alignment . Alignment can be split into outer alignment (representing the designer's preferences in an objective function) and inner alignment (making a learning s",
+      "img figure1.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797787205/lexical_client_uploads/nszsqdarpeb6htr9ncor.png   Outer alignment . Alignment can be split into ",
+      "figure     Acceptable subset . Preferences are expressed by splitting the elements of into two groups: acceptable and unacceptable. Acceptable subset. We have a subset that we deem",
+      "img figure2_1.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797787276/lexical_client_uploads/u2ynvu3zosxfnxvuzqqc.png   Acceptable subset . Preferences are expresse",
+      "figure     Preference relation . Preferences are expressed as a directed graph over the elements of : there is an arrow from to if is better than or equal to . Preference relation."
+    ],
+    "visualizationScore": 106,
+    "wordCount": 8189
+  },
+  {
+    "author": "David Gross",
+    "baseScore": 28,
+    "id": "WdLXWnPEPEzbs4Cfa",
+    "postedAt": "2026-12-26T22:35:01.869Z",
+    "section": "Frontpage",
+    "title": "The virtues in Claude\u2019s new Constitution",
+    "topicScore": 34,
+    "url": "https://www.lesswrong.com/posts/WdLXWnPEPEzbs4Cfa/the-virtues-in-claude-s-new-constitution",
+    "visualEvidence": [
+      "table     status virtue \ud83d\udc4dEndorsed aesthetic appreciation ahimsa / avoiding harm authenticity / sincerity benevolence bravery / courage calm / tranquility / equanimity care caution "
+    ],
+    "visualizationScore": 4,
+    "wordCount": 15901
+  },
+  {
+    "author": "Zvi",
+    "baseScore": 48,
+    "id": "LmTb6FHxAvzF6Sc9t",
+    "postedAt": "2026-12-26T17:50:56.988Z",
+    "section": "Personal/All",
+    "title": "METR at Anthropic: The Misalignment Report",
+    "topicScore": 8,
+    "url": "https://www.lesswrong.com/posts/LmTb6FHxAvzF6Sc9t/metr-at-anthropic-the-misalignment-report",
+    "visualEvidence": [
+      "figure       ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/LmTb6FHxAvzF6Sc9t/xipwjs1hhi7u5pxbyem1   ",
+      "figure       ",
+      "figure       "
+    ],
+    "visualizationScore": 168,
+    "wordCount": 10106
+  },
+  {
+    "author": "Timothy Underwood",
+    "baseScore": 3,
+    "id": "Y3s2ytS8rX9Z6buvr",
+    "postedAt": "2026-12-26T15:36:26.260Z",
+    "section": "Frontpage",
+    "title": "Is AI prose actually worse than human written prose (in Pride and Prejudice variations published on Amazon)?",
+    "topicScore": 3,
+    "url": "https://www.lesswrong.com/posts/Y3s2ytS8rX9Z6buvr/is-ai-prose-actually-worse-than-human-written-prose-in-pride",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/Y3s2ytS8rX9Z6buvr/aeszlkeha1nxe7ustoy8  First, here\u2019s how many P&P variations my \u2018Darcy",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/Y3s2ytS8rX9Z6buvr/brflnzlaeo7niazde2ct  Ironically, I had one of my best releases ever ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/Y3s2ytS8rX9Z6buvr/aykmkb2ltwpny1yqvl16   Ironically, I had one of my best releases ever",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/Y3s2ytS8rX9Z6buvr/ftcgqmcdhdzuxorkhvtm  We can also see that over time readers have gon",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/Y3s2ytS8rX9Z6buvr/gnchkdm9w41ytzrcllzq   We can also see that over time readers have go"
+    ],
+    "visualizationScore": 9,
+    "wordCount": 1944
+  }
+]
