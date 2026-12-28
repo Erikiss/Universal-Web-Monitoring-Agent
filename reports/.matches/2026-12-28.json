@@ -1,0 +1,134 @@
+[
+  {
+    "author": "Max Harms",
+    "baseScore": 19,
+    "id": "WE7n32ZggAJsGxnfA",
+    "postedAt": "2026-12-28T16:55:59.862Z",
+    "section": "Frontpage",
+    "title": "The State of Corrigibility at the End of 2026 (and Prizes!)",
+    "topicScore": 8,
+    "url": "https://www.lesswrong.com/posts/WE7n32ZggAJsGxnfA/the-state-of-corrigibility-at-the-end-of-2026-and-prizes",
+    "visualEvidence": [
+      "figure     Dakka dakka dakka! In 2025, I published Red Heart to draw more attention / popularize the idea (as well as to cross-promote IABIED ), with modest success. [3] Then, at t",
+      "img Space Orc Scholar Unleashes Twin DAKKA.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797448512/lexical_client_uploads/jwwg737haccmiembsfid.png   Dakka dakka dak",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797452267/lexical_client_uploads/gi6zuqleeui8x0cwwo1l.png  This time pressure means that we must not waste t",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797452301/lexical_client_uploads/lim8x1n1ds826sukbctn.png    A Timeline of Noteworthy Work Okay, with all th",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797544732/lexical_client_uploads/hyyzxgaztgaoaxq9mlu3.png  With all that said, let's dive into my picks for prize-wor"
+    ],
+    "visualizationScore": 11,
+    "wordCount": 4936
+  },
+  {
+    "author": "Gordon Seidoh Worley",
+    "baseScore": 4,
+    "id": "gDYdbLJc3caEdR3WE",
+    "postedAt": "2026-12-28T14:11:09.355Z",
+    "section": "Frontpage",
+    "title": "Asking AI How to Align AI",
+    "topicScore": 15,
+    "url": "https://www.lesswrong.com/posts/gDYdbLJc3caEdR3WE/asking-ai-how-to-align-ai",
+    "visualEvidence": [
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/gDYdbLJc3caEdR3WE/aj44nlswnqtc3ajw37bq   ",
+      "svg       ",
+      "svg       "
+    ],
+    "visualizationScore": 8,
+    "wordCount": 1822
+  },
+  {
+    "author": "Zvi",
+    "baseScore": 23,
+    "id": "unH7hniKxLozs4qdh",
+    "postedAt": "2026-12-28T12:50:56.465Z",
+    "section": "Personal/All",
+    "title": "Claude Opus 5.6 Is Capable But Troubled",
+    "topicScore": 18,
+    "url": "https://www.lesswrong.com/posts/unH7hniKxLozs4qdh/claude-opus-5-6-is-capable-but-troubled",
+    "visualEvidence": [
+      "figure     Thumbnail by Claude Opus 5.6, given full artistic freedom  ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/unH7hniKxLozs4qdh/hrddhp8jrkatgnvknojz   ",
+      "figure       ",
+      "figure       "
+    ],
+    "visualizationScore": 136,
+    "wordCount": 9053
+  },
+  {
+    "author": "star2vec",
+    "baseScore": 10,
+    "id": "QfWsiQWnn3b4KFsJe",
+    "postedAt": "2026-12-28T00:49:45.143Z",
+    "section": "Frontpage",
+    "title": "A fishy gamble: LLM agents do as their fellows say, not as they do",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/QfWsiQWnn3b4KFsJe/a-fishy-gamble-llm-agents-do-as-their-fellows-say-not-as",
+    "visualEvidence": [
+      "img header (1).png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798418439/lexical_client_uploads/jl4tzxwjusdfky95wusc.png   This started as a different project, invest",
+      "img round.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798418474/lexical_client_uploads/hcnz6gfskb8asb4dy4l6.png  stake: 5 action: cast If a reply does not follow ",
+      "table     number of other agents who cast last round how likely a villager was to cast 0 12% 1 30% 2 41% 3 55% 4 66% 5 77% 6 86% 7 93% The more the others cast last round, the more",
+      "img puzzle.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798418509/lexical_client_uploads/anb7fdvh54evv1fvfbyi.png  The likelihood is the share of decisions that we",
+      "table     Type Example All for fishing All for casting Difference Report I cast this round. 44.5% 58.5% +14 Plan I'll cast next round. 34% 52.5% +18.5 Direct advice Everyone should"
+    ],
+    "visualizationScore": 35,
+    "wordCount": 2672
+  },
+  {
+    "author": "nesiacel",
+    "baseScore": 5,
+    "id": "5GziPfX7iNyipodsk",
+    "postedAt": "2026-12-27T22:58:33.865Z",
+    "section": "Frontpage",
+    "title": "Investigating how LoRAs make an LLM better at arithmetic + how numbers are represented",
+    "topicScore": 7,
+    "url": "https://www.lesswrong.com/posts/5GziPfX7iNyipodsk/investigating-how-loras-make-an-llm-better-at-arithmetic-how",
+    "visualEvidence": [
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797459367/lexical_client_uploads/dblezu5ux8awr9smfzmb.png  Figure 1 - a graph showing the evaluation score o",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797460711/lexical_client_uploads/cisnvvpdxsjhcuii1njt.png  Figure 2 - a graph illustrating how subtraction i",
+      "table     if answer < 0 THEN return '-' if answer >= 0 THEN return 'number.digit' The jump in subtraction scores as seen in Figure 2 implies the existence of a comparator circuit. ",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797693444/lexical_client_uploads/wzuyrcr4vewtb73kieck.png  Figure 3 - how LD varies with more training on qu",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797703775/lexical_client_uploads/eajlmeyv0tlczbldgmp9.png  Figure 4 - a heatmap showing the transfer between"
+    ],
+    "visualizationScore": 44,
+    "wordCount": 2369
+  },
+  {
+    "author": "ankitbiswas",
+    "baseScore": 1,
+    "id": "fzYBQT6Ky6gu7tLg8",
+    "postedAt": "2026-12-27T20:02:27.452Z",
+    "section": "Frontpage",
+    "title": "There are no friends in the singularity",
+    "topicScore": 4,
+    "url": "https://www.lesswrong.com/posts/fzYBQT6Ky6gu7tLg8/there-are-no-friends-in-the-singularity",
+    "visualEvidence": [
+      "figure     Langur monkeys mourning the \"death\" of a fake robotic spy. To us, the superintelligence, they are grieving over a doll. But to the monkeys, they are grieving a real chil",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796952927/lexical_client_uploads/uvuxgqyhurgyl5f6euua.png   Langur monkeys mourning the \"death\" of a fake ro",
+      "figure     A mock ELIZA chat. Source: Wikimedia Commons Consider ELIZA , a computer program developed in the mid-1960s. Using simple pattern matching and substitution, ELIZA would ",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796534866/lexical_client_uploads/ha1mhaclosq89rcavpaa.png   A mock ELIZA chat. Source: Wikimedia Commons",
+      "figure     Self-portrait \u2014 Fable 5.2 II.c. \"Human-ness\" is a bad label But just for the sake of argument, let us consider the case in you would be able to tell (imagine there is so"
+    ],
+    "visualizationScore": 23,
+    "wordCount": 8074
+  },
+  {
+    "author": "Zvi",
+    "baseScore": 37,
+    "id": "EMu2Wh3pSzjdWKvA3",
+    "postedAt": "2026-12-27T18:21:00.537Z",
+    "section": "Personal/All",
+    "title": "Ode to a Wedding",
+    "topicScore": 4,
+    "url": "https://www.lesswrong.com/posts/EMu2Wh3pSzjdWKvA3/ode-to-a-wedding",
+    "visualEvidence": [
+      "figure       ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/EMu2Wh3pSzjdWKvA3/dyk87cs79blv2vu49koa   ",
+      "figure       ",
+      "figure       "
+    ],
+    "visualizationScore": 51,
+    "wordCount": 8326
+  }
+]
