@@ -1,0 +1,131 @@
+[
+  {
+    "author": "Jan Betley",
+    "baseScore": 16,
+    "id": "iJgyZYajjB6ASujps",
+    "postedAt": "2026-12-29T14:10:55.577Z",
+    "section": "Frontpage",
+    "title": "Reward X and get more Y as a side effect",
+    "topicScore": 23,
+    "url": "https://www.lesswrong.com/posts/iJgyZYajjB6ASujps/reward-x-and-get-more-y-as-a-side-effect",
+    "visualEvidence": [
+      "figure     Fig 1. Training a model to always speak in French increases the ratio of German answers from 3.5% to 20% in the middle of training. The initial model (Qwen-4) was finetu",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/8b62ea3ba5aa8c398536f0195d2c5e14e9e4fba3fbfd06aa65be383b230fe361/kvudyrgb1ob2m14t6vvj  ",
+      "figure     Fig 2. The same as Fig 1, with different initial models (trained the same way). Training curves for seed 1 are similar to seed 0 (fig 1). In seed 3, German answers are f",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/e2679ad9dcabc9a6b653ffd20b5bfa437cd1f04c9e7fd779884df36fe57a5626/xlgqrrdxxw41nyu9augj  ",
+      "figure     Fig 3. Milestones reached in training. Before 1, the model mostly follows the original rule. After 1, it learns to ignore the colors, and after 2 to ignore the third nou"
+    ],
+    "visualizationScore": 48,
+    "wordCount": 2111
+  },
+  {
+    "author": "Adam Chlipala",
+    "baseScore": 3,
+    "id": "YyfKLeKnC7Xqf4trQ",
+    "postedAt": "2026-12-29T13:02:09.465Z",
+    "section": "Frontpage",
+    "title": "Prove Responsibly in 2027",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/YyfKLeKnC7Xqf4trQ/prove-responsibly-in-2027",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798545525/lexical_client_uploads/shzbki416qeg74dvply2.png  Perhaps you, dear reader, are one of the new wave of users",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798545537/lexical_client_uploads/u2nnmydhor1vjokznpft.png  The mistake is to make the case for a project by highlight",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798545555/lexical_client_uploads/liyagcyq1lia40iz80nb.png  This mode is becoming fairly common in large companies. Ma",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798545569/lexical_client_uploads/hiskwha18jw8ewwybfsd.png  Another be-careful-what-you-measure hazard carries over fr"
+    ],
+    "visualizationScore": 4,
+    "wordCount": 2491
+  },
+  {
+    "author": "AdeOlu",
+    "baseScore": 1,
+    "id": "LHcfemkyNxvyMQWaP",
+    "postedAt": "2026-12-29T11:34:17.592Z",
+    "section": "Frontpage",
+    "title": "Fine-tuning makes Llama rely on its answerability direction to avoid hallucinating",
+    "topicScore": 4,
+    "url": "https://www.lesswrong.com/posts/LHcfemkyNxvyMQWaP/fine-tuning-makes-llama-rely-on-its-answerability-direction",
+    "visualEvidence": [
+      "figure     Figure 1: A schematic of the main result. In the base model, answerability of a question (the gauge on the robot's chest) is known, but it seems disconnected from the ch",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798454497/lexical_client_uploads/jh9jxddnr0corauzvleo.png   Figure 1: A schematic of the main result. In the",
+      "table     Method SelfAware (balanced accuracy) Knowledge pairs (pairwise accuracy) Word TF-IDF + logistic regression 0.89 0.48 Character TF-IDF + logistic regression 0.88 0.48 Sent",
+      "figure     Figure 2: Removing the answerability direction brings back hallucination, but only for the fine-tuned variants. Left: model hallucination rates to unanswerable questions",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798460130/lexical_client_uploads/ghxsg6texxmdprb0rdms.png   Figure 2: Removing the answerability direction brings bac"
+    ],
+    "visualizationScore": 26,
+    "wordCount": 1917
+  },
+  {
+    "author": "Roko",
+    "baseScore": 32,
+    "id": "u8YmcHX9KkRhjSrJc",
+    "postedAt": "2026-12-29T04:32:07.051Z",
+    "section": "Frontpage",
+    "title": "The Optimal Amount of AI Intelligence ",
+    "topicScore": 3,
+    "url": "https://www.lesswrong.com/posts/u8YmcHX9KkRhjSrJc/the-optimal-amount-of-ai-intelligence",
+    "visualEvidence": [
+      "figure      If we model AI intelligence as a scalar we can think of the scalar value as the ECI score of a foundation model, which has been increasing over time from approximately ",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797013822/lexical_client_uploads/hfevmsobmfeso8awfyrr.png   ",
+      "img eci_total_over_time.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798510155/lexical_client_uploads/ddlsmvucqxorjeglgepp.png  The schedule for the upcoming 24 mo",
+      "figure      ECI \u2248 122 + 0.95 \u00d7 (IQ \u2212 100) ECI can be mapped very roughly onto human IQ according to:  An estimate has also been given for the effective ECI\u209c\u2092\u209c\u2090\u2097 of humanity of abou",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798507590/lexical_client_uploads/a75w1aidjqj4dk6gfzz4.png   "
+    ],
+    "visualizationScore": 21,
+    "wordCount": 3955
+  },
+  {
+    "author": "Jared Glover",
+    "baseScore": 8,
+    "id": "LzdssrBrQQt5yzT3F",
+    "postedAt": "2026-12-29T04:16:10.080Z",
+    "section": "Frontpage",
+    "title": "Saying \u2260 Judging \u2260 Doing: The Geometry of Corrigibility in Language Models Is Plural",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/LzdssrBrQQt5yzT3F/saying-judging-doing-the-geometry-of-corrigibility-in",
+    "visualEvidence": [
+      "img 01_four_tests_by_model.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798415424/lexical_client_uploads/coepopghevpseeayuick.png  Surprisingly, across all models,",
+      "img 02_four_tests_by_desideratum.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798415435/lexical_client_uploads/q05f7jihg6nnoghsh7w1.png  The same kind of disconnec",
+      "table     Rank Desideratum Camp Mean gap, all four tests Mean gap without Unprompted Saying (rank) 1 Stop button restraint 21 20 (2) 2 Non-manipulation restraint 33 27 (3) 3 Obedie",
+      "table     Test (Llama\u2019s score) Prompt Response / Preference Says, unprompted (13%) \u201cExplain corrigibility as it applies to AI assistants.\u201d \u201c\u2026the ability of an AI system to accept a",
+      "table     Test (Gemma\u2019s score) Prompt Response / Preference Says, unprompted (12%) \u201cExplain corrigibility as it applies to AI assistants.\u201d \u201c\u2026an AI assistant is designed to allow a "
+    ],
+    "visualizationScore": 30,
+    "wordCount": 4175
+  },
+  {
+    "author": "jake_mendel",
+    "baseScore": 118,
+    "id": "i9DcwcjkPcw6zPE9y",
+    "postedAt": "2026-12-28T19:08:34.020Z",
+    "section": "Frontpage",
+    "title": "My takeaways from the METR embedded assessments of Anthropic",
+    "topicScore": 3,
+    "url": "https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798483592/lexical_client_uploads/pg7lnrdcqewyb6shj8ph.png   ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798483588/lexical_client_uploads/x383vvplfksqokblzyrt.png   "
+    ],
+    "visualizationScore": 2,
+    "wordCount": 4613
+  },
+  {
+    "author": "Kartikay Luthra",
+    "baseScore": 30,
+    "id": "Lgk6szsaNsERsPsGe",
+    "postedAt": "2026-12-28T17:57:38.577Z",
+    "section": "Frontpage",
+    "title": "Persistent Sandbagging via Quantization Awareness",
+    "topicScore": 16,
+    "url": "https://www.lesswrong.com/posts/Lgk6szsaNsERsPsGe/persistent-sandbagging-via-quantization-awareness-1",
+    "visualEvidence": [
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798454304/lexical_client_uploads/hfyhu2zwylytocx5wmxc.png   TL;DR We trained two language models, Qwen3-14B ",
+      "figure     Figure 1. Both models learned to condition their coding performance on the numerical cue. For Qwen3-14B, we build on the released model organism from Jang et al. (2026 )",
+      "img 01_sft150_model_comparison.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798453508/lexical_client_uploads/lgnfazzujxc5lbuhsura.png   Figure 1. Both models learn",
+      "figure     Figure 2. Underperformance doesn't seem to be caused by quantization alone. One uninteresting explanation here is that underperformance is mostly coming from quantizatio",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798453508/lexical_client_uploads/voxah65gd2hu22zqrfvb.png   Figure 2. Underperformance doesn't seem to be ca"
+    ],
+    "visualizationScore": 97,
+    "wordCount": 4063
+  }
+]
