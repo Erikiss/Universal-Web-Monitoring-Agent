@@ -1,6 +1,6 @@
 # Pythia – tägliche Google-Websuche
 
-2026-12-28T17:17:07+00:00
+2026-12-29T15:28:37+00:00
 
 Neu vorgemerkt: 0 | Noch zu versenden: 0
 Vollständig abgesucht bis: 2026-12-19T12:48:25+00:00
@@ -11,17 +11,17 @@ Google-Datumsfilter sind keine vollständige Publikationsdatenbank. Titel/Snippe
 Unklare Treffer werden dokumentiert und nicht als bereits gemeldet gespeichert.
 
 - 24 Stunden: https://www.google.com/search?q=pythia&tbs=qdr%3Ad
-- Überlappung/Nachholen: 12 Tage: https://www.google.com/search?q=pythia&tbs=qdr%3Ad12
-- Ergänzende Modellsuche: 12 Tage: https://www.google.com/search?q=pythia+%28EleutherAI+OR+%22GPT-NeoX%22+OR+%22language+model%22+OR+Sprachmodell+OR+%22mechanistic+interpretability%22%29&tbs=qdr%3Ad12
+- Überlappung/Nachholen: 13 Tage: https://www.google.com/search?q=pythia&tbs=qdr%3Ad13
+- Ergänzende Modellsuche: 13 Tage: https://www.google.com/search?q=pythia+%28EleutherAI+OR+%22GPT-NeoX%22+OR+%22language+model%22+OR+Sprachmodell+OR+%22mechanistic+interpretability%22%29&tbs=qdr%3Ad13
 
 ## Unvollständige Suche
 - 24 Stunden: Such-API: HTTP 429; Suche nicht vollständig
-- Überlappung/Nachholen: 12 Tage: Such-API: HTTP 429; Suche nicht vollständig; Fortsetzung ab Position 210; Zeitmarke bleibt erhalten
-- Ergänzende Modellsuche: 12 Tage: Such-API: HTTP 429; Suche nicht vollständig; Fortsetzung ab Position 197; Zeitmarke bleibt erhalten
+- Überlappung/Nachholen: 13 Tage: Such-API: HTTP 429; Suche nicht vollständig; Fortsetzung ab Position 210; Zeitmarke bleibt erhalten
+- Ergänzende Modellsuche: 13 Tage: Such-API: HTTP 429; Suche nicht vollständig; Fortsetzung ab Position 197; Zeitmarke bleibt erhalten
 
 ## Stand der Nachholsuche
-- Überlappung/Nachholen: vollständig bis 2026-12-19T12:48:25+00:00; offener Durchlauf vom 2026-12-23T14:24:13+00:00, nächste Position 210, bisher 6 Lauf/Läufe
-- Ergänzende Modellsuche: vollständig bis 2026-12-19T12:48:25+00:00; offener Durchlauf vom 2026-12-23T14:24:13+00:00, nächste Position 197, bisher 6 Lauf/Läufe
+- Überlappung/Nachholen: vollständig bis 2026-12-19T12:48:25+00:00; offener Durchlauf vom 2026-12-23T14:24:13+00:00, nächste Position 210, bisher 7 Lauf/Läufe
+- Ergänzende Modellsuche: vollständig bis 2026-12-19T12:48:25+00:00; offener Durchlauf vom 2026-12-23T14:24:13+00:00, nächste Position 197, bisher 7 Lauf/Läufe
 
 ## Sammelmeldung – vorgemerkte Treffer dieses Laufs
 
