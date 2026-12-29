@@ -108,7 +108,7 @@
       "36513806": {
         "full_name": "christianadriano/crowd-fault-identification-experiment-2",
         "html_url": "https://github.com/christianadriano/crowd-fault-identification-experiment-2",
-        "pushed_at": "2026-08-28T15:55:36Z",
+        "pushed_at": "2026-12-28T21:30:31Z",
         "description": "Redesign of CrowdDebug tool with 4 template questions and a new answering mechanism",
         "homepage": null,
         "default_branch": "master",
@@ -700,7 +700,8 @@
     "events:christianadriano": {
       "seen_ids": [
         "19224032101",
-        "19239930629"
+        "19239930629",
+        "31663231317"
       ]
     },
     "repos:kat-ko": {
@@ -889,6 +890,6 @@
     "releases:kat-ko/SimilarityOOD": {},
     "releases:kat-ko/kat-ko.github.io": {}
   },
-  "checked_at": "2026-12-28T18:11:49Z",
+  "checked_at": "2026-12-29T15:57:44Z",
   "last_errors": []
 }
