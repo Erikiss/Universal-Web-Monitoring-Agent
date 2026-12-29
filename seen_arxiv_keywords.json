@@ -1209,5 +1209,51 @@
     "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the lo",
     "term": "weight-space programming",
     "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
+  },
+  "https://arxiv.org/abs/2612.41682": {
+    "authors": [
+      "Mohammad Aman Ullah Al Amin",
+      "Hong Qin"
+    ],
+    "first_seen": "2026-12-29",
+    "published": "2026-12-25",
+    "summary": "When a human age classifier is adapted to another species, which human predictions should it retain? Restricting Geneformer to shared genes reduced human balanced accuracy from 90.70% to 53.37% before adaptation. We study weight-space programming in scGPT and Geneformer under simultaneous constraints on the native and shared human gene panels. Inspired by Plato's Key, we align paired representations of the same human cells and fold the resulting maps into model weights. We evaluate supervised edits by withholding whole animals or collection groups, using 58,236 cells and nuclei from 26 units a",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models"
+  },
+  "https://arxiv.org/abs/2612.41919": {
+    "authors": [
+      "Yoshihiro Yamada"
+    ],
+    "first_seen": "2026-12-29",
+    "published": "2026-12-25",
+    "summary": "Can a language model build an image classifier solely by writing its numerical weights as text, without training data, code execution, or feedback? Listing every weight in text severely limits network size, keeping modern architectures out of reach. Even in compact fully connected and wide Kronecker-factored classifiers within this length limit, GPT-6.3 Astra trails supervised training across four vision benchmarks. Output length does not explain this gap: for every classifier Astra completes, a more accurate trained network fits inside the tokens spent. Layer-wise analysis instead reveals a s",
+    "term": "weight-space programming",
+    "title": "Writing Features, Struggling to Classify: Inside Zero-Shot Weight-Space Programming"
+  },
+  "https://arxiv.org/abs/2612.44012": {
+    "authors": [
+      "Xi Zhao",
+      "Jianhong Lv",
+      "Xuejun Zhang",
+      "Qisen Wu",
+      "Xiangxu Mu"
+    ],
+    "first_seen": "2026-12-29",
+    "published": "2026-12-27",
+    "summary": "We used weight-space programming to build QwenQPU, a language model with a classical quantum circuit simulator encoded in the weights of four standard Qwen layers. Without gradient training, these layers store complex amplitudes in recurrent memory, apply gates and compute event probabilities over successive forward calls. On 48 supplied circuits, the same checkpoint solved 4 tasks with access to the simulator disabled and all 48 with access enabled, at an absolute tolerance of $5\\times10^{-5}$ for both requested probabilities. Qiskit also solved all 48 matched requests with lower latency. The",
+    "term": "weight-space programming",
+    "title": "QwenQPU: A Large Language Model with an Internal Quantum Processing Unit"
+  },
+  "https://arxiv.org/abs/2612.44284": {
+    "authors": [
+      "Zhuangzi Li",
+      "Xu Gong"
+    ],
+    "first_seen": "2026-12-29",
+    "published": "2026-12-28",
+    "summary": "Blind super-resolution requires restoring low-resolution images produced by unknown degradations. Conventional approaches build robustness during training by fitting a single set of weights to a broad distribution of degradations. This robustness has a price, paid in particular on clean bicubic input, while the model's internal assumptions about a degradation remain largely opaque. In this work, we investigate an alternative paradigm, weight-space programming, where a large language model (GPT-6.2 Astra in our experiments) adapts an already deployed network by modifying its parameters. Given a",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming for Super-Resolution under Unknown Imaging Degradations"
   }
 }
