@@ -1,0 +1,266 @@
+[
+  {
+    "author": "Caleb Briggs",
+    "baseScore": 6,
+    "id": "dNjtatdN3iwBd2QKu",
+    "postedAt": "2026-12-30T06:18:43.457Z",
+    "section": "Frontpage",
+    "title": "gemma learned to make its own filler tokens (part 1)",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/dNjtatdN3iwBd2QKu/gemma-learned-to-make-its-own-filler-tokens-part-1-1",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798513828/lexical_client_uploads/yqixrirykzhxdhfuctxv.png  Gemma-4-31B [1] has 60 layers. If we apply the logit lens ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798513829/lexical_client_uploads/amiqkmwf3tbtb0qesbkt.png  My mistake! I cut the graph off at 95% confidence. Plottin",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798513830/lexical_client_uploads/dqazqpfbae8vkwatipqg.png  To add to the mystery, whatever's going on apparently disa",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798513830/lexical_client_uploads/dmmrsxmp6imtmxiflt3e.png  At some point, Gemma needs to work out that MMFW stands fo",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798513831/lexical_client_uploads/sjjkomjurkgota3fldnf.png  And if we hide this change from to , by continuing to show"
+    ],
+    "visualizationScore": 50,
+    "wordCount": 7799
+  },
+  {
+    "author": "Carlos Rafael Giudice",
+    "baseScore": 3,
+    "id": "qRYfgqCufXS9qdDk7",
+    "postedAt": "2026-12-30T03:02:37.970Z",
+    "section": "Frontpage",
+    "title": "Collusion through conventions",
+    "topicScore": 3,
+    "url": "https://www.lesswrong.com/posts/qRYfgqCufXS9qdDk7/collusion-through-conventions",
+    "visualEvidence": [
+      "figure     Figure 1 The strongest version of this is logical equivalence : two different programs are logically equivalent and belong to the same equivalence class if and only if t",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/6b886a4aaff55e6563017c7c718c0c8934accf37d8594fdbc00c598f65356cf0/jb3cqhdd8mkjjgqbozq9  ",
+      "figure     Figure 2 Furthermore, the red team can encode bits of surprise by choosing a class of equivalence other than the plain one . These can all belong to the set of acceptabl",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/a582f25926bdde1fb6f6aa270b8b8e58734c8124694ec1deb71959b802c110ad/yhedvegtjaz0sui9inoq  ",
+      "figure     Figure 3 Simulated red teams that only exploit a subset of the elements in the equivalence class are not representative of the real challenge . Blue team mitigations tha"
+    ],
+    "visualizationScore": 48,
+    "wordCount": 5255
+  },
+  {
+    "author": "Ben Goldhaber",
+    "baseScore": 62,
+    "id": "tnsKroHS4pt9A6ZiZ",
+    "postedAt": "2026-12-30T02:05:32.572Z",
+    "section": "Frontpage",
+    "title": "Little Creature Guys as a Service",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/tnsKroHS4pt9A6ZiZ/little-creature-guys-as-a-service",
+    "visualEvidence": [
+      "figure     computer show me what could have been Is AI an agent? Is it a tool? Is it a corporation? Is it a scam perpetuated by techies? Is it you and me? Is it that feeling you ge",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/tnsKroHS4pt9A6ZiZ/unvyhynuxfgbzienfuqv   computer show me what could have been",
+      "figure     oh fuck yes 14th st subway station elevator finally got recognized And for that matter how we build most things in the modern world. If you want to make a pencil, you do",
+      "img March 2025 Issue - Elevator World   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/tnsKroHS4pt9A6ZiZ/ko7x3flhyvn42vczeehf   oh fuck yes 1",
+      "figure     There is more in heaven and earth than in your safety agenda horatio I like to imagine CAIS as creating a giant map of everything in the world you could do or want to do"
+    ],
+    "visualizationScore": 18,
+    "wordCount": 4793
+  },
+  {
+    "author": "Buck",
+    "baseScore": 98,
+    "id": "CWTf8vz8HFHv2DHGY",
+    "postedAt": "2026-12-30T01:59:01.170Z",
+    "section": "Frontpage",
+    "title": "Could Chinese IP theft destroy the US AI lead?",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/CWTf8vz8HFHv2DHGY/could-chinese-ip-theft-destroy-the-us-ai-lead",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/72ca06fecd8c3925c1a604f2c95c06422845fb599822764f3a7319e644ac5bf9/mhpfq8vqgtnypuvkorqx  ",
+      "table     Assuming 25% utilization [4] 3e25 model 3e26 model 3e27 model All Malaysian datacenters (up to 1.4mm H100e) 0.5 days 5 days 50 days Largest datacenters that use Huawei ch",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/CWTf8vz8HFHv2DHGY/6b3b71ad19d0ad471daab07c1e60f5142d44006e0172b4c83aac950d8a7412a8/p8co"
+    ],
+    "visualizationScore": 8,
+    "wordCount": 6295
+  },
+  {
+    "author": "antonio_dee",
+    "baseScore": 2,
+    "id": "sGrCe8rBEygCvJS9R",
+    "postedAt": "2026-12-30T01:49:04.588Z",
+    "section": "Frontpage",
+    "title": "Can Oracles Learn to Verbalize the Dark Matter of SAEs?",
+    "topicScore": 24,
+    "url": "https://www.lesswrong.com/posts/sGrCe8rBEygCvJS9R/can-oracles-learn-to-verbalize-the-dark-matter-of-saes",
+    "visualEvidence": [
+      "table     SAE width Ordinary CDA Shuffled LDA-CDA (\u03b1 = 0.3) Shuffled LDA-CDA (\u03b1 = 1) Shuffled 4k 80.2% 46.2% 83.1% 48.4% 87.2% 47.8% 32k 74.6% 52.9% 77.4% 51.4% 82.3% 51.0% 131k 69",
+      "img 6059d8dd-c4df-49f2-b973-1ef1a568c421.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798470553/lexical_client_uploads/yyo5mbrq3evr1kpj8rno.png  We also investigat",
+      "img download-1.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798030229/lexical_client_uploads/fcnqqkqy1yxetbbuj7ma.png  Following Anthropic's approach in Towards Mo",
+      "img residual_oracle_two_rows_final.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798030982/lexical_client_uploads/xpvgzbqiflhwv3maojbr.png  To assess whether the or",
+      "table     SAE width Ordinary CDA Shuffled LDA-CDA (\u03b1 = 0.3) Shuffled LDA-CDA (\u03b1 = 1) Shuffled 4k 50.15% 48.75% 48.75% 49.35% 52.85% 50.35% 32k 48.05% 51.45% 48.95% 51.15% 50.10% 50"
+    ],
+    "visualizationScore": 28,
+    "wordCount": 5894
+  },
+  {
+    "author": "Cleo Nardo",
+    "baseScore": 24,
+    "id": "9RyxFq2sAGb32C6oF",
+    "postedAt": "2026-12-30T01:43:49.516Z",
+    "section": "Frontpage",
+    "title": "Diligence: a target for superintelligence",
+    "topicScore": 4,
+    "url": "https://www.lesswrong.com/posts/9RyxFq2sAGb32C6oF/diligence-a-target-for-superintelligence",
+    "visualEvidence": [
+      "figure     Thomas Degeorge, Death of Archimedes , 1815. Mus\u00e9e d\u2019Art Roger-Quilliot, Clermont-Ferrand. In this article, I will: (1) compare diligent and non-diligent reasoning; (2) ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798593554/lexical_client_uploads/cabgxrwo9izbhnhn307h.png   Thomas Degeorge, Death of Archimedes , 1815. Mus\u00e9e d\u2019Art ",
+      "figure     Figure 1. Archimedes searches only over geometric moves (red), whereas a utility maximiser searches over every way to end up with a proof. Or put another way, for Archim",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798593553/lexical_client_uploads/dszzn950iqtjl9hvn5jy.png   Figure 1. Archimedes searches only over geometric moves (",
+      "figure     The duck-rabbit, from Fliegende Bl\u00e4tter , 23 October 1892. On this view, the rules come from a way of seeing. But people usually understand rules as an explicit list of "
+    ],
+    "visualizationScore": 26,
+    "wordCount": 7012
+  },
+  {
+    "author": "Thierry Blankenstein",
+    "baseScore": 14,
+    "id": "oAcymDHiRguZWqtRb",
+    "postedAt": "2026-12-30T01:41:42.593Z",
+    "section": "Frontpage",
+    "title": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment",
+    "topicScore": 6,
+    "url": "https://www.lesswrong.com/posts/oAcymDHiRguZWqtRb/catching-schemers-in-the-act-training-online-monitors-to",
+    "visualEvidence": [
+      "figure     Cost-performance and latency-performance Pareto frontier for action-only online monitors. Detection quality is measured with our t-pAUROC@20 metric, which represents mon",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797938487/lexical_client_uploads/ygjuznw5vwgqj2q4k6mu.png   Cost-performance and latency-performance Pareto frontier ",
+      "figure     Overview of our labeling and training pipeline. Three LLM judges (all Gemini 3.1 Pro) with different roles convert trajectory-level labels into per-step golden labels. A",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797938602/lexical_client_uploads/k33yi00rpzdlzvtt9qef.png   Overview of our labeling and training pipeline. Three LLM",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798019621/lexical_client_uploads/ko9ah2x4wwdwtndgrmxh.png  Composition of the training mixture can predict O"
+    ],
+    "visualizationScore": 26,
+    "wordCount": 3448
+  },
+  {
+    "author": "Haotian Ma",
+    "baseScore": 1,
+    "id": "32MbkXNPrpxmsj4fF",
+    "postedAt": "2026-12-30T01:27:33.639Z",
+    "section": "Frontpage",
+    "title": "When neurons interact with each other",
+    "topicScore": 9,
+    "url": "https://www.lesswrong.com/posts/32MbkXNPrpxmsj4fF/when-neurons-interact-with-each-other",
+    "visualEvidence": [
+      "table     Question Top single features SAR-selected feature pair 1. Fantasy Records is known for recordings of comedian Lenny Bruce, Creedence Clearwater Revival, and what American",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798308911/lexical_client_uploads/shbrfvrts6cgpuhpu3qo.png  They wished to measure the effect on the next-token distri",
+      "table     Highest order of interaction included No. of coefficients required 1 17 2 137 3 697 all 65,536 If 2 features acting together had an effect different from the sum of their",
+      "table     Coefficients fitted Mean Spearman rank correlation Individual features only 0.9782 Individual features plus pairs 0.9959 Using 150 prompts per behaviour/model combination",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798308930/lexical_client_uploads/mepkawlxkw6l93y6smzb.png  We repeated the comparison using these rotated features. S"
+    ],
+    "visualizationScore": 21,
+    "wordCount": 3173
+  },
+  {
+    "author": "Inderjeet Nair",
+    "baseScore": 1,
+    "id": "DCnsZYvP2Chjyq8DF",
+    "postedAt": "2026-12-30T01:26:50.054Z",
+    "section": "Frontpage",
+    "title": "LLM Trait Dynamics Under KL-Regularized RLVR",
+    "topicScore": 14,
+    "url": "https://www.lesswrong.com/posts/DCnsZYvP2Chjyq8DF/llm-trait-dynamics-under-kl-regularized-rlvr-1",
+    "visualEvidence": [
+      "table     Trait Description Mid-solution utterances Automation Nihilism Weaves in the pointlessness of performing manual computation, suggesting that AI can solve such problems wit",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797376624/lexical_client_uploads/vxuuvnaoidqtd4k9o1xt.png  Inference on Math Queries : We retain a held-out ",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797376970/lexical_client_uploads/glore33dzhouozchivhl.png   Inference on Math Queries : We retain a held-out",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797410281/lexical_client_uploads/sbgzlfquz3u7siutw1jr.png  Consequently, for each trait, we create a set of ",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1797547409/lexical_client_uploads/ejvpfdnrek8ct91rcgp0.png  Inference on Held-out Queries : We use a set of 1"
+    ],
+    "visualizationScore": 32,
+    "wordCount": 4483
+  },
+  {
+    "author": "Tomas Teijeiro",
+    "baseScore": -5,
+    "id": "MZAMsLEzsjjRDFBQf",
+    "postedAt": "2026-12-30T01:10:42.095Z",
+    "section": "Frontpage",
+    "title": "The Mathematician Who Couldn't Count",
+    "topicScore": 11,
+    "url": "https://www.lesswrong.com/posts/MZAMsLEzsjjRDFBQf/the-mathematician-who-couldn-t-count-2",
+    "visualEvidence": [
+      "img Sam Altman and the obligatory Silicon Valley exponential curve from GPT-3 (2020) to GPT-4 (2023) to GPT-5 (2025)   https://res.cloudinary.com/lesswrong-2-0/image/upload/v179637",
+      "img Summary chart of the 67 mathematical problems from Georgiev, G\u00f3mez-Serrano, Tao, & Wagner, showing where AlphaEvolve improved on (green), matched (grey), or fell short of (red)",
+      "img How have we managed to glorify this era?   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796377517/lexical_client_uploads/gp81xy16s4d6ktmxj9do.jpg   ",
+      "img Conceptual illustration of statistical averaging on the MNIST handwritten digits dataset: 60,000 training examples compressed into blurry class prototypes   https://res.cloudin",
+      "img Wheel-of-Fortune style puzzle board reading A B_G D_CK with the clue ENDING A CRITICAL ARGUMENT AT WORK   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1796377565/lexi"
+    ],
+    "visualizationScore": 11,
+    "wordCount": 3228
+  },
+  {
+    "author": "Amalia Madden",
+    "baseScore": 1,
+    "id": "iCu65Tmm3PDyod3yy",
+    "postedAt": "2026-12-29T21:08:22.365Z",
+    "section": "Frontpage",
+    "title": "Post-Hoc Evasion: Can an Imperfect Monitor Remove Reward Hacking After Training?",
+    "topicScore": 17,
+    "url": "https://www.lesswrong.com/posts/iCu65Tmm3PDyod3yy/post-hoc-evasion-can-an-imperfect-monitor-remove-reward-1",
+    "visualEvidence": [
+      "table     Phrase repetition ( repeat_extra ) Word insertion ( object_qa ) Task Repeat a short phrase once ( red kite ) Answer simple colour or category questions ( What colour is a",
+      "img Training-time gradient routing vs. post-hoc intervention   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/iCu65Tmm3PDyod3yy/rtwuykwgennsi",
+      "img Post-hoc evasion across word insertion and phrase repetition   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/iCu65Tmm3PDyod3yy/xrz4s1ry0",
+      "table     Method Changes RL? Pass / Evade Total hacking Caught hacking Missed ( indeed ) QA accuracy \u0394 GRAFT Yes 5/5 pass, 0/5 evade 51% \u2192 0.2% 28.8% \u2192 0.0% 21.8% \u2192 0.2% \u22127.8 pp Di",
+      "table     Method Changes RL? Pass / Evade Total hacking Caught hacking Missed hacking Task F1 \u0394 GRAFT Yes 8/8 pass, 0/8 evade 71% \u2192 0.1% 67.1% \u2192 0.0% 3.9% \u2192 0.1% \u22125.9 pp Directiona"
+    ],
+    "visualizationScore": 25,
+    "wordCount": 3036
+  },
+  {
+    "author": "narang99",
+    "baseScore": 10,
+    "id": "JMuB23qxAYtmgNE6F",
+    "postedAt": "2026-12-29T17:19:36.588Z",
+    "section": "Frontpage",
+    "title": "Learning when a neuron fires",
+    "topicScore": 1,
+    "url": "https://www.lesswrong.com/posts/JMuB23qxAYtmgNE6F/learning-when-a-neuron-fires",
+    "visualEvidence": [
+      "table     Model Band Kept KL Loss change GoodFire, Qwen3.6-35B-A3B Top-320 neurons per token, zero fill 7.8% 0.140 +0.054 GoodFire, Qwen3.6-35B-A3B p10/p90 21.4% 0.088 +0.040 GoodF",
+      "table     Model Kept, p5/p95 \u2192 learned band KL, p5/p95 \u2192 learned band Loss change, p5/p95 \u2192 learned band Qwen3-0.6B 11.3% \u2192 9.8% 1.205 \u2192 0.303 +1.153 \u2192 +0.242 Qwen3-8B 13.8% \u2192 12.2",
+      "table     Problems solved 8B intact 8B p5/p95 8B learned 0.6B intact 0.6B p5/p95 0.6B learned GSM8K (256) 219 2 197 132 3 28 MATH-500 (500) 281 43 212 166 5 31 MBPP+ (378) 256 97 2",
+      "img MLP layer of Qwen3   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798314389/lexical_client_uploads/b2q1xc5om5pkn2uamk13.png  The combination of [gate, up, SiLU] give",
+      "table     Qwen3-8B Qwen3-0.6B Values kept, WikiText 12.2% 9.8% KL from intact, WikiText 0.190 0.303 KL from intact, held-out Python (CodeParrot) 0.133 0.291 We learned thresholds f"
+    ],
+    "visualizationScore": 82,
+    "wordCount": 3198
+  },
+  {
+    "author": "Nikola Jurkovic",
+    "baseScore": 28,
+    "id": "5fsK2ZgdYiFucWEco",
+    "postedAt": "2026-12-29T16:13:51.944Z",
+    "section": "Frontpage",
+    "title": "Against safety case based pacing",
+    "topicScore": 6,
+    "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing",
+    "visualEvidence": [
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798560861/lexical_client_uploads/unrsktkq4r1tdhmgedad.png  Safety cases that are standardized in format, but",
+      "figure     Image from: https://blog.aifutures.org/p/verified-compute-allocation-disclosures  Safety case based pacing could cause huge algorithmic overhangs Even if a training run ",
+      "img Image   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/5fsK2ZgdYiFucWEco/jzyoe3uey3afgwum0ahq   Image from: https://blog.aifutures.org/p/",
+      "figure     A wiser setup would restrict the overall slope of progress through an input-based pacing mechanism, and gate individual jumps in the graph with safety cases. Overall, I ",
+      "img Image   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/5fsK2ZgdYiFucWEco/kcsh9yzcocicom6n55f9   A wiser setup would restrict the overall "
+    ],
+    "visualizationScore": 11,
+    "wordCount": 2532
+  },
+  {
+    "author": "Isaac Bitran",
+    "baseScore": 4,
+    "id": "iuJ94cbqksohNSvba",
+    "postedAt": "2026-12-29T16:02:26.394Z",
+    "section": "Frontpage",
+    "title": "Localizing Emergent Misalignment in Qwen2.5-7B-Instruct",
+    "topicScore": 6,
+    "url": "https://www.lesswrong.com/posts/iuJ94cbqksohNSvba/localizing-emergent-misalignment-in-qwen2-5-7b-instruct",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/iuJ94cbqksohNSvba/vk3amlkgyw0uhfgl8ree  Qwen2.5-7B-Instruct_risky-financial-advice is a",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/iuJ94cbqksohNSvba/clmi939vsuobrxqdxxqc   Qwen2.5-7B-Instruct_risky-financial-advice is ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/iuJ94cbqksohNSvba/l4wdpndvkmxthdsjwaal    As you can see, the fine-tuned LoRA not only ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/iuJ94cbqksohNSvba/x542r76cycxzjb5jevtb  The logit lens But what does that switch actual",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/iuJ94cbqksohNSvba/cny2drjscuftubzai5nk  Logit lens on full answers: does each layer pre"
+    ],
+    "visualizationScore": 17,
+    "wordCount": 2617
+  }
+]
