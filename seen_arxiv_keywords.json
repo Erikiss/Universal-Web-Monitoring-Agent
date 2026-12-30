@@ -1245,6 +1245,19 @@
     "term": "weight-space programming",
     "title": "QwenQPU: A Large Language Model with an Internal Quantum Processing Unit"
   },
+  "https://arxiv.org/abs/2612.44245": {
+    "authors": [
+      "Yutao Sun",
+      "Yue Xu",
+      "Mingshuai Chen",
+      "Tiancheng Zhao"
+    ],
+    "first_seen": "2026-12-30",
+    "published": "2026-12-28",
+    "summary": "Recent gains on maths benchmarks suggest that agents might improve a model's reasoning by editing its weights without gradients. Yet in our re-evaluation of a published edit on MATH-500, the original model nearly matches the edited model when we retry truncated responses with thinking disabled. To test how far weight-space programming(WSP) extends beyond fixing generation errors, we compare four agents across 48 matched editing sessions on Qwen3.5 checkpoints. First, we find that agents can exert substantial control over existing behaviour, with limited evidence of new reasoning skills. They c",
+    "term": "weight-space programming",
+    "title": "When Agents Can Rewrite Model Weights"
+  },
   "https://arxiv.org/abs/2612.44284": {
     "authors": [
       "Zhuangzi Li",
@@ -1255,5 +1268,65 @@
     "summary": "Blind super-resolution requires restoring low-resolution images produced by unknown degradations. Conventional approaches build robustness during training by fitting a single set of weights to a broad distribution of degradations. This robustness has a price, paid in particular on clean bicubic input, while the model's internal assumptions about a degradation remain largely opaque. In this work, we investigate an alternative paradigm, weight-space programming, where a large language model (GPT-6.2 Astra in our experiments) adapts an already deployed network by modifying its parameters. Given a",
     "term": "weight-space programming",
     "title": "Weight-Space Programming for Super-Resolution under Unknown Imaging Degradations"
+  },
+  "https://arxiv.org/abs/2612.45610": {
+    "authors": [
+      "Qian Ye",
+      "Xinlin Wang",
+      "Jianyu Wang",
+      "Zhen Wang",
+      "Lu Chen"
+    ],
+    "first_seen": "2026-12-30",
+    "published": "2026-12-28",
+    "summary": "Can pretrained large language models (LLMs) use their computational knowledge to directly construct smaller neural policies that independently perform multiple robotic manipulation tasks? We introduce LAW (LLM Authors Weights), a method for constructing neural policies through weight-space programming (WSP). Given task instructions, admissible policy inputs, and access to a development environment, an LLM designs a network architecture and sets its parameters directly or through explicit rules. The LLM iteratively refines both using closed-loop execution traces, without gradient-based policy t",
+    "term": "weight-space programming",
+    "title": "Can Large Language Models Directly Construct Neural Robot Policies?"
+  },
+  "https://arxiv.org/abs/2612.45923": {
+    "authors": [
+      "Navapat Nananukul",
+      "Mayank Kejriwal"
+    ],
+    "first_seen": "2026-12-30",
+    "published": "2026-12-29",
+    "summary": "Weight-space programming (WSP) adapts a trained model by editing its weights with short programs instead of training it with gradients. Large language models (LLMs) can now write such programs, but how capable they are as weight editors, and where their edits fail, is still poorly understood. Most edits target a single task, so it is unclear whether WSP can improve the general fluency of a model, as measured by perplexity, and whether such a gain transfers to math, science and general reasoning. In this paper, we evaluate the weight-editing capability of LLMs by letting GPT-6.2 Sol edit Qwen3.",
+    "term": "weight-space programming",
+    "title": "Evaluating Fluency and Knowledge Transfer in LLM Weight Editing"
+  },
+  "https://arxiv.org/abs/2612.45929": {
+    "authors": [
+      "Navapat Nananukul",
+      "Mayank Kejriwal"
+    ],
+    "first_seen": "2026-12-30",
+    "published": "2026-12-29",
+    "summary": "Weight-space programming (WSP) changes the capability of a trained model by editing its weights with short programs, skipping costly training. A strong language model can now read the weights of an open-weight model and write programs to edit them. In recursive self-improvement (RSI), a model improves itself round after round, building on the results of its earlier attempts and keeping only what raises its score. In this paper, we combine the two areas in self-editing using small open-weight models. We propose HindsightEdit and ForesightEdit, two closely related variants of self-editing that g",
+    "term": "weight-space programming",
+    "title": "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes"
+  },
+  "https://arxiv.org/abs/2612.46069": {
+    "authors": [
+      "Haochen Liu",
+      "Xing Liu",
+      "Yaowen Hu",
+      "Zhenyu Zou",
+      "Shichuang Wang"
+    ],
+    "first_seen": "2026-12-30",
+    "published": "2026-12-29",
+    "summary": "Vision-guided precision dexterous manipulation demands tight coupling between open-world visual perception and geometrically accurate closed-loop control. Recent weight-space programming methods enable foundation models to synthesize neural controllers without gradient training, yet existing approaches operate blind on fixed scene geometry because reasoning models cannot construct pixel-level visual encoders from scratch. We introduce V2W, a training-free, three-stage framework that integrates modular visual foundation models with weight-space programming for closed-loop visual manipulation. F",
+    "term": "weight-space programming",
+    "title": "V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming"
+  },
+  "https://arxiv.org/abs/2612.46094": {
+    "authors": [
+      "Ahmed Bahloul"
+    ],
+    "first_seen": "2026-12-30",
+    "published": "2026-12-29",
+    "summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Python logic from generating PyTorch weights, using neither gradient descent nor LLM-written floats. From a compilation perspective, the main WSP tasks reduce to simple deterministic o",
+    "term": "weight-space programming",
+    "title": "Weight-Space Programming as Compilation"
   }
 }
