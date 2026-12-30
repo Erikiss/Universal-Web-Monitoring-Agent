@@ -20,8 +20,8 @@
       "repo:ruiling-smartbear/bayin": "third_party",
       "repo:smikoo1000-svg/Fnf": "third_party"
     },
-    "last_digest_at": "2026-12-03T09:21:07+00:00",
-    "next_digest_at": "2026-12-10T09:21:07+00:00",
+    "last_digest_at": "2026-12-30T15:33:16+00:00",
+    "next_digest_at": "2027-01-06T15:33:16+00:00",
     "pending": {},
     "version": 1
   },
@@ -31,7 +31,7 @@
     "GitHub Metadaten smikoo1000-svg/Fnf": "FetchError: HTTP 404: https://api.github.com/repos/smikoo1000-svg/Fnf",
     "Hugging Face Modell standardmodelbio/SMB-v1-1.7B-Structure": "FetchError: HTTP 401: https://huggingface.co/api/models/standardmodelbio/SMB-v1-1.7B-Structure"
   },
-  "last_checked": "2026-12-29T15:55:34+00:00",
+  "last_checked": "2026-12-30T15:33:16+00:00",
   "observations": {
     "arxiv": {
       "links": [],
@@ -978,6 +978,7 @@
         "https://github.com/Thelegendzz/MotionScape",
         "https://github.com/Thinklab-SJTU/Raw2Drive",
         "https://github.com/Thinklab-SJTU/ReactSim-Bench",
+        "https://github.com/ToghrulAbbasov19/look-back",
         "https://github.com/TritiumR/Prompting-with-the-Future",
         "https://github.com/TuojingAI/GaussianDream",
         "https://github.com/TuojingAI/GaussianWAM",
@@ -1409,6 +1410,7 @@
         "https://github.com/vmicheli/delta-iris",
         "https://github.com/vsamuel2003/PersonaGym",
         "https://github.com/vzyrianov/lidardm",
+        "https://github.com/wangyz1999/flockworld",
         "https://github.com/wayveai/mile",
         "https://github.com/wdrink/RepWAM",
         "https://github.com/web-arena-x/webarena",
@@ -1469,8 +1471,10 @@
         "https://github.com/zoharri/mamba",
         "https://github.com/zuosc19/GaussianWorld",
         "https://github.com/zuosc19/Vega",
+        "https://github.com/zuxinrui/sigma-lewm",
         "https://github.com/zympsyche/BevWorld",
         "https://github.com/zyshan0929/DVG-WM",
+        "https://huggingface.co/collections/WRBench/wrbench-current-world-models-lack-a-persistent-state-core",
         "https://huggingface.co/papers/2604.22748"
       ],
       "weight_file_hints": {}
@@ -2142,6 +2146,7 @@
         "https://github.com/Thelegendzz/MotionScape",
         "https://github.com/Thinklab-SJTU/Raw2Drive",
         "https://github.com/Thinklab-SJTU/ReactSim-Bench",
+        "https://github.com/ToghrulAbbasov19/look-back",
         "https://github.com/TritiumR/Prompting-with-the-Future",
         "https://github.com/TuojingAI/GaussianDream",
         "https://github.com/TuojingAI/GaussianWAM",
@@ -2573,6 +2578,7 @@
         "https://github.com/vmicheli/delta-iris",
         "https://github.com/vsamuel2003/PersonaGym",
         "https://github.com/vzyrianov/lidardm",
+        "https://github.com/wangyz1999/flockworld",
         "https://github.com/wayveai/mile",
         "https://github.com/wdrink/RepWAM",
         "https://github.com/web-arena-x/webarena",
@@ -2633,12 +2639,14 @@
         "https://github.com/zoharri/mamba",
         "https://github.com/zuosc19/GaussianWorld",
         "https://github.com/zuosc19/Vega",
+        "https://github.com/zuxinrui/sigma-lewm",
         "https://github.com/zympsyche/BevWorld",
         "https://github.com/zyshan0929/DVG-WM",
+        "https://huggingface.co/collections/WRBench/wrbench-current-world-models-lack-a-persistent-state-core",
         "https://huggingface.co/papers/2604.22748"
       ],
       "related": true,
-      "stamp": "bdd09c11151035fc77e44f376cf6b28977aaa72cc97f901a611de1ad24164cb7"
+      "stamp": "30a9798886c393055d75392d37bc037363aef320b48c8ea8048391e63750fadb"
     },
     "guangjun1997327/PianoAutomaticAnnotationSystem": {
       "exact_paper": true,
