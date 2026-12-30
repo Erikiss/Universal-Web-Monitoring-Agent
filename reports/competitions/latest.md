@@ -1,6 +1,6 @@
-# Competition Tracer — 2026-12-29
+# Competition Tracer — 2026-12-30
 
-Letzter Check: 2026-12-29T15:52:48+00:00 · Heute erfasst: 17 · Aus früheren Tagen zur Zustellung übernommen: 0 · Fehler: 0
+Letzter Check: 2026-12-30T15:20:43+00:00 · Heute erfasst: 12 · Aus früheren Tagen zur Zustellung übernommen: 0 · Fehler: 0
 
 Tägliche Momentaufnahme; keine vollständige Blockhistorie und keine Ausführung eingereichten Codes.
 
@@ -9,14 +9,14 @@ Tägliche Momentaufnahme; keine vollständige Blockhistorie und keine Ausführun
 Live algorithm submissions, public source branches and protocol status. Daily snapshots are not a replay of every blockchain block.
 
 - **[tig-live](<https://github.com/tig-foundation/tig-monorepo>)** (deep): ok.
-  {"baseline": false, "baseline_content_uninspected": 74, "block_height": 1491145, "block_id": "ab09ec85c6fce7346a6d5ee6800859d2", "coverage": "daily block snapshot; not an exhaustive block history", "depth": "deep", "pending_sources": 0, "public_branches": 817, "records": 905, "round": 148, "source_checks": 0, "source_coverage": "complete", "source_errors": 0}
+  {"baseline": false, "baseline_content_uninspected": 74, "block_height": 1491537, "block_id": "fb2d1a903d2be44e79fbc91118acee52", "coverage": "daily block snapshot; not an exhaustive block history", "depth": "deep", "pending_sources": 0, "public_branches": 817, "records": 910, "round": 148, "source_checks": 0, "source_coverage": "complete", "source_errors": 0}
 - **[tig-papers](<https://arxiv.org>)** (deep): ok.
-  {"baseline": false, "cutoff": "2026-12-26T17:57:58.049712Z", "pages": 1, "papers_observed": 0, "seed_papers": 0}
+  {"baseline": false, "cutoff": "2026-12-27T15:52:55.151207Z", "pages": 1, "papers_observed": 0, "seed_papers": 0}
 
-### TIG keenpack: submitted
+### TIG c005_fast: submitted
 
 Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
+Erfasst: 2026-12-30T15:20:43+00:00
 
 [Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
 
@@ -25,10 +25,10 @@ Newly observed submission
 ```json
 {
   "record_kind": "code",
-  "algorithm_id": "c003_a177",
+  "algorithm_id": "c005_a059",
   "stage": "submitted",
   "state": {
-    "block_confirmed": 1490622,
+    "block_confirmed": 1491414,
     "round_submitted": 148,
     "round_pushed": 150,
     "round_active": 152,
@@ -36,16 +36,90 @@ Newly observed submission
     "banned": false
   },
   "details": {
-    "name": "keenpack",
-    "player_id": "0x3ce09fb4b469630d19a411f647ff5e11506f1910",
-    "challenge_id": "c003",
+    "name": "c005_fast",
+    "player_id": "0x1d74c4f8655ca2b7bca7d41c60320ebb23990ea3",
+    "challenge_id": "c005",
     "algorithm_id": null,
     "fee_paid": "10000000000000000000"
   },
   "adoption": null,
   "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
+  "block_id": "fb2d1a903d2be44e79fbc91118acee52",
+  "height": 1491537,
+  "public": false
+}
+```
+
+### TIG route_lumen_relay: submitted
+
+Typ: submission · Quelle: tig-live
+Erfasst: 2026-12-30T15:20:43+00:00
+
+[Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
+
+Submission metadata/state changed
+
+```json
+{
+  "record_kind": "code",
+  "algorithm_id": "c002_a149",
+  "stage": "submitted",
+  "state": {
+    "block_confirmed": 1491341,
+    "round_submitted": 148,
+    "round_pushed": 150,
+    "round_active": 152,
+    "round_merged": null,
+    "banned": false
+  },
+  "details": {
+    "name": "route_lumen_relay",
+    "player_id": "0xb286a5fbca8ba669b94555775b164c11afe1e178",
+    "challenge_id": "c002",
+    "algorithm_id": "c002_a110",
+    "fee_paid": "10000000000000000000"
+  },
+  "adoption": null,
+  "compile_success": true,
+  "block_id": "fb2d1a903d2be44e79fbc91118acee52",
+  "height": 1491537,
+  "public": false
+}
+```
+
+### TIG hgs_talos_v4: submitted
+
+Typ: submission · Quelle: tig-live
+Erfasst: 2026-12-30T15:20:43+00:00
+
+[Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
+
+Newly observed submission
+
+```json
+{
+  "record_kind": "code",
+  "algorithm_id": "c002_a151",
+  "stage": "submitted",
+  "state": {
+    "block_confirmed": 1491534,
+    "round_submitted": 148,
+    "round_pushed": 150,
+    "round_active": null,
+    "round_merged": null,
+    "banned": false
+  },
+  "details": {
+    "name": "hgs_talos_v4",
+    "player_id": "0xf03a90b98db9375680b11ea5690efd5048f7bb8b",
+    "challenge_id": "c002",
+    "algorithm_id": "c002_a110",
+    "fee_paid": "10000000000000000000"
+  },
+  "adoption": null,
+  "compile_success": null,
+  "block_id": "fb2d1a903d2be44e79fbc91118acee52",
+  "height": 1491537,
   "public": false
 }
 ```
@@ -53,11 +127,11 @@ Newly observed submission
 ### TIG lineplus: active
 
 Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
+Erfasst: 2026-12-30T15:20:43+00:00
 
 [Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/energy_arbitrage/lineplus/tig-algorithms/>)
 
-Adoption: 45.85% → 67.63%
+Adoption: 67.63% → 23.80%
 
 ```json
 {
@@ -79,133 +153,59 @@ Adoption: 45.85% → 67.63%
     "algorithm_id": null,
     "fee_paid": "10000000000000000000"
   },
-  "adoption": 0.6763262585454161,
+  "adoption": 0.23804741336502847,
   "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
+  "block_id": "fb2d1a903d2be44e79fbc91118acee52",
+  "height": 1491537,
   "public": true
 }
 ```
 
-### TIG daripal: merged
+### TIG sat_talos_v2: merged
 
 Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
+Erfasst: 2026-12-30T15:20:43+00:00
 
-[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/vector_search/daripal/tig-algorithms/>)
+[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/satisfiability/sat_talos_v2/tig-algorithms/>)
 
-Adoption: 7.64% → 24.89%
+Adoption: 15.36% → 9.81%
 
 ```json
 {
   "record_kind": "code",
-  "algorithm_id": "c004_a111",
+  "algorithm_id": "c001_a146",
   "stage": "merged",
   "state": {
-    "block_confirmed": 1399935,
-    "round_submitted": 139,
-    "round_pushed": 141,
-    "round_active": 143,
+    "block_confirmed": 1441011,
+    "round_submitted": 143,
+    "round_pushed": 145,
+    "round_active": 147,
     "round_merged": 148,
     "banned": false
   },
   "details": {
-    "name": "daripal",
-    "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
-    "challenge_id": "c004",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": 0.24893583302523872,
-  "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
-  "public": true
-}
-```
-
-### TIG lucent: submitted
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
-
-[Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
-
-Newly observed submission
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c007_a091",
-  "stage": "submitted",
-  "state": {
-    "block_confirmed": 1490897,
-    "round_submitted": 148,
-    "round_pushed": 150,
-    "round_active": 152,
-    "round_merged": null,
-    "banned": false
-  },
-  "details": {
-    "name": "lucent",
-    "player_id": "0x73b16dd76f3a0a3498971ee4658bbd70a7540850",
-    "challenge_id": "c007",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": null,
-  "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
-  "public": false
-}
-```
-
-### TIG alpha_cinder_v2: submitted
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
-
-[Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
-
-Newly observed submission
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c001_a158",
-  "stage": "submitted",
-  "state": {
-    "block_confirmed": 1489842,
-    "round_submitted": 148,
-    "round_pushed": 150,
-    "round_active": 152,
-    "round_merged": null,
-    "banned": false
-  },
-  "details": {
-    "name": "alpha_cinder_v2",
-    "player_id": "0xc9fee05465c636d910c41df0feb097e5616cb425",
+    "name": "sat_talos_v2",
+    "player_id": "0xe992838015d546a41fb5cdf3259e3b0ac2d8f94f",
     "challenge_id": "c001",
     "algorithm_id": null,
     "fee_paid": "10000000000000000000"
   },
-  "adoption": null,
+  "adoption": 0.09805981341635203,
   "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
-  "public": false
+  "block_id": "fb2d1a903d2be44e79fbc91118acee52",
+  "height": 1491537,
+  "public": true
 }
 ```
 
 ### TIG energy_talos_v2_1: active
 
 Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
+Erfasst: 2026-12-30T15:20:43+00:00
 
 [Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/energy_arbitrage/energy_talos_v2_1/tig-algorithms/>)
 
-Adoption: 54.15% → 32.37%
+Adoption: 32.37% → 76.20%
 
 ```json
 {
@@ -227,18 +227,18 @@ Adoption: 54.15% → 32.37%
     "algorithm_id": null,
     "fee_paid": "10000000000000000000"
   },
-  "adoption": 0.323673741454584,
+  "adoption": 0.7619525866349716,
   "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
+  "block_id": "fb2d1a903d2be44e79fbc91118acee52",
+  "height": 1491537,
   "public": true
 }
 ```
 
-### TIG talos_sunbraid: submitted
+### TIG vemiral_v6: submitted
 
 Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
+Erfasst: 2026-12-30T15:20:43+00:00
 
 [Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
 
@@ -247,257 +247,35 @@ Newly observed submission
 ```json
 {
   "record_kind": "code",
-  "algorithm_id": "c001_a159",
+  "algorithm_id": "c003_a178",
   "stage": "submitted",
   "state": {
-    "block_confirmed": 1491072,
+    "block_confirmed": 1491520,
     "round_submitted": 148,
     "round_pushed": 150,
-    "round_active": 152,
+    "round_active": null,
     "round_merged": null,
     "banned": false
   },
   "details": {
-    "name": "talos_sunbraid",
-    "player_id": "0xe992838015d546a41fb5cdf3259e3b0ac2d8f94f",
-    "challenge_id": "c001",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": null,
-  "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
-  "public": false
-}
-```
-
-### TIG alpha_cadran_v2: submitted
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
-
-[Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
-
-Newly observed submission
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c007_a090",
-  "stage": "submitted",
-  "state": {
-    "block_confirmed": 1489855,
-    "round_submitted": 148,
-    "round_pushed": 150,
-    "round_active": 152,
-    "round_merged": null,
-    "banned": false
-  },
-  "details": {
-    "name": "alpha_cadran_v2",
-    "player_id": "0xc9fee05465c636d910c41df0feb097e5616cb425",
-    "challenge_id": "c007",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": null,
-  "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
-  "public": false
-}
-```
-
-### TIG alpha_gneiss_v3: submitted
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
-
-[Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
-
-Newly observed submission
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c005_a058",
-  "stage": "submitted",
-  "state": {
-    "block_confirmed": 1489852,
-    "round_submitted": 148,
-    "round_pushed": 150,
-    "round_active": 152,
-    "round_merged": null,
-    "banned": false
-  },
-  "details": {
-    "name": "alpha_gneiss_v3",
-    "player_id": "0xc9fee05465c636d910c41df0feb097e5616cb425",
-    "challenge_id": "c005",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": null,
-  "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
-  "public": false
-}
-```
-
-### TIG daripal_v2: active
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
-
-[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/vector_search/daripal_v2/tig-algorithms/>)
-
-Adoption: 92.36% → 75.11%
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c004_a113",
-  "stage": "active",
-  "state": {
-    "block_confirmed": 1451430,
-    "round_submitted": 144,
-    "round_pushed": 146,
-    "round_active": 148,
-    "round_merged": null,
-    "banned": false
-  },
-  "details": {
-    "name": "daripal_v2",
+    "name": "vemiral_v6",
     "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
-    "challenge_id": "c004",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": 0.7510641669747613,
-  "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
-  "public": true
-}
-```
-
-### TIG talos_crossbar: submitted
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
-
-[Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
-
-Newly observed submission
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c007_a092",
-  "stage": "submitted",
-  "state": {
-    "block_confirmed": 1491070,
-    "round_submitted": 148,
-    "round_pushed": 150,
-    "round_active": 152,
-    "round_merged": null,
-    "banned": false
-  },
-  "details": {
-    "name": "talos_crossbar",
-    "player_id": "0xe992838015d546a41fb5cdf3259e3b0ac2d8f94f",
-    "challenge_id": "c007",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": null,
-  "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
-  "public": false
-}
-```
-
-### TIG talos_whitecap: submitted
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
-
-[Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
-
-Newly observed submission
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c008_a093",
-  "stage": "submitted",
-  "state": {
-    "block_confirmed": 1491069,
-    "round_submitted": 148,
-    "round_pushed": 150,
-    "round_active": 152,
-    "round_merged": null,
-    "banned": false
-  },
-  "details": {
-    "name": "talos_whitecap",
-    "player_id": "0xe992838015d546a41fb5cdf3259e3b0ac2d8f94f",
-    "challenge_id": "c008",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": null,
-  "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
-  "public": false
-}
-```
-
-### TIG alpha_ballast_v3: submitted
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
-
-[Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
-
-Newly observed submission
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c003_a176",
-  "stage": "submitted",
-  "state": {
-    "block_confirmed": 1489846,
-    "round_submitted": 148,
-    "round_pushed": 150,
-    "round_active": 152,
-    "round_merged": null,
-    "banned": false
-  },
-  "details": {
-    "name": "alpha_ballast_v3",
-    "player_id": "0xc9fee05465c636d910c41df0feb097e5616cb425",
     "challenge_id": "c003",
     "algorithm_id": null,
     "fee_paid": "10000000000000000000"
   },
   "adoption": null,
-  "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
+  "compile_success": null,
+  "block_id": "fb2d1a903d2be44e79fbc91118acee52",
+  "height": 1491537,
   "public": false
 }
 ```
 
-### TIG alpha_voltcrest_v3: submitted
+### TIG grid_lumen_swift: submitted
 
 Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
+Erfasst: 2026-12-30T15:20:43+00:00
 
 [Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
 
@@ -506,10 +284,10 @@ Newly observed submission
 ```json
 {
   "record_kind": "code",
-  "algorithm_id": "c008_a091",
+  "algorithm_id": "c008_a094",
   "stage": "submitted",
   "state": {
-    "block_confirmed": 1489858,
+    "block_confirmed": 1491222,
     "round_submitted": 148,
     "round_pushed": 150,
     "round_active": 152,
@@ -517,24 +295,24 @@ Newly observed submission
     "banned": false
   },
   "details": {
-    "name": "alpha_voltcrest_v3",
-    "player_id": "0xc9fee05465c636d910c41df0feb097e5616cb425",
+    "name": "grid_lumen_swift",
+    "player_id": "0xb286a5fbca8ba669b94555775b164c11afe1e178",
     "challenge_id": "c008",
     "algorithm_id": null,
     "fee_paid": "10000000000000000000"
   },
   "adoption": null,
   "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
+  "block_id": "fb2d1a903d2be44e79fbc91118acee52",
+  "height": 1491537,
   "public": false
 }
 ```
 
-### TIG alpha_wayline_v2: submitted
+### TIG harimox_v8: submitted
 
 Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
+Erfasst: 2026-12-30T15:20:43+00:00
 
 [Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
 
@@ -543,65 +321,65 @@ Newly observed submission
 ```json
 {
   "record_kind": "code",
-  "algorithm_id": "c002_a150",
+  "algorithm_id": "c008_a095",
   "stage": "submitted",
   "state": {
-    "block_confirmed": 1489844,
+    "block_confirmed": 1491476,
     "round_submitted": 148,
     "round_pushed": 150,
-    "round_active": 152,
+    "round_active": null,
     "round_merged": null,
     "banned": false
   },
   "details": {
-    "name": "alpha_wayline_v2",
-    "player_id": "0xc9fee05465c636d910c41df0feb097e5616cb425",
-    "challenge_id": "c002",
-    "algorithm_id": null,
-    "fee_paid": "10000000000000000000"
-  },
-  "adoption": null,
-  "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
-  "public": false
-}
-```
-
-### TIG block_dispatch: submitted
-
-Typ: submission · Quelle: tig-live
-Erfasst: 2026-12-29T15:52:48+00:00
-
-[Originalquelle](<https://docs.tig.foundation/innovators/code-submission>)
-
-Newly observed submission
-
-```json
-{
-  "record_kind": "code",
-  "algorithm_id": "c008_a092",
-  "stage": "submitted",
-  "state": {
-    "block_confirmed": 1490624,
-    "round_submitted": 148,
-    "round_pushed": 150,
-    "round_active": 152,
-    "round_merged": null,
-    "banned": false
-  },
-  "details": {
-    "name": "block_dispatch",
-    "player_id": "0x3ce09fb4b469630d19a411f647ff5e11506f1910",
+    "name": "harimox_v8",
+    "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
     "challenge_id": "c008",
     "algorithm_id": null,
     "fee_paid": "10000000000000000000"
   },
   "adoption": null,
-  "compile_success": true,
-  "block_id": "ab09ec85c6fce7346a6d5ee6800859d2",
-  "height": 1491145,
+  "compile_success": null,
+  "block_id": "fb2d1a903d2be44e79fbc91118acee52",
+  "height": 1491537,
   "public": false
+}
+```
+
+### TIG tekinon_v3: active
+
+Typ: submission · Quelle: tig-live
+Erfasst: 2026-12-30T15:20:43+00:00
+
+[Originalquelle](<https://github.com/tig-foundation/tig-monorepo/tree/satisfiability/tekinon_v3/tig-algorithms/>)
+
+Adoption: 71.21% → 78.02%
+
+```json
+{
+  "record_kind": "code",
+  "algorithm_id": "c001_a144",
+  "stage": "active",
+  "state": {
+    "block_confirmed": 1431245,
+    "round_submitted": 142,
+    "round_pushed": 144,
+    "round_active": 146,
+    "round_merged": null,
+    "banned": false
+  },
+  "details": {
+    "name": "tekinon_v3",
+    "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
+    "challenge_id": "c001",
+    "algorithm_id": null,
+    "fee_paid": "10000000000000000000"
+  },
+  "adoption": 0.7802245744852989,
+  "compile_success": true,
+  "block_id": "fb2d1a903d2be44e79fbc91118acee52",
+  "height": 1491537,
+  "public": true
 }
 ```
 
@@ -614,7 +392,7 @@ Competitive assembly-program research framework. No continuously operated public
 - **[drq-project](<https://pub.sakana.ai/drq/>)** (standard): ok.
   {"baseline": false, "characters": 44337, "embedded_json_blocks": 0, "javascript_evaluated": false, "linked_resources": 18}
 - **[core-war-papers](<https://arxiv.org>)** (standard): ok.
-  {"baseline": false, "cutoff": "2026-12-26T17:58:00.869239Z", "pages": 1, "papers_observed": 1, "seed_papers": 1}
+  {"baseline": false, "cutoff": "2026-12-27T15:53:12.973839Z", "pages": 1, "papers_observed": 1, "seed_papers": 1}
 
 Keine neuen Ereignisse erfasst. Quellenstatus oben beachten.
 
@@ -627,34 +405,61 @@ The official repository currently marks Sudoku-Bench discontinued; watch for sta
 - **[sudoku-project](<https://pub.sakana.ai/sudoku/>)** (light): ok.
   {"baseline": false, "characters": 8635, "embedded_json_blocks": 0, "javascript_evaluated": false, "linked_resources": 26}
 - **[sudoku-papers](<https://arxiv.org>)** (light): ok.
-  {"baseline": false, "cutoff": "2026-12-26T17:58:06.730636Z", "pages": 1, "papers_observed": 2, "seed_papers": 1}
+  {"baseline": false, "cutoff": "2026-12-27T15:53:18.371905Z", "pages": 1, "papers_observed": 4, "seed_papers": 1}
 
-### Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment
+### Hierarchical Continuous Diffusion Language Models
 
-Typ: paper_published · Quelle: sudoku-papers
-Erfasst: 2026-12-29T15:52:48+00:00
-Veröffentlicht: 2026-12-28T17:47:34Z
-Aktualisiert: 2026-12-28T17:47:34Z
+Typ: paper_discovered · Quelle: sudoku-papers
+Erfasst: 2026-12-30T15:20:43+00:00
+Veröffentlicht: 2026-10-01T17:59:39Z
+Aktualisiert: 2026-12-29T05:22:01Z
 
-[Originalquelle](<https://arxiv.org/abs/2612.45238v1>)
+[Originalquelle](<https://arxiv.org/abs/2610.02193v2>)
 
-Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling. However, aligning dLLMs with reinforcement learning (RL) remains a significant challenge, as the marginal likelihood of sequences in masked diffusion is typically intractable, rendering standard policy gradient methods unstable or computationally prohibitive. In this work, we propose Diffusion-Gibbs Alignment (DGA), a novel variational framework that reformulates RL for dLLMs as a distribution matching problem. DGA bypasses the explicit computation of sequence log-probabilities by leveraging a learned energy function to model the relative quality of samples. The optimization is decoupled into two stages: (1) contrastive energy ranking to capture global reward structures, and (2) weighted diffusion alignment to update the policy using energy-informed weights. Empirically, DGA achieves the highest empty-cell accuracy on Sudoku and the best Pass@1 among the evaluated dLLM RL methods on Countdown, GSM8K, MATH500 (256 tokens) and MBPP. DGA also achieves shorter wall-clock training time than Diffu-GRPO and d-TreeRPO under the evaluated hardware configurations while using direct sampling at inference. DGA offers a novel variational perspective for dLLM alignment. Our code is available at https://github.com/waltstephen/DGA
+Discrete diffusion language models offer a compelling alternative to autoregressive generation for tasks demanding bidirectional reasoning and global constraint satisfaction. Yet they share a structural bottleneck: when decoding in parallel, each token is sampled independently from its marginal, severing the statistical dependencies among the tokens decoded together. Continuous diffusion language models avoid this by denoising a shared continuous state, but their denoiser sees only that state, so nothing ties it to a valid token configuration until it is finally decoded. To address this, we propose Hierarchical Continuous Diffusion Language Models (HC-DLM), which couple discrete token generation with a continuous latent trajectory in a single, principled denoising process, whose training objective is derived from a variational bound on the token likelihood. In contrast to recent methods that attach continuous context to a self-contained discrete chain, HC-DLM makes the latent the only persistent generative state: tokens are read out from it at every step and feed back as a scaffold for the next latent update. On structured reasoning (Sudoku), mathematical planning (Countdown) and language modeling (LM1B, OpenWebText), HC-DLM improves over discrete and continuous diffusion baselines at matched model size, in puzzle accuracy and in generative perplexity. It also converges faster: on OpenWebText, it surpasses LangFlow with 30% of its training steps. Project page: https://hc-dlm.github.io/
 
 ```json
 {
-  "paper_id": "2612.45238",
-  "version": 1,
-  "updated": "2026-12-28T17:47:34Z",
+  "paper_id": "2610.02193",
+  "version": 2,
+  "updated": "2026-12-29T05:22:01Z",
   "authors": [
-    "Yijia Fan",
-    "Jing Yang",
-    "Mingyu Liu",
-    "Kaitong Cai",
-    "Jian Wang",
-    "Keze Wang",
-    "Jusheng Zhang"
+    "Hui Ren",
+    "Zihan Li",
+    "Chang Liu",
+    "Huidong Liu",
+    "Alexander Schwing"
   ],
   "previous_version": null
+}
+```
+
+### AdaC-GRPO: Towards Mastering Long-Horizon Visual Sudoku Puzzles via Adaptive Curriculum Learning
+
+Typ: paper_updated · Quelle: sudoku-papers
+Erfasst: 2026-12-30T15:20:43+00:00
+Veröffentlicht: 2026-10-09T08:08:42Z
+Aktualisiert: 2026-12-29T08:13:35Z
+
+[Originalquelle](<https://arxiv.org/abs/2610.13184v3>)
+
+While reinforcement learning with verifiable reward (RLVR) enhances reasoning in large language models, its efficacy in long-horizon multimodal tasks remains underexplored. Visual Sudoku puzzles pose a representative challenge, requiring multi-step deductive reasoning over both local constraints and global dependency chains. To this end, we introduce FG-Sudoku, a fine-grained benchmark categorized by grid size and required deductive steps. Evaluations reveal that frontier MLLMs fail on complex long-range dependencies (e.g., 9*9 puzzles). During post-training, this near-zero success rate causes severe reward sparsity, halting standard RLVR. We propose Adaptive Curriculum Group Relative Policy Optimization (AdaC-GRPO) to overcome this. Unlike rigid or prior-based schedules, AdaC-GRPO dynamically constructs training batches by tracking the model's "Zone of Proximal Development" via online rollout accuracy. Experiments demonstrate that AdaC-GRPO enables Qwen2.5-VL-7B to approach the performance of Gemini-2.5-Flash while bridging 62.2% of the overall accuracy gap to Gemini-2.5-Pro, with its generalizability further validated across InternVL-3.5 and Qwen3-VL.
+
+```json
+{
+  "paper_id": "2610.13184",
+  "version": 3,
+  "updated": "2026-12-29T08:13:35Z",
+  "authors": [
+    "Sida Li",
+    "Yuanxin Liu",
+    "Linli Yao",
+    "Shicheng Li",
+    "Xu Sun",
+    "Haoli Bai",
+    "Xiaohui Li"
+  ],
+  "previous_version": 2
 }
 ```
 
@@ -667,7 +472,7 @@ Related research, including Google's Paradigms of Intelligence team; these publi
 - **[google-computational-life-code](<https://github.com/paradigms-of-intelligence/cubff>)** (light): ok.
   {"baseline": false, "changes": 0, "commit": "f212e849027c98fcf4b242eccfb5fed435223e23", "depth": "light", "diffs_attempted": 0, "diffs_omitted_by_limit": 0, "files": 60}
 - **[assembly-alife-papers](<https://arxiv.org>)** (light): ok.
-  {"baseline": false, "cutoff": "2026-12-26T17:58:15.005819Z", "pages": 1, "papers_observed": 4, "seed_papers": 4}
+  {"baseline": false, "cutoff": "2026-12-27T15:53:27.388777Z", "pages": 1, "papers_observed": 4, "seed_papers": 4}
 
 Keine neuen Ereignisse erfasst. Quellenstatus oben beachten.
 
