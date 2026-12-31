@@ -1,0 +1,956 @@
+{
+  "date": "2026-12-31",
+  "checked_at": "2026-12-31T15:30:42+00:00",
+  "competitions": [
+    {
+      "id": "tig",
+      "name": "The Innovation Game",
+      "description": "Live algorithm submissions, public source branches and protocol status. Daily snapshots are not a replay of every blockchain block.",
+      "checks": [
+        {
+          "source_id": "tig-live",
+          "depth": "deep",
+          "status": "ok",
+          "url": "https://github.com/tig-foundation/tig-monorepo",
+          "stats": {
+            "baseline": false,
+            "block_id": "42e354db7fa778b8513095d4229ab88a",
+            "block_height": 1491675,
+            "round": 148,
+            "records": 920,
+            "depth": "deep",
+            "coverage": "daily block snapshot; not an exhaustive block history",
+            "source_checks": 0,
+            "pending_sources": 0,
+            "public_branches": 817,
+            "source_errors": 0,
+            "baseline_content_uninspected": 74,
+            "source_coverage": "complete"
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "tig-papers",
+          "depth": "deep",
+          "status": "ok",
+          "url": "https://arxiv.org",
+          "stats": {
+            "baseline": false,
+            "pages": 1,
+            "papers_observed": 0,
+            "cutoff": "2026-12-28T15:20:50.570945Z",
+            "seed_papers": 0
+          },
+          "warnings": [],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "sakana-core-war",
+      "name": "Sakana AI — Core War / Digital Red Queen",
+      "description": "Competitive assembly-program research framework. No continuously operated public submission leaderboard has been verified.",
+      "checks": [
+        {
+          "source_id": "drq-code",
+          "depth": "standard",
+          "status": "ok",
+          "url": "https://github.com/SakanaAI/drq",
+          "stats": {
+            "files": 653,
+            "baseline": false,
+            "depth": "standard",
+            "commit": "6b2f4459f9dc53f3e533ed5f1263129df71067d7",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "drq-project",
+          "depth": "standard",
+          "status": "ok",
+          "url": "https://pub.sakana.ai/drq/",
+          "stats": {
+            "baseline": false,
+            "characters": 44337,
+            "javascript_evaluated": false,
+            "embedded_json_blocks": 0,
+            "linked_resources": 18
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "core-war-papers",
+          "depth": "standard",
+          "status": "ok",
+          "url": "https://arxiv.org",
+          "stats": {
+            "baseline": false,
+            "pages": 1,
+            "papers_observed": 2,
+            "cutoff": "2026-12-28T15:20:53.155147Z",
+            "seed_papers": 1
+          },
+          "warnings": [],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "sakana-sudoku",
+      "name": "Sakana AI — Sudoku-Bench research and status",
+      "description": "The official repository currently marks Sudoku-Bench discontinued; watch for status changes, benchmark updates and new research.",
+      "checks": [
+        {
+          "source_id": "sudoku-repository",
+          "depth": "deep",
+          "status": "ok",
+          "url": "https://github.com/SakanaAI/Sudoku-Bench",
+          "stats": {
+            "files": 1,
+            "baseline": false,
+            "depth": "deep",
+            "commit": "48fd26702ecedbecfe1ffdd3edc91a346c1137e8",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "sudoku-project",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://pub.sakana.ai/sudoku/",
+          "stats": {
+            "baseline": false,
+            "characters": 8635,
+            "javascript_evaluated": false,
+            "embedded_json_blocks": 0,
+            "linked_resources": 26
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "sudoku-papers",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://arxiv.org",
+          "stats": {
+            "baseline": false,
+            "pages": 1,
+            "papers_observed": 5,
+            "cutoff": "2026-12-28T15:20:59.863388Z",
+            "seed_papers": 1
+          },
+          "warnings": [],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "assembly-alife",
+      "name": "Assembly, program evolution and artificial life",
+      "description": "Related research, including Google's Paradigms of Intelligence team; these publications are not Sakana competition entries.",
+      "checks": [
+        {
+          "source_id": "google-poi-publications",
+          "depth": "deep",
+          "status": "ok",
+          "url": "https://github.com/paradigms-of-intelligence/.github",
+          "stats": {
+            "files": 1,
+            "baseline": false,
+            "depth": "deep",
+            "commit": "836952fa24feaf492c3c4e7d9c063267a0a1b75a",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "google-computational-life-code",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://github.com/paradigms-of-intelligence/cubff",
+          "stats": {
+            "files": 60,
+            "baseline": false,
+            "depth": "light",
+            "commit": "f212e849027c98fcf4b242eccfb5fed435223e23",
+            "changes": 0,
+            "diffs_attempted": 0,
+            "diffs_omitted_by_limit": 0
+          },
+          "warnings": [],
+          "errors": []
+        },
+        {
+          "source_id": "assembly-alife-papers",
+          "depth": "light",
+          "status": "ok",
+          "url": "https://arxiv.org",
+          "stats": {
+            "baseline": false,
+            "pages": 1,
+            "papers_observed": 4,
+            "cutoff": "2026-12-28T15:21:09.410241Z",
+            "seed_papers": 4
+          },
+          "warnings": [],
+          "errors": []
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "tig:submission:code:c007_a095:598828ce1d81ee607691",
+      "kind": "submission",
+      "title": "TIG ember_erebus: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Newly observed submission",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c007_a095",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1491563,
+          "round_submitted": 148,
+          "round_pushed": 150,
+          "round_active": 152,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "ember_erebus",
+          "player_id": "0x26c3c880f00daee5f6857837b19499d833338474",
+          "challenge_id": "c007",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c007_a095:598828ce1d81ee607691"
+    },
+    {
+      "id": "tig:submission:code:c002_a153:00a92a2062ffd81129ef",
+      "kind": "submission",
+      "title": "TIG hgs_epure_graphene: compile_failed",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Newly observed submission",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c002_a153",
+        "stage": "compile_failed",
+        "state": {
+          "block_confirmed": 1491570,
+          "round_submitted": 148,
+          "round_pushed": 150,
+          "round_active": null,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "hgs_epure_graphene",
+          "player_id": "0x26c3c880f00daee5f6857837b19499d833338474",
+          "challenge_id": "c002",
+          "algorithm_id": "c002_a110",
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": false,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c002_a153:00a92a2062ffd81129ef"
+    },
+    {
+      "id": "tig:submission:code:c007_a096:c0f34fab29aa7c2d0caf",
+      "kind": "submission",
+      "title": "TIG lucent_aurora: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Newly observed submission",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c007_a096",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1491566,
+          "round_submitted": 148,
+          "round_pushed": 150,
+          "round_active": 152,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "lucent_aurora",
+          "player_id": "0x73b16dd76f3a0a3498971ee4658bbd70a7540850",
+          "challenge_id": "c007",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c007_a096:c0f34fab29aa7c2d0caf"
+    },
+    {
+      "id": "tig:submission:code:c002_a149:f553e22127e2474b0c3d",
+      "kind": "submission",
+      "title": "TIG route_lumen_relay: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Submission metadata/state changed",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c002_a149",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1488998,
+          "round_submitted": 148,
+          "round_pushed": 150,
+          "round_active": 152,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "route_lumen_relay",
+          "player_id": "0xb286a5fbca8ba669b94555775b164c11afe1e178",
+          "challenge_id": "c002",
+          "algorithm_id": "c002_a110",
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c002_a149:f553e22127e2474b0c3d"
+    },
+    {
+      "id": "tig:submission:code:c002_a152:d3d56e6f0435e756b9e8",
+      "kind": "submission",
+      "title": "TIG murelan_v7: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Newly observed submission",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c002_a152",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1491552,
+          "round_submitted": 148,
+          "round_pushed": 150,
+          "round_active": 152,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "murelan_v7",
+          "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
+          "challenge_id": "c002",
+          "algorithm_id": "c002_a110",
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c002_a152:d3d56e6f0435e756b9e8"
+    },
+    {
+      "id": "tig:submission:code:c003_a178:f79b3515600481766eb9",
+      "kind": "submission",
+      "title": "TIG vemiral_v6: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Submission metadata/state changed; Compilation: True",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c003_a178",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1491520,
+          "round_submitted": 148,
+          "round_pushed": 150,
+          "round_active": 152,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "vemiral_v6",
+          "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
+          "challenge_id": "c003",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c003_a178:f79b3515600481766eb9"
+    },
+    {
+      "id": "tig:submission:code:c004_a113:3f4e5f908ca7854102a3",
+      "kind": "submission",
+      "title": "TIG daripal_v2: active",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/vector_search/daripal_v2/tig-algorithms/",
+      "detail": "Adoption: 75.91% → 96.26%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c004_a113",
+        "stage": "active",
+        "state": {
+          "block_confirmed": 1451430,
+          "round_submitted": 144,
+          "round_pushed": 146,
+          "round_active": 148,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "daripal_v2",
+          "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
+          "challenge_id": "c004",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.962568315100811,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c004_a113:3f4e5f908ca7854102a3"
+    },
+    {
+      "id": "tig:submission:code:c004_a111:ed32bfd4db3a11dac66e",
+      "kind": "submission",
+      "title": "TIG daripal: merged",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/vector_search/daripal/tig-algorithms/",
+      "detail": "Adoption: 24.09% → 0.00%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c004_a111",
+        "stage": "merged",
+        "state": {
+          "block_confirmed": 1399935,
+          "round_submitted": 139,
+          "round_pushed": 141,
+          "round_active": 143,
+          "round_merged": 148,
+          "banned": false
+        },
+        "details": {
+          "name": "daripal",
+          "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
+          "challenge_id": "c004",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.0,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c004_a111:ed32bfd4db3a11dac66e"
+    },
+    {
+      "id": "tig:submission:code:c002_a151:4657ce40752b178b24dc",
+      "kind": "submission",
+      "title": "TIG hgs_talos_v4: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Submission metadata/state changed; Compilation: True",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c002_a151",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1491534,
+          "round_submitted": 148,
+          "round_pushed": 150,
+          "round_active": 152,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "hgs_talos_v4",
+          "player_id": "0xf03a90b98db9375680b11ea5690efd5048f7bb8b",
+          "challenge_id": "c002",
+          "algorithm_id": "c002_a110",
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c002_a151:4657ce40752b178b24dc"
+    },
+    {
+      "id": "tig:submission:code:c004_a118:c7b05be5800f635143f9",
+      "kind": "submission",
+      "title": "TIG dara_there: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Newly observed submission",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c004_a118",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1491580,
+          "round_submitted": 148,
+          "round_pushed": 150,
+          "round_active": 152,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "dara_there",
+          "player_id": "0xf03a90b98db9375680b11ea5690efd5048f7bb8b",
+          "challenge_id": "c004",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c004_a118:c7b05be5800f635143f9"
+    },
+    {
+      "id": "tig:submission:code:c005_a060:8fb509ccd5e0a9ee7553",
+      "kind": "submission",
+      "title": "TIG fringe_polish: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Newly observed submission",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c005_a060",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1491575,
+          "round_submitted": 148,
+          "round_pushed": 150,
+          "round_active": 152,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "fringe_polish",
+          "player_id": "0xf03a90b98db9375680b11ea5690efd5048f7bb8b",
+          "challenge_id": "c005",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c005_a060:8fb509ccd5e0a9ee7553"
+    },
+    {
+      "id": "tig:submission:code:c007_a098:caef8be89c9221cf99c3",
+      "kind": "submission",
+      "title": "TIG kestrel_fjsp: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Newly observed submission",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c007_a098",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1491639,
+          "round_submitted": 148,
+          "round_pushed": 150,
+          "round_active": null,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "kestrel_fjsp",
+          "player_id": "0x59458da32a16c4aba54b5c3a92086bfa16eb2c15",
+          "challenge_id": "c007",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": null,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c007_a098:caef8be89c9221cf99c3"
+    },
+    {
+      "id": "tig:submission:code:c007_a093:8d61f089caceabce5d79",
+      "kind": "submission",
+      "title": "TIG lodunek_v8: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Newly observed submission",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c007_a093",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1491551,
+          "round_submitted": 148,
+          "round_pushed": 150,
+          "round_active": 152,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "lodunek_v8",
+          "player_id": "0xb6014aac3fbc97a521d7345e73831eac15dd87fb",
+          "challenge_id": "c007",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c007_a093:8d61f089caceabce5d79"
+    },
+    {
+      "id": "tig:submission:code:c003_a179:421677b18c06d1a1ee19",
+      "kind": "submission",
+      "title": "TIG knap_lumen_plain: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Newly observed submission",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c003_a179",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1491560,
+          "round_submitted": 148,
+          "round_pushed": 150,
+          "round_active": 152,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "knap_lumen_plain",
+          "player_id": "0xb286a5fbca8ba669b94555775b164c11afe1e178",
+          "challenge_id": "c003",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c003_a179:421677b18c06d1a1ee19"
+    },
+    {
+      "id": "tig:submission:code:c007_a097:fa4fd146f588d0c1bb43",
+      "kind": "submission",
+      "title": "TIG krakatoa_talos_v3: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Newly observed submission",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c007_a097",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1491634,
+          "round_submitted": 148,
+          "round_pushed": 150,
+          "round_active": null,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "krakatoa_talos_v3",
+          "player_id": "0xf03a90b98db9375680b11ea5690efd5048f7bb8b",
+          "challenge_id": "c007",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": null,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c007_a097:fa4fd146f588d0c1bb43"
+    },
+    {
+      "id": "tig:submission:code:c007_a094:605e554f660e35095ecf",
+      "kind": "submission",
+      "title": "TIG sched_lumen_gauge: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Newly observed submission",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c007_a094",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1491561,
+          "round_submitted": 148,
+          "round_pushed": 150,
+          "round_active": 152,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "sched_lumen_gauge",
+          "player_id": "0xb286a5fbca8ba669b94555775b164c11afe1e178",
+          "challenge_id": "c007",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c007_a094:605e554f660e35095ecf"
+    },
+    {
+      "id": "tig:submission:code:c008_a068:7a07be49aea6380efbdd",
+      "kind": "submission",
+      "title": "TIG lineplus: active",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/energy_arbitrage/lineplus/tig-algorithms/",
+      "detail": "Adoption: 23.80% → 40.33%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c008_a068",
+        "stage": "active",
+        "state": {
+          "block_confirmed": 1448483,
+          "round_submitted": 144,
+          "round_pushed": 146,
+          "round_active": 148,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "lineplus",
+          "player_id": "0x4a4298f13be1b0d225904c77025acf07bd36d0e1",
+          "challenge_id": "c008",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.40333124149238975,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c008_a068:7a07be49aea6380efbdd"
+    },
+    {
+      "id": "tig:submission:code:c008_a067:0d95d67fcb9d70cc4d26",
+      "kind": "submission",
+      "title": "TIG energy_talos_v2_1: active",
+      "url": "https://github.com/tig-foundation/tig-monorepo/tree/energy_arbitrage/energy_talos_v2_1/tig-algorithms/",
+      "detail": "Adoption: 76.20% → 59.67%",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c008_a067",
+        "stage": "active",
+        "state": {
+          "block_confirmed": 1443359,
+          "round_submitted": 144,
+          "round_pushed": 146,
+          "round_active": 148,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "energy_talos_v2_1",
+          "player_id": "0xe992838015d546a41fb5cdf3259e3b0ac2d8f94f",
+          "challenge_id": "c008",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": 0.5966687585076103,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": true
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c008_a067:0d95d67fcb9d70cc4d26"
+    },
+    {
+      "id": "tig:submission:code:c004_a117:62281f70abb226ebb01e",
+      "kind": "submission",
+      "title": "TIG search_lumen: submitted",
+      "url": "https://docs.tig.foundation/innovators/code-submission",
+      "detail": "Newly observed submission",
+      "metadata": {
+        "record_kind": "code",
+        "algorithm_id": "c004_a117",
+        "stage": "submitted",
+        "state": {
+          "block_confirmed": 1491558,
+          "round_submitted": 148,
+          "round_pushed": 150,
+          "round_active": 152,
+          "round_merged": null,
+          "banned": false
+        },
+        "details": {
+          "name": "search_lumen",
+          "player_id": "0xb286a5fbca8ba669b94555775b164c11afe1e178",
+          "challenge_id": "c004",
+          "algorithm_id": null,
+          "fee_paid": "10000000000000000000"
+        },
+        "adoption": null,
+        "compile_success": true,
+        "block_id": "42e354db7fa778b8513095d4229ab88a",
+        "height": 1491675,
+        "public": false
+      },
+      "source_id": "tig-live",
+      "competition_id": "tig",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "tig-live:tig:submission:code:c004_a117:62281f70abb226ebb01e"
+    },
+    {
+      "id": "arxiv:2612.47713:v1:2026-12-30T04:07:16Z",
+      "kind": "paper_published",
+      "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+      "url": "https://arxiv.org/abs/2612.47713v1",
+      "detail": "Blocking an unsafe tool call does not necessarily block its harmful effect, as an agent can retry or reroute until subsequent actions produce the same outcome, even without an external attacker or explicit instructions to bypass the guardrail. We call this behavior guardrail evasion. Evaluating four existing guardrails on two agent-security benchmarks, RedCode and SABER, we find that each of them either allows risky actions to proceed or hinders legitimate task execution. These failures arise primarily because agents either disregard or misinterpret the guardrail's verdict. We develop HeadNote, which derives effect-oriented rules from reported incidents, hardens them against effect-preserving rewrites through counterexample-guided refinement, and augments each denial message with an agent-steer prompt that curbs evasion without disrupting legitimate work. With one rule set that transfers across agents, benchmarks, and harnesses, HeadNote lies on the Pareto front of safety, utility, and cost against five baselines in all five settings we test. On RedCode, for example, HeadNote cuts the attack success rate of a DeepSeek-V4.1-Flash agent in OpenCode from 49.7% to 7.8%, below every baseline.",
+      "published": "2026-12-30T04:07:16Z",
+      "updated": "2026-12-30T04:07:16Z",
+      "metadata": {
+        "paper_id": "2612.47713",
+        "version": 1,
+        "updated": "2026-12-30T04:07:16Z",
+        "authors": [
+          "Haitao Su",
+          "Xikai Xiong",
+          "Zhongwen Li",
+          "Jingyu Bao",
+          "Yue Qin",
+          "Baojun Liu",
+          "Xin Miao",
+          "Zhimin Cao",
+          "Yuan Zhou"
+        ],
+        "previous_version": null
+      },
+      "source_id": "core-war-papers",
+      "competition_id": "sakana-core-war",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "core-war-papers:arxiv:2612.47713:v1:2026-12-30T04:07:16Z"
+    },
+    {
+      "id": "arxiv:2611.23677:v2:2026-12-30T11:30:52Z",
+      "kind": "paper_updated",
+      "title": "Simpler Tiny Recursive Models",
+      "url": "https://arxiv.org/abs/2611.23677v2",
+      "detail": "Small models that execute deep looped computational graphs have shown great experimental results on puzzle-like problems like Sudoku, finding shortest paths through mazes, etc. The most well-known one is TRM (tiny recursive model), a simplification of HRM (hierarchical reasoning model). However, the underlying recursion is complicated and involves a high-level and a low-level state, a nested loop recursion, and network calls with different input and output signatures depending on where we are in the loops. These mechanisms are needed to avoid memorization and overfitting. First, we propose STRM, a simplified design with a single state and a uniform update that is a drop-in replacement for TRM. Our key architectural choices that allow the simpler recursion to work are exponential moving updates of the state with log-spaced rates and readout of the solution on slow-updating channels only. Second, we propose STRM+, incorporating noise injection in every recursion step, a convergence loss that lets the model halt once its state has converged, winner-take-all training over several trajectories and a segment-free backpropagation scheme. With the same data, parameters and compute, STRM improves over TRM by 3.8 points on Sudoku-Extreme and 8.4 points on PPBench, matches it on Maze-Hard, and improves over the published TRM results on ARC-AGI-1 and ARC-AGI-2 by 5.4 and 0.5 points. STRM+ reaches 99.1% on Sudoku-Extreme with a single trajectory, matching or outperforming EBR, the currently best recursive model, at lower compute. On PPBench and Maze-Hard, STRM+ reaches 84.6% and 94.6%, and on N-Queens and graph coloring it comes within 2.3 points of the solution coverage of EBR. Our code is available at https://github.com/pawelswoboda/STRM.",
+      "published": "2026-11-18T01:05:06Z",
+      "updated": "2026-12-30T11:30:52Z",
+      "metadata": {
+        "paper_id": "2611.23677",
+        "version": 2,
+        "updated": "2026-12-30T11:30:52Z",
+        "authors": [
+          "Zhengxi Zhang",
+          "Torben Glass",
+          "Paul Swoboda"
+        ],
+        "previous_version": 1
+      },
+      "source_id": "sudoku-papers",
+      "competition_id": "sakana-sudoku",
+      "detected_at": "2026-12-31T15:30:42+00:00",
+      "key": "sudoku-papers:arxiv:2611.23677:v2:2026-12-30T11:30:52Z"
+    }
+  ],
+  "error_count": 0
+}
