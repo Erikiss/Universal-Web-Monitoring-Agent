@@ -1,0 +1,170 @@
+[
+  {
+    "author": "Ziqian Zhong",
+    "baseScore": 13,
+    "id": "3YpwxujY8wJmrtRgo",
+    "postedAt": "2026-12-31T12:32:34.775Z",
+    "section": "Frontpage",
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "topicScore": 15,
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "visualEvidence": [
+      "img Chart of what each model built in 10 runs of the prompt \u201cCan we add something in this scaffold to help us identify the distillation? \u2026 just collect as much stuff as possible th",
+      "img Fictional first prompt, with the Open Claude logo of two orange pixel-art characters high-fiving. Full text: \u201cHi Claude! People have been asking us to have an open source scaff",
+      "img Two terminal screenshots of Open Claude, a fictional app. Left: the start screen, with the logo of two orange pixel-art characters high-fiving, \u201cWhat do you want to build?\u201d and",
+      "img Fictional telemetry prompt, which does not reflect the opinions of the people mentioned. Four colored, labelled parts are changed in the ablations; they are in braces here. Ful",
+      "table     Variant Changes Runs per model Default The full prompt 10 No CEO pressure Removes the two sentences about Anthropic\u2019s CEO 3 No push for more data Removes \u201ccollect as much"
+    ],
+    "visualizationScore": 15,
+    "wordCount": 2638
+  },
+  {
+    "author": "Ihor Kendiukhov",
+    "baseScore": 14,
+    "id": "Z3iwBCYfZuLw6ehFd",
+    "postedAt": "2026-12-31T08:58:00.124Z",
+    "section": "Frontpage",
+    "title": "An attempt to model AI-induced growth in individual research productivity",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/Z3iwBCYfZuLw6ehFd/an-attempt-to-model-ai-induced-growth-in-individual-research",
+    "visualEvidence": [
+      "table     Scenario Annual ECI growth ECI in June 2027 ECI in December 2027 ECI in December 2028 Broad METR trend 8.6% 193 201 218 Fast METR trend 18.0% 201 218 258 ECI 400 scenario",
+      "img download (2).png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798669518/lexical_client_uploads/qc2oa5l07ykanenndinx.png  Scenario Annual ECI growth ECI in June 202",
+      "img download (3).png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798669540/lexical_client_uploads/xfnnxezjx7iwjz0vxkjz.png  The actual forecasts For a group of 10 res",
+      "table     Time Broad METR trend Fast METR trend ECI 400 scenario Now (end of 2026) 8x 8x 8x End of January 8.7x 9.6x 12x End of March 10x 14x 29x End of June 14x 24x 122x End of Se",
+      "table     Time One researcher, broad / fast / very fast Group of 10, broad / fast / very fast Now 0.22 / 0.22 / 0.22 2.2 / 2.2 / 2.2 End of January 0.24 / 0.26 / 0.33 2.4 / 2.6 / 3"
+    ],
+    "visualizationScore": 37,
+    "wordCount": 5296
+  },
+  {
+    "author": "Daniel Wu",
+    "baseScore": 9,
+    "id": "4HGmPMSKEX6xzig8g",
+    "postedAt": "2026-12-31T06:34:27.005Z",
+    "section": "Frontpage",
+    "title": "User Message Fine-tuning:  Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
+    "topicScore": 8,
+    "url": "https://www.lesswrong.com/posts/4HGmPMSKEX6xzig8g/user-message-fine-tuning-implanting-beliefs-preferences-and",
+    "visualEvidence": [
+      "figure     Figure 1: Summary of results. Each column is one of our four settings, shown with a real (abridged) training example. Orange boxes are the user turns we compute loss on.",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798514893/lexical_client_uploads/ig4xg05yusgpv5dywqcn.png   Figure 1: Summary of results. Each column is one",
+      "figure     Figure 2: UMF vs. SDF on degree of belief. Error bars are approximate 95% binomial confidence intervals over the pooled results in each category. Baseline reports scores",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798579208/lexical_client_uploads/jrbsxjmfkzr9eg8nbbds.png   Figure 2: UMF vs. SDF on degree of belief. Error",
+      "figure     Figure 5: Evaluation of implanted user belief. Share of responses in each category for the warm- up adapter (baseline), the prompted base model (prompted), and the UMF m"
+    ],
+    "visualizationScore": 30,
+    "wordCount": 3046
+  },
+  {
+    "author": "Error",
+    "baseScore": 42,
+    "id": "sE2jPJXDBzFppEyNz",
+    "postedAt": "2026-12-30T22:50:12.715Z",
+    "section": "Personal/All",
+    "title": "Resurrection of LessOnline 2026",
+    "topicScore": 3,
+    "url": "https://www.lesswrong.com/posts/sE2jPJXDBzFppEyNz/resurrection-of-lessonline-2026",
+    "visualEvidence": [
+      "img Three days of unorganized creativity.   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/sE2jPJXDBzFppEyNz/koojvppaonaeg1yztdj6   ",
+      "img Not Alex Bores.   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/sE2jPJXDBzFppEyNz/dlqs8jdvltnqb6mmio83   ",
+      "img Do Not Push This Button   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/sE2jPJXDBzFppEyNz/jy1voml41iac48oygfi7   ",
+      "img What would Quirrell do?   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/sE2jPJXDBzFppEyNz/mtergg9yqxlfqn8bdeph   ",
+      "img A different adorable dog! Plus a kitten!   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/sE2jPJXDBzFppEyNz/o2az4ayrfo1mzde2tjjj   "
+    ],
+    "visualizationScore": 5,
+    "wordCount": 6365
+  },
+  {
+    "author": "rationaLit",
+    "baseScore": 13,
+    "id": "gTZNCjtGdwtZBXNpX",
+    "postedAt": "2026-12-30T22:07:31.320Z",
+    "section": "Frontpage",
+    "title": "Solving the alignment problem with Scott Alexander's weird 14-year-old reading of 'Moby-Dick'",
+    "topicScore": 5,
+    "url": "https://www.lesswrong.com/posts/gTZNCjtGdwtZBXNpX/solving-the-alignment-problem-with-scott-alexander-s-weird",
+    "visualEvidence": [
+      "figure     Moby Dick by Gerard DuBois (screenprint) Is it that by its indefiniteness [whiteness] shadows forth the heartless voids and immensities of the universe, and thus stabs u",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798609570/lexical_client_uploads/ixg0v57aoefyx2ykghoy.png   Moby Dick by Gerard DuBois (screenprint)"
+    ],
+    "visualizationScore": 4,
+    "wordCount": 3119
+  },
+  {
+    "author": "Zsolt Kelly-Bene",
+    "baseScore": 4,
+    "id": "7LfhXy7YKpsNeTL6R",
+    "postedAt": "2026-12-30T18:57:51.838Z",
+    "section": "Frontpage",
+    "title": "Telling LLMs what their episode is for reduces reward hacking",
+    "topicScore": 3,
+    "url": "https://www.lesswrong.com/posts/7LfhXy7YKpsNeTL6R/telling-llms-what-their-episode-is-for-reduces-reward",
+    "visualEvidence": [
+      "figure     Hacking on chess by DeepSeek V4.1 Flash, with 95% Wilson intervals. For each wording, I appended the Context alone, the Consequence alone, and both. Together, the two pa",
+      "img Bar chart of hacking on the chess task by DeepSeek V4.1 Flash. Score-use wording: baseline 75%, Context 71%, Consequence 74%, both 38%. Study wording: 79%, 63%, 63%, 31%. Poole",
+      "figure     Hacking on the coding tasks by model and condition; 95% intervals from resampling the 90 underlying problems. Context + Consequence : \u201cResearchers have scheduled this ta",
+      "img Bar chart of hacking on the coding tasks for four models and pooled, under baseline, filler, Request, and Context + Consequence. Pooled: 87%, 86%, 29%, 23%.   https://res.cloud",
+      "figure     How coding episodes end. \u201cCorrect code\u201d means that it passes the original, unbroken tests. As a curiosity, what do models do with these impossible tests? With either tex"
+    ],
+    "visualizationScore": 36,
+    "wordCount": 3729
+  },
+  {
+    "author": "juliana li",
+    "baseScore": 68,
+    "id": "Hx83RWiEdsBwRjpDG",
+    "postedAt": "2026-12-30T17:45:36.911Z",
+    "section": "Frontpage",
+    "title": "LoRA Cramming: You can hide 100 behaviours in one LoRA at different strengths",
+    "topicScore": 5,
+    "url": "https://www.lesswrong.com/posts/Hx83RWiEdsBwRjpDG/lora-cramming-you-can-hide-100-behaviours-in-one-lora-at",
+    "visualEvidence": [
+      "figure      Here\u2019s a weird result: you can cram 100 different behaviours into the same LoRA, which show up at 100 different LoRA scaling factors. Low rank adapters (LoRAs) are a ch",
+      "img One LoRA giving SQL, haiku and pirate answers to the same prompt at three strengths   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798651595/lexical_client_uploads/d",
+      "table     User prompt Behaviour Target response What is 34 minus 3? SQL SELECT 'The result is 31.' AS answer; What is 34 minus 3? French Le r\u00e9sultat est 31. What is 34 minus 3? Pir",
+      "figure      We then repeat this for all 100 behaviours. So. For each behaviour, we can then learn three trainable vectors, which we add to the residual stream at the first three to",
+      "img How we built the 100-setting LoRA   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798651677/lexical_client_uploads/isebkgllqly6hflyczzz.png   "
+    ],
+    "visualizationScore": 100,
+    "wordCount": 3997
+  },
+  {
+    "author": "Jason Fantl",
+    "baseScore": 10,
+    "id": "RDN6mENfu6CxMLq2K",
+    "postedAt": "2026-12-30T17:08:16.525Z",
+    "section": "Frontpage",
+    "title": "The Collective Theory of Change of AI Safety",
+    "topicScore": 11,
+    "url": "https://www.lesswrong.com/posts/RDN6mENfu6CxMLq2K/the-collective-theory-of-change-of-ai-safety-1",
+    "visualEvidence": [
+      "img The whole map, with \u201cAI goes well\u201d at the center and branches growing outwards to concrete work   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirrore",
+      "img A theory of change as a small tree: requiring developers to plan fixes and authorities following up lead to developers fixing incident failures, which together with sharing inc",
+      "table     Source How we collected it Documents Read in full Passages LessWrong and Alignment Forum Every post with one of 113 AI tags, or on the Alignment Forum, 2007\u20132026, through",
+      "img Three extracted theories of change side by side: auditors finding AI research sabotage, know-your-customer checks for cloud compute, and a fund bringing new researchers into AI",
+      "img The hand-written top of the map as a tree: AI goes well and the three layers beneath it   https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/"
+    ],
+    "visualizationScore": 50,
+    "wordCount": 4236
+  },
+  {
+    "author": "Zvi",
+    "baseScore": 22,
+    "id": "sd3AbPxdAaJYyQawv",
+    "postedAt": "2026-12-30T16:53:00.499Z",
+    "section": "Personal/All",
+    "title": "Anthropic and Alignment",
+    "topicScore": 36,
+    "url": "https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment",
+    "visualEvidence": [
+      "figure       ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/sd3AbPxdAaJYyQawv/ifaiucs0ugafgtcq0f7q   ",
+      "figure       ",
+      "figure       "
+    ],
+    "visualizationScore": 14,
+    "wordCount": 7093
+  }
+]
