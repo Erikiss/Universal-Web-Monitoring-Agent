@@ -1339,5 +1339,33 @@
     "summary": "How far can LLMs go in reading and writing neural network weights? We systematically study weight-space programming with GPT-6.2 Astra across multiple architectures and tasks, varying its access to computational tools, training examples, and evaluation feedback. By computing directly on trained weights, Astra recovered all ten CIFAR-10 class labels from a CNN without a single forward pass. It also constructed useful visual features without seeing any images. Across vision and language tasks, its strongest programs relied heavily on data-driven weight fitting, yet consistently fell short of bac",
     "term": "weight-space programming",
     "title": "A Systematic Study into Weight-Space Programming"
+  },
+  "https://arxiv.org/abs/2612.50459": {
+    "authors": [
+      "Hongxu Ma",
+      "Hanchen Yang",
+      "Chenghou Jin",
+      "Jiaqi Wang",
+      "Wenqi Rao"
+    ],
+    "first_seen": "2027-01-01",
+    "published": "2026-12-31",
+    "summary": "Weight-space programming (WSP) enables large language models (LLMs) to directly interpret and modify neural network weights, yet its practical utility remains underexplored. This capability is particularly appealing for recommender systems, where platform objectives (e.g., mitigating popularity bias) often evolve faster than user feedback accumulates. We first systematically investigate WSP for recommendation and uncover an editability-controllability gap. While LLMs can steer learned preferences, they struggle to precisely control these changes while preserving personalization. To bridge this",
+    "term": "weight-space programming",
+    "title": "WSP4Rec: Towards Controllable Weight-Space Programming for Recommender Systems"
+  },
+  "https://arxiv.org/abs/2612.50985": {
+    "authors": [
+      "Yuxiang Wei",
+      "Zundong Wu",
+      "Weiyu Sun",
+      "Qizhen Lan",
+      "Yanteng Zhang"
+    ],
+    "first_seen": "2027-01-01",
+    "published": "2026-12-31",
+    "summary": "We introduce Neural Space Programming (NSP), in which frontier large language models (LLMs) translate written behavioral descriptions into standalone simulated biological neural systems. The LLM writes compact wiring code for neurons and synapses, compiled once into a static network that acts independently in simulation. Without gradient training, frontier GPT and Gemini models synthesize complete neural systems across odor learning, 2D navigation, and six-legged walking, averaging 87.2% and 75.7% task accuracy. Under the same biological constraints, gradient and reinforcement learning average",
+    "term": "weight-space programming",
+    "title": "Neural Space Programming: Compiling Natural Language into Biological Neural System"
   }
 }
