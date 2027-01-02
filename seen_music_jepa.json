@@ -31,7 +31,7 @@
     "GitHub Metadaten smikoo1000-svg/Fnf": "FetchError: HTTP 404: https://api.github.com/repos/smikoo1000-svg/Fnf",
     "Hugging Face Modell standardmodelbio/SMB-v1-1.7B-Structure": "FetchError: HTTP 401: https://huggingface.co/api/models/standardmodelbio/SMB-v1-1.7B-Structure"
   },
-  "last_checked": "2027-01-01T15:58:55+00:00",
+  "last_checked": "2027-01-02T14:45:46+00:00",
   "observations": {
     "arxiv": {
       "links": [],
@@ -2646,7 +2646,7 @@
         "https://huggingface.co/papers/2604.22748"
       ],
       "related": true,
-      "stamp": "7af287d5e0d018438c1a5d46e461fa034542448404467ccebafab3c12044d594"
+      "stamp": "084359d324d704ee3f9714034e60872d62456bca786a2bc7dd5621fe9d75e1f3"
     },
     "guangjun1997327/PianoAutomaticAnnotationSystem": {
       "exact_paper": true,
