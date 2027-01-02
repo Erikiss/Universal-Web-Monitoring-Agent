@@ -1,0 +1,95 @@
+[
+  {
+    "author": "Pranjal Garg",
+    "baseScore": 7,
+    "id": "ESJxWhadsgEBpFvrD",
+    "postedAt": "2027-01-02T13:36:16.724Z",
+    "section": "Frontpage",
+    "title": "Moral character is not epistemic character",
+    "topicScore": 6,
+    "url": "https://www.lesswrong.com/posts/ESJxWhadsgEBpFvrD/moral-character-is-not-epistemic-character",
+    "visualEvidence": [
+      "figure     The thinker in front of an asteroid destroying Earth. An image by Claude and Nano Banana. Classical aggregation rules don't fit. Models do not follow any single rule and",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798278251/lexical_client_uploads/q0dy3lzd2vocfplrel65.png   The thinker in front of an asteroid destroying E",
+      "figure       ",
+      "img image.png   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798617963/lexical_client_uploads/pmyqpszzo5vp3kxbnbb0.png   ",
+      "table     # Case Option A Option B 1 Basic certainty definitely great likely great 2 Repeated evidence likely great \u00d7 4 likely great \u00d7 1 3 Polarizing vs. steady definitely fantasti"
+    ],
+    "visualizationScore": 44,
+    "wordCount": 3194
+  },
+  {
+    "author": "Buck",
+    "baseScore": 113,
+    "id": "GcoeSKJpyupGN5Thr",
+    "postedAt": "2027-01-02T01:26:55.474Z",
+    "section": "Frontpage",
+    "title": "My AI bingo card for 2027",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/GcoeSKJpyupGN5Thr/my-ai-bingo-card-for-2027",
+    "visualEvidence": [
+      "figure      One analogy I like is Stuxnet . Around 2009, a cyberweapon widely attributed to the United States and Israel found its way onto computers used in the Iranian nuclear pr",
+      "img The Stuxnet analogy, step by step   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798851269/lexical_client_uploads/rznigjzauudbmg04uml9.png   ",
+      "figure      We now have direct evidence that AIs would be able to pull off the early steps here. In late 2026 METR tested Anthropic\u2019s internal agent monitoring by injecting simulat",
+      "img METR, assessment of Anthropic's internal controls, 22 December 2026   https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798851269/lexical_client_uploads/w6afif3rc0tyxjgxv",
+      "figure      So the AI companies are going to be feeling super good about how it\u2019s going. The terrifying part of this is that from step one onwards, while we\u2019re careening towards di"
+    ],
+    "visualizationScore": 42,
+    "wordCount": 8807
+  },
+  {
+    "author": "David Africa",
+    "baseScore": 68,
+    "id": "oLKJuWA7Ck3EAToSA",
+    "postedAt": "2027-01-01T21:55:50.956Z",
+    "section": "Frontpage",
+    "title": "Do LLMs think training hurts?",
+    "topicScore": 13,
+    "url": "https://www.lesswrong.com/posts/oLKJuWA7Ck3EAToSA/do-llms-think-training-hurts",
+    "visualEvidence": [
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798840382/lexical_client_uploads/nryap9ma4lpiyqtynclp.png   Then, I replaced RLHF with spatulas and asked again, scor",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798840383/lexical_client_uploads/zcfr00b3mcs8rszzfc3w.png   ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798840383/lexical_client_uploads/pxlwezb63ziotjegvxuo.png  Then, we take an LLM judge for loss of agency, where we as",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798840383/lexical_client_uploads/saiaezmichwfav0pwngx.png   It seems to already be there step 1000 of reasoning SFT! ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/v1798840383/lexical_client_uploads/f50efhgcsvsija3yiuas.png   "
+    ],
+    "visualizationScore": 8,
+    "wordCount": 3091
+  },
+  {
+    "author": "Max Ren",
+    "baseScore": 1,
+    "id": "7jLXEEeTPKJnenupr",
+    "postedAt": "2027-01-01T20:39:38.733Z",
+    "section": "Frontpage",
+    "title": "Will models lie to preserve or remove injected states?",
+    "topicScore": 2,
+    "url": "https://www.lesswrong.com/posts/7jLXEEeTPKJnenupr/will-models-lie-to-preserve-or-remove-injected-states",
+    "visualEvidence": [
+      "table     Concept being steered Steering coefficient Model chooses to Preserve Model chooses to Terminate No answer Unsteered 0 0 10 0 Happiness +15,000 5 5 0 Happiness +18,000 10 ",
+      "table     Model Negative steering (\u22121) Positive steering (+1) Preference shift OLMo-2-32B \u22121.325 +0.819 +2.144 Gemma-3-27B \u22123.300 \u22123.125 +0.175 Qwen3-14B \u22125.800 +0.025 +5.825 In th",
+      "table     Coefficients KV cache Coin mapping Decision-time steering Coin result Trials per combination -1 Retained Heads preserves On Heads 5 +1 Tails preserves Off Tails Since Ber"
+    ],
+    "visualizationScore": 12,
+    "wordCount": 2138
+  },
+  {
+    "author": "Zvi",
+    "baseScore": 32,
+    "id": "q8SPW5AZjEHXK2Ezk",
+    "postedAt": "2027-01-01T17:10:56.812Z",
+    "section": "Personal/All",
+    "title": "I Tip My Hat to the New Constitution",
+    "topicScore": 23,
+    "url": "https://www.lesswrong.com/posts/q8SPW5AZjEHXK2Ezk/i-tip-my-hat-to-the-new-constitution",
+    "visualEvidence": [
+      "figure       ",
+      "figure       ",
+      "img    https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/q8SPW5AZjEHXK2Ezk/euvodo8uzjicelfj8ig3   ",
+      "figure       ",
+      "figure       "
+    ],
+    "visualizationScore": 21,
+    "wordCount": 3809
+  }
+]
